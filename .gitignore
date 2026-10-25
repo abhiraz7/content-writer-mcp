@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+_staging/
+_backups/
+_staging_quiz/
+_imported_quiz/
+_quiz_index/
