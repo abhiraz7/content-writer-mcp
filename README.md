@@ -200,6 +200,35 @@ of repeat.
 `extract_pdf_text` reads a PDF anywhere under `PDF_ROOT` (defaults to the user's
 Desktop folder) - it extracts real text only, it does not OCR scanned/image-only PDFs.
 
+## Cloud deployment (Fly.io) — no ngrok needed
+
+Steps 2-4 above (local `server.py` + ngrok) are the local-dev path and still work. For a
+permanent server that doesn't need your machine on or ngrok's URL re-pasted into ChatGPT
+after every restart, this repo also deploys to Fly.io as a small always-on container:
+
+- `Dockerfile` / `entrypoint.sh` / `fly.toml` / `.github/workflows/deploy.yml` are all
+  already in this repo - `fly deploy` (or a push to `main`, via the Actions workflow)
+  builds and ships it.
+- **`KB_ROOT` is different on Fly.** `entrypoint.sh` clones
+  `github.com/bugignore/question-factory` onto a persistent volume at container start and
+  sets `KB_ROOT` to its `Automation/knowledge-base` subtree - the same exam-notes content
+  as local dev, just fetched fresh instead of read off your Desktop. `_backups/`,
+  `_staging/`, and the quiz equivalents get symlinked onto that same volume so they
+  survive redeploys (the rest of `/app` is rebuilt from the image every deploy).
+- **`apply_updates`/`delete_note` push back.** `notes_store.py`'s `_git_sync_push` commits
+  each changed note straight to `question-factory` (pull-rebase-push, scoped to just that
+  one file) whenever `KB_ROOT` is itself a git checkout - true on Fly, a no-op for local
+  dev against a plain folder. This is on top of (not instead of) the existing
+  `_backups/` safety copy.
+- **Secrets move from `.env` to `fly secrets set`**: `MCP_API_KEY`, `MCP_HOST=0.0.0.0`,
+  `MCP_ALLOWED_HOST=<app>.fly.dev`, `AISEOC_API_TOKEN`, `QUIZ_IMPORT_SECRET`,
+  `WP_USERNAME`, `WP_APP_PASSWORD`, and one new one: `GIT_KB_TOKEN` - a fine-grained PAT
+  on the **`bugignore`** account scoped to just the `question-factory` repo (contents:
+  read/write), used by `entrypoint.sh` to clone/pull/push it. Don't reuse any token that's
+  ever sat exposed anywhere else - mint a fresh one for this.
+- The `content-writer-mcp` GitHub repo itself (this code) is separate, under `abhiraz7`,
+  with `FLY_API_TOKEN` as a repo secret so the Actions workflow can redeploy on push.
+
 ## Security notes
 
 - The `X-Api-Key` header is the actual access control on this server — treat the value
@@ -209,10 +238,12 @@ Desktop folder) - it extracts real text only, it does not OCR scanned/image-only
   posts on the live site. Same rules: `.env` only, never committed, never pasted
   publicly. `publish_to_wordpress` defaults to `status="draft"` specifically so a bad
   draft never goes live by accident — treat `status="publish"` as a deliberate action.
-- DNS-rebinding host/origin checks are left off deliberately, since the ngrok hostname
-  changes per run and can't be pinned in advance. That's a reasonable tradeoff for a
-  personal single-user tool behind a temporary tunnel URL + API key — it would NOT be
-  appropriate for a permanent public deployment without also locking down allowed hosts.
+- DNS-rebinding host/origin checks are off by default, since the ngrok hostname changes
+  per run and can't be pinned in advance for local dev - the `X-Api-Key` header is the
+  real access boundary there. Set `MCP_ALLOWED_HOST` (e.g. to `<app>.fly.dev`) to re-enable
+  host/origin pinning once the server has a fixed public hostname, as it does on Fly -
+  running with a permanent public URL and no host pin would NOT be an appropriate
+  tradeoff the way it is for a temporary tunnel.
 - Nothing is overwritten in place by `propose_updates`. `apply_updates` backs up the
   previous live version to `_backups/<path>/<timestamp>.md` before writing, so any
   applied change is reversible by hand.

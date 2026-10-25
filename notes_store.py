@@ -9,12 +9,16 @@ and a path-traversal bug, so every read/write goes through it.
 from __future__ import annotations
 
 import difflib
+import logging
 import re
+import subprocess
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
+
+logger = logging.getLogger(__name__)
 
 MAX_BODY_CHARS = 100_000  # per-note cap when returning content in a batch, to keep batch responses bounded.
 # Sized for the ~2,000-2,500 word/question depth target (a 5-question unit runs
@@ -98,6 +102,51 @@ class QualityResult:
     title: str | None
     passed: bool
     issues: list[str] = field(default_factory=list)
+
+
+def _git_sync_push(kb_root: Path, rel_path: str, message: str) -> None:
+    """Best-effort: commit+push a single note's change back to KB_ROOT's own git remote,
+    for deployments (e.g. Fly, cloning bugignore/question-factory) where KB_ROOT is a real
+    git checkout. No-op when it isn't (e.g. local dev against a plain folder) - detected by
+    walking up from kb_root looking for a .git dir, never assumed from KB_ROOT itself since
+    it's commonly a subdirectory of the actual repo root (here: Automation/knowledge-base
+    inside the question-factory checkout).
+
+    Scoped to exactly one file per call (`git add <rel_path>`, never `-A`) so this can't
+    sweep in unrelated in-progress changes that happen to be sitting in the same working
+    tree. Must never raise - this is a sync convenience, not a correctness requirement for
+    the write it follows."""
+    repo_root = kb_root
+    while not (repo_root / ".git").exists():
+        if repo_root.parent == repo_root:
+            return
+        repo_root = repo_root.parent
+
+    try:
+        full_rel = (kb_root / rel_path).resolve().relative_to(repo_root.resolve()).as_posix()
+
+        def _run(*args: str) -> subprocess.CompletedProcess:
+            return subprocess.run(
+                ["git", *args], cwd=repo_root, capture_output=True, text=True, timeout=30
+            )
+
+        _run("add", "--", full_rel)
+        if _run("diff", "--cached", "--quiet").returncode == 0:
+            return  # nothing staged - e.g. deleting a file git never tracked
+
+        result = _run("commit", "-m", message)
+        if result.returncode != 0:
+            logger.warning("git-sync commit failed for %s: %s", rel_path, result.stderr.strip())
+            return
+        result = _run("pull", "--rebase", "--autostash")
+        if result.returncode != 0:
+            logger.warning("git-sync pull --rebase failed for %s: %s", rel_path, result.stderr.strip())
+            return
+        result = _run("push")
+        if result.returncode != 0:
+            logger.warning("git-sync push failed for %s: %s", rel_path, result.stderr.strip())
+    except Exception as exc:  # noqa: BLE001 - best-effort, must never break the caller's write
+        logger.warning("git-sync failed for %s: %s", rel_path, exc)
 
 
 class NotesStore:
@@ -364,6 +413,7 @@ class NotesStore:
         live_full.write_text(staged_full.read_text(encoding="utf-8"), encoding="utf-8")
         staged_full.unlink()
 
+        _git_sync_push(self.kb_root, rel_path, f"Update note: {Path(rel_path).stem}")
         return {"path": rel_path, "backup_path": backup_path}
 
     def discard_staged(self, rel_path: str) -> None:
@@ -386,4 +436,5 @@ class NotesStore:
         backup_path = str(backup_full.relative_to(self.backup_root.parent).as_posix())
 
         live_full.unlink()
+        _git_sync_push(self.kb_root, rel_path, f"Delete note: {Path(rel_path).stem}")
         return {"path": rel_path, "backup_path": backup_path}

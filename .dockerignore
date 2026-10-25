@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.git/
+_staging/
+_backups/
+_staging_quiz/
+_imported_quiz/
+_quiz_index/
+# Course-notes data, not wired into any tool yet (see README) - excluding keeps the
+# image lean. Remove this line once that vertical is actually served.
+knowledge-base/
