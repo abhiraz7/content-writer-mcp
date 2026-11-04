@@ -364,7 +364,27 @@ def submit_quiz_csv(filename: str, csv_text: str) -> dict:
             f"got:      {','.join(header)}"
         )
 
-    row_count = sum(1 for _ in reader)
+    # Mirrors question-factory/index.html's own Topic-required fix: a blank
+    # topic, or a topic that just repeats the subject label, is exactly the
+    # bug that put PEDAGOGY/PEDAGOGY rows in the live DB. Reject both here too,
+    # since this path bypasses that browser tool entirely.
+    subject_col = QUESTION_FACTORY_CSV_COLUMNS.index("subject")
+    topic_col = QUESTION_FACTORY_CSV_COLUMNS.index("topic")
+    row_count = 0
+    for row in reader:
+        row_count += 1
+        if len(row) != len(QUESTION_FACTORY_CSV_COLUMNS):
+            raise QFApiError(
+                f"row {row_count}: {len(row)} columns (needs {len(QUESTION_FACTORY_CSV_COLUMNS)})"
+            )
+        topic = row[topic_col].strip()
+        if not topic:
+            raise QFApiError(f"row {row_count}: topic is empty - every row needs its own sub-topic")
+        if topic == row[subject_col].strip():
+            raise QFApiError(
+                f"row {row_count}: topic equals subject (\"{topic}\") - topic must be the specific "
+                "sub-topic, never a copy of the subject label"
+            )
     if row_count == 0:
         raise QFApiError("csv_text has a header but no data rows")
 
