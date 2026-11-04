@@ -28,7 +28,7 @@ else
   git -C "$QF_DIR" pull --rebase --autostash || echo "WARNING: pull failed, continuing with existing checkout" >&2
 fi
 
-# Keep the remote URL current (token can be rotated via `fly secrets set` + redeploy).
+# Keep the remote URL current (token can be rotated via the host's secret store + redeploy).
 git -C "$QF_DIR" remote set-url origin "$AUTH_URL"
 
 export KB_ROOT="$QF_DIR/Automation/knowledge-base"

@@ -75,8 +75,8 @@ else:
 API_KEY = os.environ.get("MCP_API_KEY")
 HOST = os.environ.get("MCP_HOST", "127.0.0.1")
 PORT = int(os.environ.get("MCP_PORT", "8420"))
-# Set this to a fixed public hostname (e.g. "foo.fly.dev") once the server has one, to
-# re-enable host/origin pinning - see the comment on TransportSecuritySettings below.
+# Set this to a fixed public hostname once the server has one, to re-enable
+# host/origin pinning - see the comment on TransportSecuritySettings below.
 ALLOWED_HOST = os.environ.get("MCP_ALLOWED_HOST")
 
 # AI SEO Connector (examnotespdf.in's own WordPress plugin) - publishing target.
@@ -1190,8 +1190,8 @@ class ApiKeyMiddleware(BaseHTTPMiddleware):
         self.api_key = api_key
 
     async def dispatch(self, request: Request, call_next):
-        # Unauthenticated on purpose: Fly's health check and Docker HEALTHCHECK hit this
-        # with no headers at all, and it reveals nothing beyond "process is up".
+        # Unauthenticated on purpose: the host's health check and Docker HEALTHCHECK
+        # hit this with no headers at all, and it reveals nothing beyond "process is up".
         if request.url.path == "/health":
             return await call_next(request)
         # ChatGPT's "Add custom MCP server" form only offers OAuth or no-auth - it can't
@@ -1212,7 +1212,7 @@ def build_app():
     # (127.0.0.1/localhost), restricting the Host header to localhost variants - which
     # breaks requests forwarded through ngrok under its own hostname. Local dev (no
     # MCP_ALLOWED_HOST set) keeps this disabled for that reason - ApiKeyMiddleware is the
-    # real access boundary there. Once the server has a fixed public hostname (e.g. a Fly
+    # real access boundary there. Once the server has a fixed public hostname (an always-on
     # deployment), set MCP_ALLOWED_HOST to it to re-enable host/origin pinning instead of
     # staying open to any Host header.
     # json_response=True: plain JSON per request instead of SSE. None of these tools need

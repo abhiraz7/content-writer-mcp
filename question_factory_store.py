@@ -7,7 +7,7 @@ API (https://docs.github.com/en/rest/repos/contents) - the same API
 GitHub's own web "edit file" button uses. One call in, one commit out.
 There is deliberately no local git clone anywhere in this module: no
 checkout to keep in sync, no working-tree state, no dependency on local
-disk. The same code runs identically here and in the Fly container.
+disk. The same code runs identically here and on any always-on deployment.
 
 Mirrors notes_store.py/quiz_store.py's separation of concerns and
 AiseocError/QuizImportError's error-handling shape (server.py): every
@@ -81,7 +81,8 @@ class QFApiError(RuntimeError):
 
 def _token() -> str:
     """Resolve a GitHub token: GIT_KB_TOKEN from .env if set (already
-    documented there for the Fly KB clone - reused as-is here), else fall
+    documented there for the always-on deployment's KB clone - reused as-is
+    here), else fall
     back to the locally-authenticated `gh` CLI (confirmed as a
     question-factory collaborator with push access). Cached for
     _TOKEN_CACHE_TTL so a batch of calls doesn't re-shell out to `gh`

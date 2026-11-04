@@ -200,34 +200,36 @@ of repeat.
 `extract_pdf_text` reads a PDF anywhere under `PDF_ROOT` (defaults to the user's
 Desktop folder) - it extracts real text only, it does not OCR scanned/image-only PDFs.
 
-## Cloud deployment (Fly.io) — no ngrok needed
+## Cloud deployment — no ngrok needed
 
 Steps 2-4 above (local `server.py` + ngrok) are the local-dev path and still work. For a
 permanent server that doesn't need your machine on or ngrok's URL re-pasted into ChatGPT
-after every restart, this repo also deploys to Fly.io as a small always-on container:
+after every restart, `Dockerfile` and `entrypoint.sh` build a small always-on container
+that runs on any host offering a persistent volume - no platform-specific config is
+checked into this repo (there used to be a Fly.io one; it's been removed), so add
+whichever deploy config your chosen host needs when you pick it.
 
-- `Dockerfile` / `entrypoint.sh` / `fly.toml` / `.github/workflows/deploy.yml` are all
-  already in this repo - `fly deploy` (or a push to `main`, via the Actions workflow)
-  builds and ships it.
-- **`KB_ROOT` is different on Fly.** `entrypoint.sh` clones
-  `github.com/bugignore/question-factory` onto a persistent volume at container start and
-  sets `KB_ROOT` to its `Automation/knowledge-base` subtree - the same exam-notes content
-  as local dev, just fetched fresh instead of read off your Desktop. `_backups/`,
+- **`KB_ROOT` is different in that container.** `entrypoint.sh` clones
+  `github.com/bugignore/question-factory` onto the persistent volume at container start
+  and sets `KB_ROOT` to its `Automation/knowledge-base` subtree - the same exam-notes
+  content as local dev, just fetched fresh instead of read off your Desktop. `_backups/`,
   `_staging/`, and the quiz equivalents get symlinked onto that same volume so they
   survive redeploys (the rest of `/app` is rebuilt from the image every deploy).
-- **`apply_updates`/`delete_note` push back.** `notes_store.py`'s `_git_sync_push` commits
-  each changed note straight to `question-factory` (pull-rebase-push, scoped to just that
-  one file) whenever `KB_ROOT` is itself a git checkout - true on Fly, a no-op for local
-  dev against a plain folder. This is on top of (not instead of) the existing
-  `_backups/` safety copy.
-- **Secrets move from `.env` to `fly secrets set`**: `MCP_API_KEY`, `MCP_HOST=0.0.0.0`,
-  `MCP_ALLOWED_HOST=<app>.fly.dev`, `AISEOC_API_TOKEN`, `QUIZ_IMPORT_SECRET`,
-  `WP_USERNAME`, `WP_APP_PASSWORD`, and one new one: `GIT_KB_TOKEN` - a fine-grained PAT
-  on the **`bugignore`** account scoped to just the `question-factory` repo (contents:
-  read/write), used by `entrypoint.sh` to clone/pull/push it. Don't reuse any token that's
-  ever sat exposed anywhere else - mint a fresh one for this.
-- The `content-writer-mcp` GitHub repo itself (this code) is separate, under `abhiraz7`,
-  with `FLY_API_TOKEN` as a repo secret so the Actions workflow can redeploy on push.
+- **`apply_updates`/`delete_note` push back - but only if that actually works.**
+  `notes_store.py`'s `_git_sync_push` commits each changed note straight to
+  `question-factory` (pull-rebase-push, scoped to just that one file) whenever `KB_ROOT`
+  is itself a git checkout with the file already tracked. `Automation/knowledge-base/`
+  has been `.gitignore`d in that repo since 2026-09-12 ("local research notes, never
+  meant to be committed"), so a clean clone has nothing to `git add` and this silently
+  no-ops - same as local dev against a plain folder. Verify this before relying on it
+  rather than assuming it behaves like an older deployment might have.
+- **Secrets move from `.env` to whatever secret store your host provides**:
+  `MCP_API_KEY`, `MCP_HOST=0.0.0.0`, `MCP_ALLOWED_HOST=<your-public-hostname>`,
+  `AISEOC_API_TOKEN`, `QUIZ_IMPORT_SECRET`, `WP_USERNAME`, `WP_APP_PASSWORD`, and one new
+  one: `GIT_KB_TOKEN` - a fine-grained PAT on the **`bugignore`** account scoped to just
+  the `question-factory` repo (contents: read/write), used by `entrypoint.sh` to
+  clone/pull/push it. Don't reuse any token that's ever sat exposed anywhere else - mint
+  a fresh one for this.
 
 ## Security notes
 
@@ -240,10 +242,10 @@ after every restart, this repo also deploys to Fly.io as a small always-on conta
   draft never goes live by accident — treat `status="publish"` as a deliberate action.
 - DNS-rebinding host/origin checks are off by default, since the ngrok hostname changes
   per run and can't be pinned in advance for local dev - the `X-Api-Key` header is the
-  real access boundary there. Set `MCP_ALLOWED_HOST` (e.g. to `<app>.fly.dev`) to re-enable
-  host/origin pinning once the server has a fixed public hostname, as it does on Fly -
-  running with a permanent public URL and no host pin would NOT be an appropriate
-  tradeoff the way it is for a temporary tunnel.
+  real access boundary there. Set `MCP_ALLOWED_HOST` to your deployment's fixed public
+  hostname to re-enable host/origin pinning once the server has one - running with a
+  permanent public URL and no host pin would NOT be an appropriate tradeoff the way it is
+  for a temporary tunnel.
 - Nothing is overwritten in place by `propose_updates`. `apply_updates` backs up the
   previous live version to `_backups/<path>/<timestamp>.md` before writing, so any
   applied change is reversible by hand.

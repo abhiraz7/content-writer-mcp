@@ -106,8 +106,9 @@ class QualityResult:
 
 def _git_sync_push(kb_root: Path, rel_path: str, message: str) -> None:
     """Best-effort: commit+push a single note's change back to KB_ROOT's own git remote,
-    for deployments (e.g. Fly, cloning bugignore/question-factory) where KB_ROOT is a real
-    git checkout. No-op when it isn't (e.g. local dev against a plain folder) - detected by
+    for deployments (e.g. an always-on host cloning bugignore/question-factory) where
+    KB_ROOT is a real git checkout. No-op when it isn't (e.g. local dev against a plain
+    folder) - detected by
     walking up from kb_root looking for a .git dir, never assumed from KB_ROOT itself since
     it's commonly a subdirectory of the actual repo root (here: Automation/knowledge-base
     inside the question-factory checkout).
