@@ -14,7 +14,7 @@ focus_keyword: "workplace accommodations autism"
 
 # Reasonable Accommodations in Vocational and Work Settings Using Structure and Visual Supports
 
-## प्रश्न: Vocational और work settings में reasonable accommodations की आवश्यकता समझाइए। Structure तथा visual supports से काम में access और independence कैसे बढ़ती है? (10 marks — Explain)
+## प्रश्न: Vocational और work settings में reasonable accommodations की आवश्यकता समझाइए। Structure तथा visual supports से काम में access और independence कैसे बढ़ती है? (10 marks: Explain)
 
 **Intro:** Vocational training और employment में technical skill के साथ task sequence समझना, work quality कायम रखना, materials व्यवस्थित करना, schedule follow करना और clarification माँगना भी जरूरी हो सकता है। **Reasonable accommodation** उपयुक्त adjustment है जो trainee या employee को essential work activities तक fair access और participation देता है। इसका चयन व्यक्ति की जरूरत और वास्तविक job demand के अनुसार होना चाहिए।
 
@@ -28,7 +28,7 @@ focus_keyword: "workplace accommodations autism"
 
 - **Step-by-step instructions:** Photographs या checklist multi-step process को स्पष्ट करती है। *Eg: stockroom task में item code check, count, location match, shelf पर रखना और record update करना।*
 - **Labels and diagrams:** tools, products और storage की सही पहचान में मदद करते हैं। Colour coding के साथ text या shape cue भी दें, ताकि meaning केवल colour पर निर्भर न हो।
-- **Quality standards:** Sample product या inspection checklist expected result को स्पष्ट करता है—जैसे quantity, seal, label position और final check।
+- **Quality standards:** Sample product या inspection checklist expected result को स्पष्ट करता है: जैसे quantity, seal, label position और final check।
 - **Work schedule:** Shift board, calendar या digital reminder tasks, breaks और deadlines दिखाते हैं। कई requests साथ आने पर priority list अस्पष्टता घटा सकती है।
 - **Change cue:** जब assignment बदलता है, revised sequence या direct supervisor confirmation उपलब्ध हो। Flexibility का अर्थ बार-बार unclear instructions देना नहीं।
 - **Communication support:** Standard handover format, concise written direction या accessible AAC/writing method request, correction, safety concern और help-seeking में उपयोगी है।

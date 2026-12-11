@@ -14,7 +14,7 @@ focus_keyword: "assistive technology motor sensory"
 
 # Assistive Technology to Address Motor, Sensory and Other Concerns
 
-## प्रश्न: Motor, sensory और अन्य functional concerns के लिए AT कैसे चुनी जाती है? Tools और assessment के उदाहरण दीजिए। (15 marks — Explain)
+## प्रश्न: Motor, sensory और अन्य functional concerns के लिए AT कैसे चुनी जाती है? Tools और assessment के उदाहरण दीजिए। (15 marks: Explain)
 
 **Intro:** Assistive Technology (AT) उस समय उपयोगी होती है जब motor, sensory या अन्य functional barriers व्यक्ति की daily activities और participation कठिन बनाते हैं। Tool कोई physical adaptation, software feature, communication support या environmental control हो सकता है। Selection task, learner preference और actual barrier के आधार पर होना चाहिए।
 

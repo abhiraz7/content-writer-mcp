@@ -18,7 +18,7 @@ focus_keyword: "ASD DSM ICD characteristics"
 
 **Question (10 marks): Explain the main diagnostic characteristics of ASD according to DSM-5-TR.**
 
-**Answer —** **DSM-5-TR** यानी *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision* मानसिक स्वास्थ्य स्थितियों के clinical diagnosis के लिए मानदंड देता है। इसमें ASD के लिए दो core domains देखे जाते हैं: social communication/social interaction में persistent differences और restricted/repetitive behaviour, interests या activities के patterns।
+**Answer:** **DSM-5-TR** यानी *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision* मानसिक स्वास्थ्य स्थितियों के clinical diagnosis के लिए मानदंड देता है। इसमें ASD के लिए दो core domains देखे जाते हैं: social communication/social interaction में persistent differences और restricted/repetitive behaviour, interests या activities के patterns।
 
 ### Domain A: Social communication and interaction
 
@@ -47,7 +47,7 @@ DSM-5-TR के अनुसार Domain A के सभी तीन aspects �
 
 **Question (4–5 marks): Compare DSM-5-TR and ICD-11 in autism classification.**
 
-**Answer —** **ICD-11** यानी *International Classification of Diseases, Eleventh Revision* विश्व स्वास्थ्य संगठन की disease classification है। दोनों frameworks clinical classification में काम आते हैं, लेकिन उनकी structure और terminology पूरी तरह एक जैसी नहीं है।
+**Answer:** **ICD-11** यानी *International Classification of Diseases, Eleventh Revision* विश्व स्वास्थ्य संगठन की disease classification है। दोनों frameworks clinical classification में काम आते हैं, लेकिन उनकी structure और terminology पूरी तरह एक जैसी नहीं है।
 
 | Basis | DSM-5-TR | ICD-11 |
 |---|---|---|
@@ -62,7 +62,7 @@ DSM-5-TR के अनुसार Domain A के सभी तीन aspects �
 
 **Question (6–8 marks): Describe restricted and repetitive patterns in ASD and explain their educational significance.**
 
-**Answer —** Restricted and repetitive patterns, DSM-5-TR के दूसरे core domain का हिस्सा हैं। इनमें movement, speech, routine, focused interests और sensory response के कुछ recurring patterns शामिल होते हैं।
+**Answer:** Restricted and repetitive patterns, DSM-5-TR के दूसरे core domain का हिस्सा हैं। इनमें movement, speech, routine, focused interests और sensory response के कुछ recurring patterns शामिल होते हैं।
 
 1. **Repetitive movements or speech:** repeated movements, object use या words/phrases की पुनरावृत्ति हो सकती है।
 2. **Routine and predictability:** familiar sequence से सुरक्षा या समझ मिल सकती है; अचानक change पर transition कठिन हो सकता है।

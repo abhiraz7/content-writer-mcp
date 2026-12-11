@@ -14,7 +14,7 @@ focus_keyword: "teaching strategies autism"
 
 # Teaching Strategies: Structure, Reinforcement, Task Analysis, Prompting, Fading, Shaping and Chaining
 
-## प्रश्न: Explain the major teaching strategies used for skill acquisition in autistic learners. (15 marks — Explain)
+## प्रश्न: Explain the major teaching strategies used for skill acquisition in autistic learners. (15 marks: Explain)
 
 **Intro:** **Teaching strategies** ऐसी योजनाबद्ध तकनीकें हैं जिनसे complex skills को समझने योग्य बनाया जाता है और learner को practice तथा feedback मिलता है। Strategy का चयन लक्ष्य, learner की current performance, communication और environment के आधार पर होता है। उदाहरण के लिए self-care routine में visual sequence, task analysis और prompt fading साथ उपयोग हो सकते हैं। उद्देश्य meaningful skill और independence बढ़ाना है, न कि हर response को adult control में रखना।
 

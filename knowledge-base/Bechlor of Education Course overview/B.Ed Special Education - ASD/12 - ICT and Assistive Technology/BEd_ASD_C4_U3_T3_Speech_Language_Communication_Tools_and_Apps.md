@@ -14,7 +14,7 @@ focus_keyword: "AAC apps autism"
 
 # Assistive Technology for Speech, Language and Communication: Tools and Apps
 
-## प्रश्न: Speech, language और communication के लिए AT tools तथा apps का वर्णन कीजिए। Selection और implementation में किन बातों का ध्यान रखा जाता है? (15 marks — Explain)
+## प्रश्न: Speech, language और communication के लिए AT tools तथा apps का वर्णन कीजिए। Selection और implementation में किन बातों का ध्यान रखा जाता है? (15 marks: Explain)
 
 **Intro:** Communication का उद्देश्य अपनी जरूरत, जानकारी, भावना, प्रश्न, पसंद और असहमति व्यक्त करना है। यह केवल spoken words तक सीमित नहीं। **Augmentative and Alternative Communication (AAC)** speech को supplement करता है या जरूरत पड़ने पर communication का दूसरा माध्यम देता है। Tool का चयन functional communication goal, access needs और learner preference के आधार पर होता है।
 

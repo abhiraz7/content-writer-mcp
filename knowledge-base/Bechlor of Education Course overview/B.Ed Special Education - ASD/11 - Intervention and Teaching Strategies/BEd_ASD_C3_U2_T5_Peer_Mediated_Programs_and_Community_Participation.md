@@ -14,9 +14,9 @@ focus_keyword: "peer mediated intervention autism"
 
 # Peer-Mediated Programmes and Strategies for Educational and Community Participation
 
-## प्रश्न: Peer-mediated programmes की प्रमुख विशेषताएँ समझाइए तथा educational और community settings में participation बढ़ाने की रणनीतियाँ बताइए। (10 marks — Explain)
+## प्रश्न: Peer-mediated programmes की प्रमुख विशेषताएँ समझाइए तथा educational और community settings में participation बढ़ाने की रणनीतियाँ बताइए। (10 marks: Explain)
 
-**Intro:** **Peer-mediated programme** में peers के बीच meaningful interaction और shared learning के अवसर बनाए जाते हैं। Teacher classmates को invitation देना, response का इंतजार करना, materials share करना और अलग communication modes पर respond करना सिखाता है। उद्देश्य reciprocal participation है—सिर्फ autistic learner को social rules सिखाना या हर interaction adult-led बनाना नहीं।
+**Intro:** **Peer-mediated programme** में peers के बीच meaningful interaction और shared learning के अवसर बनाए जाते हैं। Teacher classmates को invitation देना, response का इंतजार करना, materials share करना और अलग communication modes पर respond करना सिखाता है। उद्देश्य reciprocal participation है: सिर्फ autistic learner को social rules सिखाना या हर interaction adult-led बनाना नहीं।
 
 ### Programme की मुख्य विशेषताएँ
 
@@ -37,7 +37,7 @@ focus_keyword: "peer mediated intervention autism"
 
 Community settings में library, shop, public transport, park, sports club और recreation शामिल हो सकते हैं। यहाँ unfamiliar people, noise, waiting, signs और functional communication की demands आती हैं।
 
-1. **Plan a relevant activity:** learner की अपनी रुचि और goal से शुरुआत करें—जैसे library से preferred book borrow करना।
+1. **Plan a relevant activity:** learner की अपनी रुचि और goal से शुरुआत करें: जैसे library से preferred book borrow करना।
 2. **Preview the setting:** accessible itinerary, photographs, map या written steps दें। Help माँगने और agreed changes समझने का अभ्यास भी हो।
 3. **Prepare peers:** invitation देना, response के लिए pause करना और learner की communication का इंतजार करना सिखाएँ। AAC device learner के पास accessible रहे।
 4. **Support autonomy and safety:** supervision वास्तविक risk के अनुसार रखें। Learner को choice, break request और refusal communicate करने का अवसर दें।

@@ -14,13 +14,13 @@ focus_keyword: "visual strategies self care autism"
 
 # Using Visual Strategies in Home-Based Learning and Self-Care
 
-## प्रश्न: Home-based learning और self-care में visual strategies की उपयोगिता समझाइए। उपयुक्त उदाहरण भी दीजिए। (10 marks — Explain)
+## प्रश्न: Home-based learning और self-care में visual strategies की उपयोगिता समझाइए। उपयुक्त उदाहरण भी दीजिए। (10 marks: Explain)
 
 **Intro:** Home routines में communication, learning और daily living skills का स्वाभाविक अभ्यास होता है। **Visual schedule, task sequence, checklist, labels और choice board** learner को दिखाते हैं कि क्या करना है, कौन-सी वस्तु चाहिए और अगले step पर कैसे जाना है। सही support family की दिनचर्या के अनुकूल हो और learner की actual comprehension तथा preference से मेल खाए।
 
 ### मुख्य Visual Supports
 
-- **Visual schedule:** दिन या activity का क्रम दिखाता है—जैसे dressing, breakfast, bag check और leaving।
+- **Visual schedule:** दिन या activity का क्रम दिखाता है: जैसे dressing, breakfast, bag check और leaving।
 - **Task sequence:** routine के actions का क्रम बताती है, जैसे handwashing में tap, wet hands, soap, rinse और dry।
 - **Checklist:** जरूरी items या completed steps track करती है। School bag और study materials pack करने में उपयोगी हो सकती है।
 - **Labels and storage cues:** drawers, shelves या containers पर picture अथवा text learner को belongings ढूँढ़ने और वापस रखने में मदद करते हैं।
@@ -28,7 +28,7 @@ focus_keyword: "visual strategies self care autism"
 
 ### Home Learning में उपयोग
 
-Reading के लिए story map या word cards, maths के लिए number line या worked example, और science activity के लिए materials list या observation sequence दी जा सकती है। बड़े assignment को छोटी visible steps में बाँटना planning demand घटाता है। Visual scaffold concept learning का substitute नहीं—teacher को reasoning और understanding भी सिखानी होती है।
+Reading के लिए story map या word cards, maths के लिए number line या worked example, और science activity के लिए materials list या observation sequence दी जा सकती है। बड़े assignment को छोटी visible steps में बाँटना planning demand घटाता है। Visual scaffold concept learning का substitute नहीं: teacher को reasoning और understanding भी सिखानी होती है।
 
 ### Self-Care में उपयोग
 
@@ -48,7 +48,7 @@ Reading के लिए story map या word cards, maths के लिए num
 
 ### Worked Example: Preparing for School
 
-एक learner school bag में जरूरी items भूल जाता है। Family learner के साथ photographs वाली checklist चुनती है—books, water bottle, stationery और communication device। Items की storage locations तय रहती हैं और learner एक-एक item pack करके list mark करता है। शुरू में adult model देता है; बाद में learner स्वयं list check करता है। Timetable बदलने पर आवश्यक item list में जोड़ा जाता है और change समझाया जाता है।
+एक learner school bag में जरूरी items भूल जाता है। Family learner के साथ photographs वाली checklist चुनती है: books, water bottle, stationery और communication device। Items की storage locations तय रहती हैं और learner एक-एक item pack करके list mark करता है। शुरू में adult model देता है; बाद में learner स्वयं list check करता है। Timetable बदलने पर आवश्यक item list में जोड़ा जाता है और change समझाया जाता है।
 
 Progress इस बात से मापी जाती है कि learner checklist स्वयं इस्तेमाल कर पाता है और सही items तैयार करता है। Checklist बने रहना dependency नहीं; यह effective self-management tool हो सकता है।
 

@@ -14,7 +14,7 @@ focus_keyword: "advantages limitations educational technology"
 
 # Advantages and Limitations of Technology in Education
 
-## प्रश्न: Education में technology के प्रमुख advantages और limitations का मूल्यांकन कीजिए। (15 marks — Evaluate)
+## प्रश्न: Education में technology के प्रमुख advantages और limitations का मूल्यांकन कीजिए। (15 marks: Evaluate)
 
 **Intro:** Technology learning resources, communication, practice और assessment तक पहुँच बढ़ा सकती है। इसका प्रभाव इस बात पर निर्भर करता है कि tool learner के लिए accessible है या नहीं और क्या वह स्पष्ट learning goal पूरा करता है। इसलिए लाभों को limitations, cost और responsible use के साथ देखना चाहिए।
 
@@ -52,7 +52,7 @@ Technology चुनते समय learning benefit, accessibility, usability,
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology
+- UNESCO. (2023). *Global Education Monitoring Report: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology
 - World Health Organization & UNICEF. (2022). *Global Report on Assistive Technology*. https://www.who.int/publications/i/item/9789240049451
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 - National Institute of Standards and Technology. *AI Risk Management Framework*. https://www.nist.gov/itl/ai-risk-management-framework

@@ -46,7 +46,7 @@ Recreation में library club, gardening, sports, art, volunteering, cultura
 
 ### Environmental and institutional supports
 
-Clear signage, quiet waiting options, predictable appointments और accessible information participation बढ़ा सकते हैं। Staff learner से सीधे बात करें, adequate wait time दें और communication supports स्वीकार करें। Review में learner की preference, comfort, contribution और satisfaction देखें—not just attendance.
+Clear signage, quiet waiting options, predictable appointments और accessible information participation बढ़ा सकते हैं। Staff learner से सीधे बात करें, adequate wait time दें और communication supports स्वीकार करें। Review में learner की preference, comfort, contribution और satisfaction देखें: not just attendance.
 
 ### Worked Example
 

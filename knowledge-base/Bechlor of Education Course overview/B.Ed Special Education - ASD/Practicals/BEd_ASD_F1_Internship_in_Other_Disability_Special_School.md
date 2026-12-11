@@ -53,7 +53,7 @@ Hearing impairment setting में communication access और visual cues; vi
 
 RCI developmental milestones और behaviours पर report चाहता है। Communication, play, movement, adaptive routines, peer interaction, interests और task engagement को context सहित लिखें। “Learner ने group activity में दो बार turn लिया जब teacher ने visual turn card दिया” जैसे notes अधिक उपयोगी हैं, बजाय “social skills poor हैं” जैसे labels के।
 
-किसी एक session से developmental delay या diagnosis तय न करें। Formal tool का उपयोग तभी करें जब task authorised हो और supervisor सीधे guide करे। Observation के आधार पर teaching implication लिखें—जैसे instruction को छोटे steps में देना या response के लिए extra wait time देना—लेकिन clinical conclusion न निकालें।
+किसी एक session से developmental delay या diagnosis तय न करें। Formal tool का उपयोग तभी करें जब task authorised हो और supervisor सीधे guide करे। Observation के आधार पर teaching implication लिखें, जैसे instruction को छोटे steps में देना या response के लिए extra wait time देना, लेकिन clinical conclusion न निकालें।
 
 ## Inclusive-focused event में participation
 
@@ -82,8 +82,8 @@ Report generic disability theory से न भरें; अपनी actual ob
 
 ## Resources
 
-- [RCI B.Ed Special Education ASD curriculum 2024–25 — F1 Internship in Other Disability Special School (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
-- [Classroom Teaching Observation Template — Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf) — Indian observation-record example, not an F1 mandated form.
-- [Special school visit file for B.Ed. in Hindi — DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM) — university-specific visit-file illustration.
+- [RCI B.Ed Special Education ASD curriculum 2024–25: F1 Internship in Other Disability Special School (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
+- [Classroom Teaching Observation Template: Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf): Indian observation-record example, not an F1 mandated form.
+- [Special school visit file for B.Ed. in Hindi: DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM): university-specific visit-file illustration.
 
 Complete RCI ASD F1 cross-disability placement का endorsed-report demonstration इस session में verify नहीं हुआ।

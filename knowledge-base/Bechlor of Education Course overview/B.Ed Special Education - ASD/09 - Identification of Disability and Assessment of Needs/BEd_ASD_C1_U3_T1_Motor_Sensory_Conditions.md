@@ -18,7 +18,7 @@ focus_keyword: "autism motor and sensory conditions"
 
 **Question (10 marks): Discuss motor and sensory differences and explain their educational implications.**
 
-**Answer —** Autistic व्यक्तियों में movement और sensory experiences अलग-अलग हो सकते हैं। किसी learner को coordination या writing में support चाहिए हो सकता है; दूसरे learner को आवाज़, रोशनी, स्पर्श या movement के कारण task करना कठिन लग सकता है। ये needs सभी autistic लोगों में एक जैसी नहीं होतीं।
+**Answer:** Autistic व्यक्तियों में movement और sensory experiences अलग-अलग हो सकते हैं। किसी learner को coordination या writing में support चाहिए हो सकता है; दूसरे learner को आवाज़, रोशनी, स्पर्श या movement के कारण task करना कठिन लग सकता है। ये needs सभी autistic लोगों में एक जैसी नहीं होतीं।
 
 ### Motor functioning
 
@@ -61,7 +61,7 @@ Art class में glue के texture से असहज learner activity छ
 
 **Question (4–5 marks): Explain how a teacher can record and respond to motor or sensory needs.**
 
-**Answer —** **Functional assessment** का अर्थ है यह देखना कि किसी task या environment में व्यक्ति क्या कर पाता है, कहाँ बाधा आती है और कौन-सा support उपयोगी रहता है। इसका उद्देश्य केवल label देना नहीं, बल्कि अगला teaching step तय करना है।
+**Answer:** **Functional assessment** का अर्थ है यह देखना कि किसी task या environment में व्यक्ति क्या कर पाता है, कहाँ बाधा आती है और कौन-सा support उपयोगी रहता है। इसका उद्देश्य केवल label देना नहीं, बल्कि अगला teaching step तय करना है।
 
 1. **Activity:** कौन-सा task या daily activity कठिन है?
 2. **Context:** यह कब, कहाँ और किन demands के साथ होता है?

@@ -1,6 +1,6 @@
-# B.Ed. Special Education (ASD) — Course Units
+# B.Ed. Special Education (ASD): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Autism Spectrum Disorders (ASD)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Autism Spectrum Disorders (ASD)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the ASD specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Identification of Disability and Assessment of Needs
-Course Code: C1 (ASD)   Credits: 02   Hours: 60
+Course Code: C1 (ASD) Credits: 02 Hours: 60
 #### Unit 1. Introduction to Autism Spectrum Disorders (ASD)
 - 1.1 Autism Spectrum Disorder: Concept, Definition, Aetiology, prevalence and incidence
 - 1.2 Historical perspective and the shift to neurodiversity
@@ -52,7 +52,7 @@ Diagnostic Scale-Revised (RAADS-R), Social Responsiveness Scale, Second Edition
 - Developmental: (Infant-Toddler Checklist, Child Developmental Screening)
 - Psychological: (WISC, MISIC, Binet-Kamath, Raven’s Progressive Matrices, Seguin
 Form Board)
-- Adaptive and Functional: (Vineland Adaptive Behaviour Scales—Second Edition
+- Adaptive and Functional: (Vineland Adaptive Behaviour Scales: Second Edition
 (VABS-2); Verbal Behaviour Milestones Assessment and Placement Program (VB-
 MAPP)
 - Educational: Psycho-Educational Profile (PEP-R); Adolescents and Adults Psycho-
@@ -71,7 +71,7 @@ Learning Skills (ABLLS), BASIC-MR, and BASAL-MR
 - 5.5 Role of medication and alternative therapies
 
 ## C2 - Curriculum Development, Adaptation and Evaluation
-Course Code: C2 (ASD)   Credits: 02   Hours: 60
+Course Code: C2 (ASD) Credits: 02 Hours: 60
 #### Unit 1: Definition and Approaches to Curriculum Development
 - 1.1 Concept, meaning, and principles of curriculum development
 - 1.2 Types of curriculums: core, support, collateral, hidden and co-curriculum
@@ -114,7 +114,7 @@ not explicit rules, processes and procedures, social hierarchies and protocols)
 - 5.5 Leadership and self-advocacy
 
 ## C3 - Intervention and Teaching Strategies
-Course Code: C3 (ASD)   Credits: 02   Hours: 60
+Course Code: C3 (ASD) Credits: 02 Hours: 60
 #### Unit 1: Learning Characteristics, Teaching Techniques and Strategies
 - 1.1. Concept and meaning of learning characteristics and types of learners (visual learners,
 auditory learners, tactile, kinaesthetic learners)
@@ -159,7 +159,7 @@ Play, Engagement & Regulation (JASPER), Floortime)]
 and group teaching)
 
 ## C4 - ICT and Assistive Technology
-Course Code: C4 (ASD)   Credits: 02   Hours: 60
+Course Code: C4 (ASD) Credits: 02 Hours: 60
 #### Unit 1: Educational Technology
 - 1.1. Educational technology – definition, meaning, scope and current trends
 - 1.2. Use of technology in a teaching-learning environment
@@ -201,7 +201,7 @@ instead of Viva etc)
 - 5.5 Evaluation of the impact of technology: social, ethical and human
 
 ## C5 - Psychosocial and Family Issues
-Course Code: C5 (ASD)   Credits: 02   Hours: 60
+Course Code: C5 (ASD) Credits: 02 Hours: 60
 #### Unit 1: Transition from adolescence to adulthood for a person with ASD
 - 1.1 Individual transition plan
 - 1.2 Vocational training and higher education
@@ -240,34 +240,33 @@ Interactional programs
 - 5.5 Access to legal framework and government scheme
 
 ## E1 - Diversity and Inclusion
-Course Code: E1 (ASD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E1 (ASD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Development of TLMs and Lesson Planning
-Course Code: E2 (ASD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E2 (ASD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Preparing IEPs
-Course Code: E3 (ASD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E3 (ASD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Subject Teaching
-Course Code: E4 (ASD)   Credits: 04   Hours 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E4 (ASD) Credits: 04 Hours 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Internship in Other Disability Special School
-Course Code: F1 (ASD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (ASD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Supportive Skill Training - Assistive Technology, and Other Accessibility Measures
-Course Code: F2 (ASD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (ASD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship in Disability Specialisation
-Course Code: F3 (ASD)   Credits: 08   Hours: 240
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F3 (ASD) Credits: 08 Hours: 240
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship at Inclusive School
-Course Code: F4 (ASD)   Credits: 08   Hours: 240
-*(Practical course — no units in the RCI syllabus.)*
-
+Course Code: F4 (ASD) Credits: 08 Hours: 240
+*(Practical course: no units in the RCI syllabus.)*

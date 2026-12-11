@@ -41,7 +41,7 @@ Deaf और hard-of-hearing learners में emergent literacy के लि�
 ### प्रश्न: Reading सीखने की prerequisites कौन-सी हैं?
 
 **उत्तर:**
-- **Language foundation:** शब्दों, concepts, sentence structure और narrative का अर्थ समझना—learner की accessible language mode में।
+- **Language foundation:** शब्दों, concepts, sentence structure और narrative का अर्थ समझना: learner की accessible language mode में।
 - **Print awareness:** पुस्तक, शब्द, letters, spacing और print के उपयोग को समझना।
 - **Alphabetic/orthographic knowledge:** लिखित अक्षरों/letter patterns और भाषा में उनके उपयोग के संबंध को समझना, जहाँ relevant हो।
 - **Vocabulary and comprehension:** शब्दों और sentences के अर्थ को समझना तथा prior knowledge से जोड़ना।
@@ -132,7 +132,7 @@ Reading difficulty को समझते समय देखें कि learn
 
 ### प्रश्न: Bilingual strategies reading को कैसे support कर सकती हैं?
 
-**उत्तर:** Bilingual/bimodal strategies learner की established language—जैसे ISL—और written language के बीच meaning bridge बनाती हैं। उदाहरण के लिए, text का concept पहले ISL में discuss किया जा सकता है, फिर written-language vocabulary और sentence structures पर काम करके learner से written response तैयार कराया जा सकता है।
+**उत्तर:** Bilingual/bimodal strategies learner की established language, जैसे ISL, और written language के बीच meaning bridge बनाती हैं। उदाहरण के लिए, text का concept पहले ISL में discuss किया जा सकता है, फिर written-language vocabulary और sentence structures पर काम करके learner से written response तैयार कराया जा सकता है।
 
 उपयोगी strategies:
 - ISL के माध्यम से text concept और prior knowledge पर चर्चा;

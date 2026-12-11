@@ -14,13 +14,13 @@ focus_keyword: "classroom management autism"
 
 # Classroom Management: Team Teaching, Shadow Teaching, Peer Engagement and Cooperative Learning
 
-## प्रश्न: Inclusive classroom management में team teaching, shadow teaching, peer engagement और cooperative learning की भूमिका समझाइए। (15 marks — Discuss)
+## प्रश्न: Inclusive classroom management में team teaching, shadow teaching, peer engagement और cooperative learning की भूमिका समझाइए। (15 marks: Discuss)
 
 **Intro:** Inclusive classroom management में space, routine, instruction और relationships को इस तरह व्यवस्थित किया जाता है कि हर learner को learning और participation का वास्तविक अवसर मिले। ASD के संदर्भ में clear expectations, accessible communication और sensory needs का ध्यान उपयोगी है। Adult support का उद्देश्य learner की जगह काम करना नहीं, बल्कि access और autonomy बढ़ाना है।
 
 ### Classroom को Accessible बनाना
 
-- **Clear expectations:** अस्पष्ट निर्देश जैसे “अच्छे से काम करो” की जगह observable steps बताएँ—worksheet खोलें, पहले तीन प्रश्न हल करें और फिर completed tray में रखें।
+- **Clear expectations:** अस्पष्ट निर्देश जैसे “अच्छे से काम करो” की जगह observable steps बताएँ: worksheet खोलें, पहले तीन प्रश्न हल करें और फिर completed tray में रखें।
 - **Predictable routines:** Visual schedule, transition notice और task sequence learner को अगली activity समझने में मदद करते हैं। Plan बदले तो क्या बदला है यह स्पष्ट करें।
 - **Accessible environment:** Background noise, visibility, seating, materials तक पहुँच और break option को task के अनुसार व्यवस्थित करें।
 - **Responding to distress:** Participation में बदलाव पर confusion, pain, sensory load, fatigue और unclear directions देखें। Help या break माँगने के accessible तरीके सिखाएँ; केवल quietness को success न मानें।
@@ -33,7 +33,7 @@ Effective teamwork के लिए roles पहले तय हों। द�
 
 ### Shadow Teaching
 
-**Shadow teacher** inclusive class में individual access support दे सकता है—जैसे visual schedule की ओर ध्यान दिलाना, materials तैयार करना, transition समझाना या clarification request करने में सहायता। वह subject teacher का स्थान नहीं लेता और learner के प्रत्येक response का उत्तर स्वयं नहीं देता।
+**Shadow teacher** inclusive class में individual access support दे सकता है: जैसे visual schedule की ओर ध्यान दिलाना, materials तैयार करना, transition समझाना या clarification request करने में सहायता। वह subject teacher का स्थान नहीं लेता और learner के प्रत्येक response का उत्तर स्वयं नहीं देता।
 
 - **Prompting:** जरूरत के अनुसार cue दें और learner को प्रतिक्रिया देने का समय दें।
 - **Natural participation:** peer को answer देने या interaction सम्भालने के बजाय learner से सीधे संवाद करने दें।

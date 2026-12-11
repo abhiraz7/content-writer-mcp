@@ -23,7 +23,7 @@ focus_keyword: "ICT in special education"
 
 ## Meaning of ICT Integration
 
-Special education में ICT integration का अर्थ है technology को learner के educational goals, functional abilities और access needs के अनुरूप शिक्षण में शामिल करना। केवल computer या smart board classroom में रख देना integration नहीं है। Tool को किसी वास्तविक उद्देश्य—जैसे पढ़ना, संवाद करना, लिखना, concepts समझना या स्वतंत्र रूप से task पूरा करना—से जोड़ना चाहिए।
+Special education में ICT integration का अर्थ है technology को learner के educational goals, functional abilities और access needs के अनुरूप शिक्षण में शामिल करना। केवल computer या smart board classroom में रख देना integration नहीं है। Tool को किसी वास्तविक उद्देश्य, जैसे पढ़ना, संवाद करना, लिखना, concepts समझना या स्वतंत्र रूप से task पूरा करना, से जोड़ना चाहिए।
 
 एक उपयोगी प्रक्रिया में learning goal पहचानना, learner की ताकत और barrier समझना, accessible tool चुनना, उसके उपयोग का अभ्यास कराना और परिणाम का मूल्यांकन करना शामिल है। Learner की राय और परिवार का input भी महत्वपूर्ण हो सकता है।
 

@@ -55,7 +55,7 @@ Learner train maps में रुचि रखता है और दूस�
 
 Assessment should consider choice, access, enjoyment and opportunity to contribute. A learner might prefer solitary reading, repeated construction play, swimming, music or another interest; these preferences deserve respect when safe. Curriculum can widen opportunities by showing learners new activities, but the aim is not to replace every preferred activity with a more typical one.
 
-Teach explicit practical skills when the learner wants to join a group activity—for example, how to read a game rule card, signal that a turn is finished, request a change or decline a role. Peers and activity leaders should also learn how to give clear instructions and accept different communication styles. Review whether the learner had a meaningful choice and whether the activity was enjoyable, not simply whether they followed every rule.
+Teach explicit practical skills when the learner wants to join a group activity: for example, how to read a game rule card, signal that a turn is finished, request a change or decline a role. Peers and activity leaders should also learn how to give clear instructions and accept different communication styles. Review whether the learner had a meaningful choice and whether the activity was enjoyable, not simply whether they followed every rule.
 
 ## Quick Revision
 
@@ -63,7 +63,7 @@ Teach explicit practical skills when the learner wants to join a group activity�
 - **Leisure:** Personal interests और free-time autonomy।
 - **Recreation:** Organised/community activities में participation।
 - **Teaching:** Choice, modelling, visual support और peer inclusion।
-- **Evaluation:** Enjoyment, access, agency और meaningful participation—केवल attendance नहीं।
+- **Evaluation:** Enjoyment, access, agency और meaningful participation: केवल attendance नहीं।
 
 ## References
 

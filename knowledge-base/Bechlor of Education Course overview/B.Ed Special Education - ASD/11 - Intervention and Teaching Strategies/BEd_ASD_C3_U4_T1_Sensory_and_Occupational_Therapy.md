@@ -14,14 +14,14 @@ focus_keyword: "occupational therapy autism"
 
 # Sensory and Occupational Therapy for Autistic Individuals
 
-## प्रश्न: Autistic individuals के लिए sensory और occupational therapy की भूमिका समझाइए। Assessment, interventions और outcome evaluation का वर्णन कीजिए। (15 marks — Discuss)
+## प्रश्न: Autistic individuals के लिए sensory और occupational therapy की भूमिका समझाइए। Assessment, interventions और outcome evaluation का वर्णन कीजिए। (15 marks: Discuss)
 
 **Intro:** **Sensory processing** में व्यक्ति sound, light, touch, smell, taste, movement, balance और body position से जुड़ी information notice करके respond करता है। Autistic individuals के sensory experiences daily living, learning, communication और community participation को प्रभावित कर सकते हैं। **Occupational Therapy (OT)** उन activities में meaningful participation बढ़ाने पर ध्यान देती है जिन्हें व्यक्ति करना चाहता है या जिनकी daily life में जरूरत है।
 
 ### Occupational Therapy का उद्देश्य
 
 1. **Occupational profile:** learner या adult की priorities, strengths, routines और barriers को समझना। Self-care, play, household tasks, study, work और community activities इसमें शामिल हो सकते हैं।
-2. **Task analysis:** वास्तविक setting में देखना कि difficulty कहाँ आती है—motor coordination, sequence, sensory conditions, instruction, tool या environment में।
+2. **Task analysis:** वास्तविक setting में देखना कि difficulty कहाँ आती है: motor coordination, sequence, sensory conditions, instruction, tool या environment में।
 3. **Functional goals:** goals observable और personally meaningful हों, जैसे dressing में steps पूरा करना, lunch container खोलना या suitable support के साथ dining area में भाग लेना।
 4. **Adaptation:** task, materials, environment और routine में बदलाव से participation को support करना।
 5. **Skill development:** modelling, graded practice, visual sequence और appropriate equipment के जरिए functional skills सिखाना।

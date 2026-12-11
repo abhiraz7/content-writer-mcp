@@ -36,7 +36,7 @@ Simulation, digital models और guided practice concepts स्पष्ट �
 
 ### Worked Example
 
-Learner को science report में observation, results और conclusion क्रम से लिखने हैं। Accessible template, labelled headings, typing या speech-to-text और checklist उसे report organise करने में मदद करते हैं। Teacher फिर भी science concepts और reasoning assess करता है—सिर्फ file submit होने को learning का प्रमाण नहीं मानता।
+Learner को science report में observation, results और conclusion क्रम से लिखने हैं। Accessible template, labelled headings, typing या speech-to-text और checklist उसे report organise करने में मदद करते हैं। Teacher फिर भी science concepts और reasoning assess करता है: सिर्फ file submit होने को learning का प्रमाण नहीं मानता।
 
 ## Select technology for a curriculum goal (6–8 marks)
 

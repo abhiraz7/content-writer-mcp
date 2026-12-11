@@ -1,6 +1,6 @@
-# B.Ed. Special Education (VI) — Course Units
+# B.Ed. Special Education (VI): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Visual Impairment (VI)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Visual Impairment (VI)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the VI specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Identification of Children with Visual Impairment and Assessment of Needs
-Course Code: C1 (VI)   Credits: 02   Duration: 60 Hrs
+Course Code: C1 (VI) Credits: 02 Duration: 60 Hrs
 #### Unit 1: Understanding Vision and Visual Impairment
 - 1.1 Process of seeing with basic concept of Refraction, visual acuity, visual field, fusion, depth
 perception, etc.
@@ -54,7 +54,7 @@ Disabilities)
 - 5.5 Multidisciplinary assessment of VIAD
 
 ## C2 - Curriculum, Adaptation and Strategies for Teaching Expanded Curriculum
-Course Code: C2 (VI)   Credits: 02   Hours: 60
+Course Code: C2 (VI) Credits: 02 Hours: 60
 #### Unit 1: Concept and Types of Curriculum
 - 1.1 Concept, Meaning and need for curriculum
 - 1.2 Curricular approaches in Special Education – developmental, functional, eclectic and
@@ -100,7 +100,7 @@ adaptation of traditional games)
 Visually Impaired in India
 
 ## C3 - Intervention and Teaching Strategies
-Course Code: C3 (VI)   Credits: 04   Hours: 60
+Course Code: C3 (VI) Credits: 04 Hours: 60
 #### Unit 1: Theoretical Perspectives
 - 1.1 Understanding Teaching Methods, Approaches, Strategies & Tactics
 - 1.2 Intervention – Concept, Scope and Importance
@@ -142,7 +142,7 @@ engagement
 illumination, non-reflecting surfaces and colour contrast
 
 ## C4 - Technology and Education of the Visually Impaired
-Course Code: C4 (VI)   Credits: 02   Hours: 60
+Course Code: C4 (VI) Credits: 02 Hours: 60
 #### Unit 1: Introducing Educational and Information Communication Technology
 - 1.1 Educational Technology & Assistive Technologies - Concept, Importance, and Scope
 - 1.2 Information and Communication Technology (ICT) - Concept and Scope for teaching-learning
@@ -195,7 +195,7 @@ Students with Visual Disabilities
 - 5.5 e-Classroom: Concept and Adaptations for Children with Visual Impairment
 
 ## C5 - Psycho-social and Family Issues
-Course Code: C5 (VI)   Credits: 02   Hours: 60
+Course Code: C5 (VI) Credits: 02 Hours: 60
 #### Unit 1: Family of a Child with Visual Impairment
 - 1.1 Birth of a child with visual impairment and its effect on parents and family dynamics
 - 1.2 Parenting styles: Overprotective, Authoritative, Authoritarian and Neglecting
@@ -229,35 +229,33 @@ Rehabilitation (CPR)
 - 5.4 Attitude of professionals in involving parents in IEP and IFSP
 
 ## E1 - Visits & Writing Reports
-Course Code: E1 (VI)   Credits: 2   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E1 (VI) Credits: 2 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Classroom Observation at Different Levels and of Different Subjects
-Course Code: E2 (VI)   Credits: 2   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E2 (VI) Credits: 2 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Lesson Planning & Development of TLM
-Course Code: E3 (VI)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E3 (VI) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Execution of Lesson (Teaching Practice)
-Course Code: E4 (VI)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E4 (VI) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Supportive Skill Training (Functional Academic Skills, Assistive Technologies and Other ECC Components)
-Course Code: F1 (VI)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (VI) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Internship in Disability Specialization
-Course Code: F2 (VI)   Credits: 10   Hours: 300
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (VI) Credits: 10 Hours: 300
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship at Inclusive School
-Course Code: F3 (VI)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F3 (VI) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship in Other Disability
-Course Code: F4 (VI)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
-
-
+Course Code: F4 (VI) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*

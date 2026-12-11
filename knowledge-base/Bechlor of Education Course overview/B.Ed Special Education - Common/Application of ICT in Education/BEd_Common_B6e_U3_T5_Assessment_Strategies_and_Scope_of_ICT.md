@@ -51,7 +51,7 @@ Portfolio में learner के work samples, drafts, audio/video presentatio
 
 ### Project and performance assessment
 
-Learner digital story, data report, accessible presentation, virtual experiment record या collaborative product बना सकता है। Rubric में subject understanding, use of evidence, process और communication criteria शामिल हो सकते हैं। Technology sophistication को subject achievement का substitute न बनने दें—कम संसाधन वाला learner यदि वही concept accessible non-digital form में दिखाता है तो assessment purpose के अनुसार equivalence पर विचार करें।
+Learner digital story, data report, accessible presentation, virtual experiment record या collaborative product बना सकता है। Rubric में subject understanding, use of evidence, process और communication criteria शामिल हो सकते हैं। Technology sophistication को subject achievement का substitute न बनने दें: कम संसाधन वाला learner यदि वही concept accessible non-digital form में दिखाता है तो assessment purpose के अनुसार equivalence पर विचार करें।
 
 ### Data analytics and progress monitoring
 

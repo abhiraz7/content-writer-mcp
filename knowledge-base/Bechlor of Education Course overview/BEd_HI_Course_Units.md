@@ -1,6 +1,6 @@
-# B.Ed. Special Education (HI) — Course Units
+# B.Ed. Special Education (HI): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Hearing Impairment (HI)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Hearing Impairment (HI)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the HI specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Identification of Disability and Assessment of Needs
-Course Code: C1 (HI)   Credits: 02   Hours: 60
+Course Code: C1 (HI) Credits: 02 Hours: 60
 #### Unit 1: Early Identification of Hearing Loss: Need and Strategies
 - 1.1 Need for and importance of early identification of hearing loss for preventing speech and
 language deprivation.
@@ -61,7 +61,7 @@ classroom assessment techniques (Conventional and Modern).
 Independent, dual purpose and constructivist perspective and adaptations.
 
 ## C2 - Curriculum Development, Adaptation and Evaluation
-Course Code: C2 (HI)   Credits: 02   Hours: 60
+Course Code: C2 (HI) Credits: 02 Hours: 60
 #### Unit 1: Curriculum and Its Designing
 - 1.1. Curriculum - Concept, Types and Models.
 - 1.2. Approaches and Steps for Curriculum designing.
@@ -95,10 +95,10 @@ Resources).
 - 5.5. Challenges in curricular evaluation.
 
 ## C3 - Intervention and Teaching Strategies
-Course Code: C3 (HI)   Credits: 02   Hours: 60
+Course Code: C3 (HI) Credits: 02 Hours: 60
 #### Unit 1: Need & Strategies for Early Intervention of Hearing Loss
 - 1.1 Parent-infant programmes for children with HI: Overview, need, requirements and plan
-of action.   Early Indian Sign Language Services for Infants and Parents for Language
+of action. Early Indian Sign Language Services for Infants and Parents for Language
 Development.
 - 1.2 Pre-school training programmes: Overview, need, requirements and plan of action.
 - 1.3 Individual speech-language therapy programmes: Overview, need, requirements, and plan of
@@ -142,7 +142,7 @@ and services.
 - 5.5 Child & Family Outcomes of Early Educational Intervention.
 
 ## C4 - Technology and Disability
-Course Code: C4 (HI)   Credits: 02   Hours: 60
+Course Code: C4 (HI) Credits: 02 Hours: 60
 #### Unit 1: Listening Devices and Classroom Acoustics
 - 1.1 Listening devices: Types (Individual & Group), functioning of hearing aids,
 classification of hearing aids based on style (body level, ear level), technology
@@ -176,7 +176,7 @@ Downloaded AV films, search engines, online learning material, Language Apps.
 impairment with additional/associating concerns.
 #### Unit 4: Technology for Facilitating Education
 - 4.1 Impact of Technology on Education: Evolving Trends.
-- 4.2 Technology    products    for   educational   purposes:    Listening   (Induction
+- 4.2 Technology products for educational purposes: Listening (Induction
 loop/FM/IR), Visual (Speech to text/text to speech) Audio-Visual (computer-
 based learning & self-learning packages, Multimedia).
 - 4.3 Technology Based Educational Services: Online learning, Web based learning,
@@ -194,7 +194,7 @@ availing funding and ways to overcome.
 - 5.5 Locating Human Resources for Services and Referrals
 
 ## C5 - Psycho-Social and Family Issues
-Course Code: C5 (HI)   Credits: 02   Hours: 60
+Course Code: C5 (HI) Credits: 02 Hours: 60
 #### Unit 1: Psychosocial Aspects and Disability
 - 1.1 Overview of psychosocial development; wellbeing and quality of life.
 - 1.2 Implications of hearing impairment on domains of psychosocial development.
@@ -233,34 +233,33 @@ their families.
 - 5.5 Nothing About Us, Without Us – Including Deaf Voices in the Discourse.
 
 ## E1 - Visits & Writing Reports
-Course Code: Area E1 (HI)   Credits: 2   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: Area E1 (HI) Credits: 2 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Classroom Observation at Different Levels and of Different Subjects
-Course Code: Area E2 (HI)   Credits: 2   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: Area E2 (HI) Credits: 2 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Lesson Planning & Development of TLM
-Course Code: Area E3 (HI)   Credits: 06   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: Area E3 (HI) Credits: 06 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Execution of Lesson (Teaching Practice)
-Course Code: Area E4 (HI)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: Area E4 (HI) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Supportive Skill Training (ISL & Assistive Technologies)
-Course Code: F1 (HI)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (HI) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Internship in Disability Specialization
-Course Code: F2 (HI)   Credits: 10   Hours: 300
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (HI) Credits: 10 Hours: 300
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship at Inclusive School
-Course Code: F3 (HI)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F3 (HI) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship in Other Disability
-Course Code: F4 (HI)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
-
+Course Code: F4 (HI) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*

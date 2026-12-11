@@ -56,7 +56,7 @@ Hearing loss का मतलब language सीखने की क्षमत
 
 **उत्तर:** **Natural language teaching** रोजमर्रा की activities, play, conversation और shared experiences में language learning opportunities बनाता है। Teacher learner की रुचि पर प्रतिक्रिया देता है, language model करता है और communication attempts को विस्तार देता है।
 
-उदाहरण: Snack के समय food choices, requesting, turn-taking और descriptive vocabulary पर काम करना। Deaf learner के लिए interaction उसकी accessible language—जैसे ISL—में होना चाहिए; केवल सुनने पर आधारित natural exposure पर्याप्त नहीं होगा यदि spoken language accessible नहीं है।
+उदाहरण: Snack के समय food choices, requesting, turn-taking और descriptive vocabulary पर काम करना। Deaf learner के लिए interaction उसकी accessible language, जैसे ISL, में होना चाहिए; केवल सुनने पर आधारित natural exposure पर्याप्त नहीं होगा यदि spoken language accessible नहीं है।
 
 ### प्रश्न: Structural method क्या है?
 
@@ -81,7 +81,7 @@ Hearing loss का मतलब language सीखने की क्षमत
 - **Questioning and conversation:** learner को choices, open-ended responses और reciprocal communication के अवसर।
 - **Storytelling/shared reading:** narrative, vocabulary और comprehension का अभ्यास।
 - **Role-play/dramatization:** language को practical/social contexts में उपयोग करना।
-- **Task-based teaching:** किसी meaningful goal—जैसे recipe follow करना या timetable समझना—के माध्यम से language।
+- **Task-based teaching:** किसी meaningful goal, जैसे recipe follow करना या timetable समझना, के माध्यम से language।
 - **Feedback and review:** response को respectful तथा specific feedback देना।
 - **AAC/ISL access:** learner की preferred communication mode के अनुसार resources उपलब्ध करना।
 
@@ -103,7 +103,7 @@ Hearing loss का मतलब language सीखने की क्षमत
 - **Part to whole and whole to part:** जरूरी components को समझाते हुए overall meaning/communication context भी बनाए रखना।
 - **Practice and revision:** skills को meaningful contexts में दोहराना और review करना।
 - **Learning by doing:** real activities, projects और communication practice के माध्यम से language उपयोग करना।
-- **Individual to group support:** पहले focused support, फिर group/real-context generalisation—यदि learner के लिए उपयुक्त हो।
+- **Individual to group support:** पहले focused support, फिर group/real-context generalisation: यदि learner के लिए उपयुक्त हो।
 - **Meaning before form, with explicit form teaching:** message का purpose स्पष्ट रखें और जरूरत के अनुसार language structure भी स्पष्ट रूप से सिखाएँ।
 
 इन maxims को learner की language access, age, preferences और assessment के अनुसार लचीले ढंग से लागू करें।

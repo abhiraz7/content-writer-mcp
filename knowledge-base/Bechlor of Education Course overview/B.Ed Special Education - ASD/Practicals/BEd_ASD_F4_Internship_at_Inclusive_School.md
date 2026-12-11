@@ -41,7 +41,7 @@ Supervisor और school mentor से dates, hours, class allocation, case-sele
 
 ## Inclusive classroom observation
 
-पहले whole-class lesson observe करें। Learning objective, instructions, lesson sequence, peer interaction, room layout, assessment और class teacher द्वारा understanding check करने का तरीका note करें। Existing strengths भी लिखें—visual supports, manipulatives, peer collaboration, accessible digital resources या flexible response formats।
+पहले whole-class lesson observe करें। Learning objective, instructions, lesson sequence, peer interaction, room layout, assessment और class teacher द्वारा understanding check करने का तरीका note करें। Existing strengths भी लिखें: visual supports, manipulatives, peer collaboration, accessible digital resources या flexible response formats।
 
 Observation में देखें:
 - क्या learner instructions और learning purpose access कर सकता है?
@@ -62,7 +62,7 @@ Supervisor और class teachers के साथ कम-से-कम चार
 
 ## Accommodation और modification
 
-**Accommodation** access का तरीका बदलता है—जैसे written instructions, additional time, seating, AAC या alternative response mode—बिना जरूरी रूप से learning outcome बदले। **Modification** curriculum content, complexity या expected outcome बदलता है। दोनों interchangeable नहीं हैं।
+**Accommodation** access का तरीका बदलता है, जैसे written instructions, additional time, seating, AAC या alternative response mode, बिना जरूरी रूप से learning outcome बदले। **Modification** curriculum content, complexity या expected outcome बदलता है। दोनों interchangeable नहीं हैं।
 
 हर recommendation के लिए लिखें:
 1. observed barrier;
@@ -114,10 +114,10 @@ Report वास्तविक placement evidence पर आधारित ह
 
 ## Resources
 
-- [RCI B.Ed Special Education ASD curriculum 2024–25 — F4 Internship at Inclusive School (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
-- [Directorate of Education, Government of NCT of Delhi — IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf) — Indian government example; host school’s approved form takes precedence.
-- [NCERT: Including Children with Autism in Primary Classrooms — Teacher’s Handbook (PDF)](https://ncert.nic.in/pdf/publication/otherpublications/Including_Children_with_Autism_in_Primary_Classrooms.pdf).
-- [Classroom Teaching Observation template — Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf).
-- [Inclusive Education B.Ed practical/assignment-file walkthrough — Study With Swati (YouTube)](https://www.youtube.com/watch?v=CXRiv6SyEds) — general practical-file example, not official RCI F4 model.
+- [RCI B.Ed Special Education ASD curriculum 2024–25: F4 Internship at Inclusive School (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
+- [Directorate of Education, Government of NCT of Delhi: IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf): Indian government example; host school’s approved form takes precedence.
+- [NCERT: Including Children with Autism in Primary Classrooms: Teacher’s Handbook (PDF)](https://ncert.nic.in/pdf/publication/otherpublications/Including_Children_with_Autism_in_Primary_Classrooms.pdf).
+- [Classroom Teaching Observation template: Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf).
+- [Inclusive Education B.Ed practical/assignment-file walkthrough: Study With Swati (YouTube)](https://www.youtube.com/watch?v=CXRiv6SyEds): general practical-file example, not official RCI F4 model.
 
 All RCI F4 requirements in one complete video demonstration was not verified in this session.

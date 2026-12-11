@@ -14,7 +14,7 @@ focus_keyword: "computer assisted instruction and AI"
 
 # Computer-Assisted and Computer-Managed Instruction, Cybernetics, E-Learning, Search Engines and AI
 
-## प्रश्न: CAI, CMI, cybernetics, e-learning, search engines और AI की शैक्षिक भूमिका समझाइए। (15 marks — Explain)
+## प्रश्न: CAI, CMI, cybernetics, e-learning, search engines और AI की शैक्षिक भूमिका समझाइए। (15 marks: Explain)
 
 **Intro:** Digital technology teaching में content प्रस्तुत करने, अभ्यास देने, progress व्यवस्थित करने, information खोजने और feedback के आधार पर अगले कदम तय करने में मदद कर सकती है। **Computer-Assisted Instruction (CAI)** और **Computer-Managed Instruction (CMI)** में मुख्य अंतर है: CAI सीखने की activity में सीधे सहायता करता है, जबकि CMI teaching और progress से जुड़ी information manage करता है।
 
@@ -70,7 +70,7 @@ Learner simulation में plant growth देखता है, quiz से �
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education — A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 - National Institute of Standards and Technology. *AI Risk Management Framework*. https://www.nist.gov/itl/ai-risk-management-framework
 - World Health Organization & UNICEF. (2022). *Global Report on Assistive Technology*. https://www.who.int/publications/i/item/9789240049451

@@ -24,7 +24,7 @@ Self-care में handwashing, toothbrushing, bathing, grooming, dressing, toi
 
 ### Privacy and body autonomy
 
-Learner को private and public spaces, private information, personal boundaries और मदद माँगने के तरीकों के बारे में स्पष्ट teaching दें। कौन-सी activities private हैं, कब door बंद करना है, और किस trusted person से assistance माँगनी है—इसे age-appropriate examples से समझाया जा सकता है। Privacy को शर्म या दंड से न जोड़ें; उद्देश्य dignity और safety है।
+Learner को private and public spaces, private information, personal boundaries और मदद माँगने के तरीकों के बारे में स्पष्ट teaching दें। कौन-सी activities private हैं, कब door बंद करना है, और किस trusted person से assistance माँगनी है: इसे age-appropriate examples से समझाया जा सकता है। Privacy को शर्म या दंड से न जोड़ें; उद्देश्य dignity और safety है।
 
 ### Consent and sexuality education
 
@@ -63,7 +63,7 @@ Independent-living goals may include using money, organising appointments, prepa
 - **Consent:** Informed choice, refusal और दूसरों के boundaries का सम्मान।
 - **Sexuality education:** Accurate, age-appropriate, accessible information।
 - **Independent living:** Domestic, money, time, health, travel और decision-making skills।
-- **Success:** Dignity, autonomy, safety और appropriate support—केवल “बिना मदद” नहीं।
+- **Success:** Dignity, autonomy, safety और appropriate support: केवल “बिना मदद” नहीं।
 
 ## References
 

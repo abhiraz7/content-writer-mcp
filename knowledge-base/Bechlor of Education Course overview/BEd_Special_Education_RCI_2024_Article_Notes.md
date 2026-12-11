@@ -1,4 +1,4 @@
-# B.Ed. Special Education (RCI 2024) — Article Notes
+# B.Ed. Special Education (RCI 2024): Article Notes
 
 *Source: Rehabilitation Council of India, B.Ed.Spl.Ed. Curriculum Framework, Norms, Regulations & Course Content, 2024 (rehabcouncil.nic.in). Universities may adapt the syllabus within RCI's limits.*
 

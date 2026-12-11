@@ -1,4 +1,4 @@
-# B.Ed. Special Education — Complete Syllabus
+# B.Ed. Special Education: Complete Syllabus
 
 Rehabilitation Council of India, *B.Ed.Spl.Ed. Curriculum Framework 2024* (two-year programme). Common courses apply to every student; Parts 2–7 hold the disability-specialisation courses (C, E, F).
 
@@ -136,56 +136,51 @@ Rehabilitation Council of India, *B.Ed.Spl.Ed. Curriculum Framework 2024* (two-y
 
 # Part 1: Common Courses (all specialisations)
 
-
 ## Common · 00 - Programme Framework, Norms & Regulations
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 4–11*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 4–11*
 
 ```text
                                          Index
 
+Sl. No. Details Page No.
 
-
-
-Sl. No.                                  Details                            Page No.
-
- 1.       Bachelor of Education - Special Education (B.Ed.Spl.Ed.)             2-7
+ 1. Bachelor of Education - Special Education (B.Ed.Spl.Ed.) 2-7
           Programme Framework
 
- 2.       Norms and Regulations                                                7-9
- 3.       Area A – Core Courses                                              10-40
+ 2. Norms and Regulations 7-9
+ 3. Area A – Core Courses 10-40
 
- 4.       Area B – Cross Disability and Inclusion Courses                    41-77
+ 4. Area B – Cross Disability and Inclusion Courses 41-77
 
- 5.       Area C – Disability Specialisation Courses
+ 5. Area C – Disability Specialisation Courses
 
-5a        Autism Spectrum Disorders                                          78-96
+5a Autism Spectrum Disorders 78-96
 
-5b        Hearing Impairment                                                 97-116
+5b Hearing Impairment 97-116
 
-5c        Intellectual Disability                                           117-135
+5c Intellectual Disability 117-135
 
-5d        Multiple Disabilities                                             136-152
+5d Multiple Disabilities 136-152
 
-5e        Specific Learning Disability                                      153-167
+5e Specific Learning Disability 153-167
 
- 5f       Visual Impairment                                                 168-185
+ 5f Visual Impairment 168-185
 
- 6.       Area D – Enhancement of Professional Capacities (EPC)             186-194
+ 6. Area D – Enhancement of Professional Capacities (EPC) 186-194
 
- 7        Area E- ASD, HI, ID, MD, SLD & VI                                 195-235
+ 7 Area E- ASD, HI, ID, MD, SLD & VI 195-235
 
- 8.       Area F- ASD, HI, ID, MD, SLD & VI                                 236-275
+ 8. Area F- ASD, HI, ID, MD, SLD & VI 236-275
 
- 9.                                                                           276
+ 9. 276
           Area G- EMPLOYABILITY SKILLS
-10.       Coordinator & Expert Committees                                     277
+10. Coordinator & Expert Committees 277
 ```
-
 
 ```text
  Bachelor of Education - Special Education (B.Ed. Spl.Ed.) Programme
 
-                                       I.   PREAMBLE
+                                       I. PREAMBLE
 
 Rightly said, ‘Teaching is a passion more than a profession and it creates all other
 professions by not just providing information, but also generating inspiration’. Therefore,
@@ -215,7 +210,7 @@ right of children with disabilities to preserve their identities.
        The Rehabilitation Council of India (RCI) established in 1992, is a statutory body. It
 functions under the Department of Empowerment of Persons with Disabilities (Divyangjan)
 (DoEPwD), Ministry of Social Justice & Empowerment, Govt. of India and is solely
-responsible for regulating       and monitoring the professional of development and other
+responsible for regulating and monitoring the professional of development and other
 training programs in the field of disability. These programs are offered both face to face and
 via distance mode through Open Universities across India. RCI also maintains and renews
 registrations of qualified personnel and professionals in its Central Rehabilitation Register
@@ -228,7 +223,6 @@ RPWD Act (2016) and the NEP (2020). The courses revised includes introduction to
 disabilities that would sensitise the learners about the 21 disabilities and its differential needs
 with respect to accessibility, reasonable accommodations and facilitating effective
 ```
-
 
 ```text
 participation. The course on education of children with disabilities that is based on the
@@ -250,7 +244,7 @@ skills to impart education and training effectively to children with disabilitie
 all other children. The programme is based on the provisions of RPWD Act (2016) and
 the National Education Policy, (NEP) (2020). After completing the B.Ed. (Special
 Education) programme the learners will:
-  a. Acquire   knowledge & skills about human development, contemporary
+  a. Acquire knowledge & skills about human development, contemporary
      Indian education, and pedagogy of various school subjects and assessment for
      learning.
   b. Acquire knowledge & skills about nature and educational needs of children
@@ -262,7 +256,6 @@ Education) programme the learners will:
      working with children with various disabilities in Special and inclusive settings.
   e. Enhance knowledge and skills for professional development.
 ```
-
 
 ```text
                                                  III. NOMENCLATURE
@@ -277,21 +270,21 @@ Education) programme the learners will:
                                            IV. PROGRAMME STRUCTURE
 
               B. Ed. Spl. Ed. (ASD/HI/ID/ MD/SLD/VI/) 2 Years
-Code         Area                                Courses      Credit    Hours     Instructional    Notional
-                                                 (Papers)                         Hours            Hours
-A            THEORY: Core Courses                5            10        300       285              15
-B            Cross Disability and Inclusive      6            12        360       300              60
+Code Area Courses Credit Hours Instructional Notional
+                                                 (Papers) Hours Hours
+A THEORY: Core Courses 5 10 300 285 15
+B Cross Disability and Inclusive 6 12 360 300 60
              Education Courses
-C            THEORY: Disability                  5            10         300      285              15
+C THEORY: Disability 5 10 300 285 15
              Specialisation Courses
-D            Enhancing Professional Capacities   3            6          180      90               90
+D Enhancing Professional Capacities 3 6 180 90 90
              (EPC) Courses
-E            Practical related to Cross-         4            16         480      -                480
+E Practical related to Cross- 4 16 480 - 480
              Disability and Inclusion
-F            Practical related to Disability     4            24         720      -                720
+F Practical related to Disability 4 24 720 - 720
              Specialization
-G            Employability Skills                 1             2           60      -              60
-             Total                                25            80          2400    960            1440
+G Employability Skills 1 2 60 - 60
+             Total 25 80 2400 960 1440
           * B5 & B6 are skill-based courses and each includes 45 Practical Hours.
           # 960 hours – Theory & 1440 hours – Practical (Weightage: 60% practical & 40 % Theory)
 
@@ -300,107 +293,96 @@ courses into semester pattern by maintaining the prescribed total hours and cred
 NCrF (2023) guidelines.
 
                                                AREA A: CORE COURSES
-    Course     Course Name                                                              Credit     Hours
+    Course Course Name Credit Hours
      Code
-      A1       Human Growth & Development                                                  2             60
-      A2       Contemporary India and Education                                            2             60
-      A3       Learning, Teaching and Assessment                                           2             60
-      A4       Pedagogy of Teaching (Special Reference to Disability) Any one              2             60
-               a : Science (Special Reference to Disability)
+      A1 Human Growth & Development 2 60
+      A2 Contemporary India and Education 2 60
+      A3 Learning, Teaching and Assessment 2 60
+      A4 Pedagogy of Teaching (Special Reference to Disability) Any one 2 60
+               a: Science (Special Reference to Disability)
                b: Mathematics (Special Reference to Disability)
                c: Social Studies (Special Reference to Disability)
-     A5        Pedagogy of Teaching (Special Reference to Disability) Any one              2             60
+     A5 Pedagogy of Teaching (Special Reference to Disability) Any one 2 60
                d: Hindi / Regional Language (Special Reference to Disability)
                e: English (Special Reference to Disability)
-               Total                                                                       10           300
+               Total 10 300
 ```
-
 
 ```text
              AREA B: CROSS DISABILITY AND INCLUSION
-Course                              Course Name                               Credit       Hours
+Course Course Name Credit Hours
  Code
-  B1      Introduction to Disabilities                                          2            60
-  B2      Introduction to Education of Students with Disabilities               2            60
-  B3      Equitable & Inclusive Education                                       2            60
-  B4      Life Skills across Life Span                                          2            60
-  B5      Supportive Skills for the Education of Children with Disabilities     2            60
-  B6      Skill-Based Optional Course (Anyone)                                  2            60
-                                                                                12           720
-
+  B1 Introduction to Disabilities 2 60
+  B2 Introduction to Education of Students with Disabilities 2 60
+  B3 Equitable & Inclusive Education 2 60
+  B4 Life Skills across Life Span 2 60
+  B5 Supportive Skills for the Education of Children with Disabilities 2 60
+  B6 Skill-Based Optional Course (Anyone) 2 60
+                                                                                12 720
 
          B6: Skill-based Optional Course (ANYONE)
-           A     Guidance and Counselling
-           B     Positive Behaviour Supports
-           C     Early Childhood Care & Education
-           D     Community-Based Rehabilitation
-           E     Application of ICT in Classroom
-           F     Disability, SEDGs, and Gender
-
+           A Guidance and Counselling
+           B Positive Behaviour Supports
+           C Early Childhood Care & Education
+           D Community-Based Rehabilitation
+           E Application of ICT in Classroom
+           F Disability, SEDGs, and Gender
 
                           AREA C: DISABILITY SPECIALIZATION COURSES
                                             ASD/HI/ID/MD/SLD/VI
-Course Course Name                                                             Credit        Hours
+Course Course Name Credit Hours
  Code
-  C1   Identification of Disability & Assessment of Needs (Disability             2            60
+  C1 Identification of Disability & Assessment of Needs (Disability 2 60
        Specialization)
-  C2   Curriculum Development, Adaptation and Evaluation (Disability              2            60
+  C2 Curriculum Development, Adaptation and Evaluation (Disability 2 60
        Specialization)
-  C3   Intervention & Teaching Strategies (Disability Specialization)            2             60
-  C4   ICT & Assistive Technology                                                2             60
-  C5   Psycho-Social and Family Issues                                           2             60
-                                                                   Total         10            300
-
-
+  C3 Intervention & Teaching Strategies (Disability Specialization) 2 60
+  C4 ICT & Assistive Technology 2 60
+  C5 Psycho-Social and Family Issues 2 60
+                                                                   Total 10 300
 
                 AREA D: ENHANCEMENT OF PROFESSIONAL CAPACITIES (EPC)
                         (Wherever applicable specific reference to disability shall be focused)
-Course    Course Name                                                            Credit         Hours
+Course Course Name Credit Hours
  Code
-  D1      Reading and Reflecting on Texts                                         2            60
-  D2      Drama and Art in Education                                              2            60
-  D3      Basic Research & Basic Statistics                                       2            60
-                                                                      Total       6            180
+  D1 Reading and Reflecting on Texts 2 60
+  D2 Drama and Art in Education 2 60
+  D3 Basic Research & Basic Statistics 2 60
+                                                                      Total 6 180
 ```
-
 
 ```text
   AREA E: PRACTICAL RELATED TO PEDAGOGY & DISABILITY SPECIALIZATION
-Course Course Name                                                         Credit#     Hours#
+Course Course Name Credit# Hours#
  Code
-  E1   Visits & Writing Reports (Special Schools, Therapy centres,
+  E1 Visits & Writing Reports (Special Schools, Therapy centres,
        Rehabilitation organisations, and Inclusive Schools)
-  E2   Classroom Observation at different levels and of different subjects
-  E3   Lesson Planning & Development of TLM
-  E4   Execution of Lesson (Teaching Practice)
-                                                                     Total    16           480
+  E2 Classroom Observation at different levels and of different subjects
+  E3 Lesson Planning & Development of TLM
+  E4 Execution of Lesson (Teaching Practice)
+                                                                     Total 16 480
 
  # Each disability specialization varies in requirements of practicals; hence the same has been worked
  out accordingly keeping the total number of credits and hours same. Details have been provided in the
  respective disability specialization sections of Practical I of E1 to E4.
 
-
-
                       AREA F: SUPPORTIVE SKILLS / SCHOOL INTERNSHIP
-Course Course Name                                                            Credit*       Hours*
+Course Course Name Credit* Hours*
  Code
-  F1     Supportive Skill Training (Assistive Technologies, Functional
+  F1 Supportive Skill Training (Assistive Technologies, Functional
          Academic Skills, etc.)
-  F2     Internship in Disability Specialization
-  F3     Internship at Inclusive School
-  F4     Internship in Other Disability
-                                                                      Total        24            720
+  F2 Internship in Disability Specialization
+  F3 Internship at Inclusive School
+  F4 Internship in Other Disability
+                                                                      Total 24 720
  Each disability specialization varies in requirements of Field engagements/internships; hence the same
  has been worked out accordingly keeping the total number of credits and hours the same. Details have
  been provided in the respective disability specialization sections of Practical II of F1 to F4.
 
                                 AREA G – EMPLOYABILITY SKILLS
 
-    Course Code                            Title                           Credit    Hours
-    G               Employability Skills                                   2         60
-
-
-
+    Course Code Title Credit Hours
+    G Employability Skills 2 60
 
                   V. ADEQUACY OF THE SPECIAL EDUCATION SYLLABI
         The syllabus prescribed for the B.Ed.Spl.Ed. is on the basis of minimum requirements
@@ -408,15 +390,12 @@ Course Course Name                                                            Cr
         B.Ed course can exercise flexibility in opting the number of papers without
         compromising on the adequacy and validity of the contents prescribed by the RCI.
 
-
-
                                  VI. DURATION OF THE COURSE
         The duration of the Course is two academic years, which can be completed in a
         maximum of three years from the date of admission to the programme. However, the
         University may exercise some flexibility as per University norms for other professional
         programmes.
 ```
-
 
 ```text
                       VII. WORKING DAYS & ATTENDANCE
@@ -437,7 +416,7 @@ other qualification equivalent thereto, are eligible for admission to the progra
 (b) The reservation and relaxation for SC/ST/OBC/PWD and other categories shall be as
 per the rules of the Central Government/ State Government, whichever is applicable.
 
-                                     IX.      ADMISSION
+                                     IX. ADMISSION
 Admission Procedure: as per University norms.
 
                               X. PROGRAMME PATTERN
@@ -463,9 +442,8 @@ Considering the infrastructural facilities needed for Special Education and base
 tasks such as supervising practicum.
 ```
 
-
 ```text
-       XIV.     CERTIFICATION AS A REGISTERED PROFESSIONAL
+       XIV. CERTIFICATION AS A REGISTERED PROFESSIONAL
 It is mandatory as per Section 13 of RCI Act for every teacher of special education to
 obtain a “Registered Professional Certificate” from the Rehabilitation Council of India
 to work in the field of special education in India. As continuous professional growth is
@@ -488,7 +466,7 @@ will be B.Ed.Spl.Ed. (HI). While issuing degree certificate, the Universities ar
 advised to clearly spell out the area of specialization and mention as a statement that
 the passed out can teach in all settings and other disabilities (cross disabilities)
 
-                           XVI.    PRACTICING SCHOOLS
+                           XVI. PRACTICING SCHOOLS
 Special & Inclusive School - Own Special School/ MoU with Special & Inclusive
 Schools or centres, preferably up to senior secondary school level recognised by State
 Government for the main disability area and permission to carry out practical in other
@@ -498,13 +476,12 @@ more than one programme in Special Education must have own Special School and
 MoU with other Special/Inclusive School for school engagement and field experience.
 ```
 
-
 ## Common · A1 - Human Growth & Development
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 13–15*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 13–15*
 
 Human Growth & Development
 
-Course Code: A1   Credits: 02   Hours: 60
+Course Code: A1 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -548,7 +525,6 @@ Language &communication, Social relationship)
 - 2.3 Humanistic Theory and Social Theory
 - 2.3.1 Abraham Maslow’s Theory
 - 2.3.2 Lev Vygotsky’s Sociocultural Theory
-
 
 - 2.4 Cognitive Theory
 - 2.4.1 Jean Piaget’s Theory
@@ -597,7 +573,6 @@ classroom
 - Berk, L.C. (2008). Child Development, New Delhi: Prentice Hall of India (Pvt.)
 Ltd.
 
-
 - Brisbane, E. H. (2004). The developing child. Mc.Graw Hill, USA.
 - Cobb, N. J. (2001). The child infants, children and adolescents. Mayfield Publishing
 Company, California.
@@ -617,12 +592,11 @@ Company, New York.
 York.
 - Santrock, J. W. (2007). Adolescence. Tata Mc. Graw Hill Publishing Company, New Delhi.
 
-
 ## Common · A2 - Contemporary India and Education
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 16–20*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 16–20*
 
 Contemporary India and Education
-Course Code: A2   Credits: 02   Hours: 60
+Course Code: A2 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -669,7 +643,6 @@ Construct;
 Functioning, Disability and Health (ICF 2001 by WHO), Impairment, Disability and
 Handicap (IDH) (Classified by the WHO 1980),
 - 2.4. Diversity and learning; Attributions to diversity in learning, embracing diversity in
-
 
 schools, equity and inclusion
 - 2.5. Gender Equality as a Sustainable Development Goal (UN SDG5), Good Health and
@@ -720,7 +693,6 @@ Disabled Children), Samarga Shiksha Abhiyan [SSA (2000, 2011) (Sarva
 Shiksha Abhiyan), RMSA, 2009 (Rashtriya Madhyamik Shiksha Abhiyan)], IEDSS,
 2009 (Inclusive Education of the Disabled at the Secondary Stage)
 
-
 #### Unit 5: Challenges and Trends in Education
 
 - 5.1. Challenges of education across different levels from foundational to secondary stage
@@ -756,19 +728,18 @@ needs to be in a continuous basis.
 
 - Convention on the Rights of the Child Adopted and opened for signature, ratification
 and accession by General Assembly resolution 44/25 of 20 November 1989 entry into
-force   2   September   1990,   in   accordance   with   article   49,
+force 2 September 1990, in accordance with article 49,
 https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/crc.pdf
 - Dimitriadi, S. (2014). Diversity, special needs, and inclusion in early year education. SAGE
 India.
 - DoEPwD (2016). The Rights of Persons with Disabilities Act, Ministry of Social
-Justice   and   Empowerment,   Govt.   of   India,   New   Delhi.
+Justice and Empowerment, Govt. of India, New Delhi.
 https://www.iitg.ac.in/eo/sites/default/files/RPwDAct2016.pdf
 - DoSEL (2020). National Education Policy-2020, Department of School Education and
 Literacy, Ministry of Human Resource Development (now Ministry of Education), New
 Delhi.
-- DoSEL (2023). National Curriculum Framework for School Education 2023. ,
+- DoSEL (2023). National Curriculum Framework for School Education 2023.,
 Department of School Education and Literacy, Ministry of Education), New Delhi.
-
 
 https://www.education.gov.in/sites/upload_files/mhrd/files/ncf_2023.pdf
 - DoSEL (2023). National Guidelines and Implementation Framework on Equitable and
@@ -784,11 +755,11 @@ Including Children with Special Needs: Primary Stage. NCERT, New Delhi
 - Mehra D. D. (2009). Education in Emerging Indian Education, Indian Education.
 Ludhiyana: Tondan Publications, Books Market.
 - MHRD (1968). National Policy on Education, 1968. Ministry of Human Resource
-Development   (now   Ministry   of   Education),   New   Delhi.
+Development (now Ministry of Education), New Delhi.
 https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/NPE-
 1968.pdf
 - MHRD(1986). National Policy on Education 1986. Ministry of Human Resource
-Development   (now   Ministry   of   Education),   New   Delhi.
+Development (now Ministry of Education), New Delhi.
 https://ncert.nic.in/pdf/nep/npe86.pdf
 - MSJE (2006). National Policy for Persons with Disabilities 2006. Ministry of Social
 Justice and Empowerment, Government of India, New Delhi.
@@ -814,17 +785,15 @@ National Publishing House.
 - Tilak J.B.G (2018). Education and development in India: critical issues in public policy and
 development. Springer Singapore.
 
-
 - UNESCO (2004). Education for All: The Quality Imperative. EFA Global Monitoring
 Report. Paris
 - UNESCO (2009). Report on Education for sustainable development.
 
-
 ## Common · A3 - Learning, Teaching and Assessment
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 21–23*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 21–23*
 
 Learning, Teaching and Assessment
-Course Code: A3   Credits: 02   Hours: 60
+Course Code: A3 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -870,7 +839,6 @@ students with and without disabilities.
 #### Unit 3: Teaching Learning Process
 
 - 3.1 Maxims of Teaching
-
 
 - 3.2 Stages of Teaching: Plan, Implement, Evaluate, Reflect
 - 3.3 Stages of Learning: Acquisition, Maintenance, Generalization
@@ -926,7 +894,6 @@ write a report.
 - Amin, N. (2002). Assessment of Cognitive Development of Elementary School Children: A
 Psychometric Approach. New Delhi: Jain Book Agency.
 
-
 - Chauhan, S.S. (2013). Advanced Educational Psychology. New Delhi: Jain Book Agency,
 - King-Sears, E.M. (1994). Curriculum Based Assessment in Special Education. San Diego:
 Singular Publishing Group.
@@ -944,13 +911,12 @@ english-teaching-framework/teaching-learning-and-assessment/
 - http://teachinglearningresources.pbworks.com/w/page/19919565/Learning%20Theories
 - https://www.ncbi.nlm.nih.gov/books/NBK562189/
 
-
 ## Common · A4 (a) - Pedagogy of Teaching Science
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 24–27*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 24–27*
 
 Pedagogy of Teaching Science
 
-Course Code: A 4 (a)   Credits: 02   Hours: 60
+Course Code: A 4 (a) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -977,7 +943,7 @@ learner achievement in sciences.
 - 1.1 Nature, Scope, Importance and Value of Science
 - 1.2 Science As an Integrated Area of Study
 - 1.3 Science and Modern Indian Society: Relationship of Science and Society
-- 1.4 Impact of Science with Special Reference to Issues related                      with
+- 1.4 Impact of Science with Special Reference to Issues related with
 Environment, Industrialization and Disarmament
 - 1.5 Role of Science for Sustainable Development
 
@@ -997,8 +963,7 @@ Pedagogical Analysis
 - 3.1 Pedagogic principles, Process Approach, Direct Experience Approach, Inductive-
 Deductive Approach
 
-
-- 3.2 Lecture,   Demonstration, Discussion, Problem-solving, Concept-mapping,
+- 3.2 Lecture, Demonstration, Discussion, Problem-solving, Concept-mapping,
 Programmed Instruction, Team Teaching, Seminar, Computer Assisted
 Learning (CAL)
 - 3.3 Project Method, Survey, Field-inquiry and Heuristic Method
@@ -1012,7 +977,7 @@ application in Teaching Science
 
 Teaching Science
 
-- 4.1 Teaching     Learning Aids – Need, Importance, Selection, Use and
+- 4.1 Teaching Learning Aids – Need, Importance, Selection, Use and
 Classification of Aids Based on Type of Experience, Audio Visual Aids,
 Multimedia, Charts, and Models (Tactile and Visual)
 - 4.2 Importance of science learning and enrichment activities- Science Circles,
@@ -1046,7 +1011,6 @@ card.
 activities, interactive talks & lectures, demonstrations and observations, exposure to
 varied settings-science labs, virtual labs, schools and classrooms, field-trips to science-
 park/garden/museum/other science-learning establishments, projects and assignments,
-
 
 participation in quizzes, seminars, exhibitions and competitions.
 
@@ -1094,7 +1058,6 @@ B.Ed. New Delhi:NCERT. (available at www.ncert.nic.in)
 Science (Part-II). Textbook for B.Ed. New Delhi:NCERT. (available at
 www.ncert.nic.in)
 
-
 - NCERT (2019). Pedagogy of Science. National Initiatives for School Heads’ and
 Teachers Holistic Advancement. New Delhi:NCERT. (available at
 www.ncert.nic.in)
@@ -1125,13 +1088,12 @@ Deep Publishers.
 Publications.
 - Rao, V.K. (2004). Science Education. APH Publishing Corp., New Delhi.
 
-
 ## Common · A4 (b) - Pedagogy of Teaching Mathematics
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 28–31*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 28–31*
 
 Pedagogy of Teaching Mathematics
 
-Course Code: A4 (b)   Credits: 02   Hours: 60
+Course Code: A4 (b) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -1175,7 +1137,6 @@ Behavioural Terms
 - 2.3 Lesson Planning– Importance and Basic Steps. Planning Lesson of
 Arithmetic, Algebra and Geometry
 - 2.4 Unit Planning – Format of A Unit Plan
-
 
 - 2.5 Pedagogical Analysis: Meaning and Need and Procedure for Conducting
 Pedagogical Analysis. Classification of Content, Objective, Evaluation, etc
@@ -1224,7 +1185,6 @@ Measures
 Achievement in Mathematics, School Based Assessment in Mathematics and
 assessment of holistic development.
 
-
 - 5.4 Preparation of Diagnostic, Achievement Test and holistic development report card.
 - 5.5 Adaptations in Evaluation including techno-based evaluation Procedure for Students
 with Disabilities
@@ -1271,12 +1231,11 @@ Publications. London.
 - Kumar, S. (2009). Teaching of Mathematics. Anmol Publications, New Delhi.
 - Mangal, S.K. (1993). Teaching of Mathematics. Arya Book Depot, New Delhi.
 
-
 - Mani, M. N. G. (1992). Techniques of Teaching Blind Children. Sterling Publishers,
 New Delhi.
 - Mukhopadhyaya, S., Jangira, N. K., Mani, M.N. G., & Raychaudhary, N. (1988).
 Sourcebook for Training Teachers of Visually Handicapped. NCERT, New Delhi.
-- NCERT (2012). Pedagogy of Mathematics.             Textbook    for   B.Ed.   New     Delhi:
+- NCERT (2012). Pedagogy of Mathematics. Textbook for B.Ed. New Delhi:
 NCERT.(available at www.ncert.nic.in)
 - NCERT (2015). Including Children with Special Needs-Upper Primary Stage. New
 Delhi:NCERT. (available at www.ncert.nic.in)
@@ -1297,13 +1256,12 @@ Level (Inclusive Education). In-service Teachers Professional Development (ITPD)
 package for teachers of the secondary stage. Department of Education in Science and
 Mathematics, New Delhi:NCERT. (available at www.ncert.nic.in)
 
-
 ## Common · A4 (c) - Pedagogy of Teaching Social Science
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 32–35*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 32–35*
 
 Pedagogy of Teaching Social Science
 
-Course Code: A 4 (c)   Credits: 02   Hours: 60
+Course Code: A 4 (c) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -1349,7 +1307,6 @@ governance, and humanistic values and environmental concerns.
 #### Unit III: Approaches to teaching of Social Science
 
 - 3.1 Curricular approaches: a) Coordination, b) Correlational, c) Concentric, d)
-
 
 Spiral, e) Integrated, f) Regressive
 - 3.2 Methods of teaching social science: lecture, conversations, discussions and
@@ -1398,7 +1355,6 @@ The student-teachers should be encouraged to read literature, research studies a
 articles. They will be encouraged to participates in journal clubs, social science circles,
 local economy survey, livelihood audits, role play in students’ parliament, democratic
 
-
 decision making, action-research (eg. e-commerce), case study (eg. digital economy),
 quizzes, seminars, field trips, lectures, demonstrations, school visits and observations to
 teach this course.
@@ -1427,7 +1383,7 @@ Challenges. Sage Publications Pvt. Ltd., New Delhi.
 Publishing House Pvt Ltd., New Delhi.
 - Dhand, H. (2009). Techniques of Teaching. APH Publishing Corporation, New
 Delhi.
-- Duplass, J. A. (2009).          Teaching    elementary    social   studies.   Atlantic
+- Duplass, J. A. (2009). Teaching elementary social studies. Atlantic
 Publishers, New Delhi.
 - George, A. M., & Madam, A. (2009). Teaching Social Science in Schools,
 NCERT, New Delhi.
@@ -1445,23 +1401,21 @@ Teachers Holistic Advancement. New Delhi:NCERT. (available at www.ncert.nic.in)
 - Rai, B.C. (1999). Methods of Teaching Economics. Prakashan Kendra, Lucknow.
 - Sharma, R.A. (2008). Technological foundation of education. R.Lall Books
 
-
 Depot., Meerut.
 - Sharma, R.N. (2008). Principles and techniques of education. Surjeet
 Publications, Delhi.
-- Singh, Y.K. (2009). Teaching of        history:   Modern   methods.    APH
+- Singh, Y.K. (2009). Teaching of history: Modern methods. APH
 Publishing Corporation, New Delhi.
 - Stone, R. (2008). Best Practices for Teaching Social Studies: What Award-
 Winning Classroom Teachers Do. Corwin, CA.
 
-
 ## Common · A5 (d) - Pedagogy of Teaching Hindi
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 36–39*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 36–39*
 
 हिंदी भाषा का शिक्षण-शास्त्र
 (PEDAGOGY OF HINDI)
 
-पाठ्यक्रम कोड : A5 (भाग-।५४) क्रेडिट : 02 अवधि : 60 घंटे
+पाठ्यक्रम कोड: A5 (भाग-।५४) क्रेडिट: 02 अवधि: 60 घंटे
 
 परिचय
 
@@ -1509,7 +1463,6 @@ Seal साहित्य का सामान्य परिचय।
 
 Seal गद्य साहित्य की विधाएँ - कहानी नाटक और महाकाव्य, उपन्यास, यात्रा विवरण, आत्मकथा
 और संस्मरण।
-
 
 #### इकाई २ - भाषा अधिगम की प्रकृति और पाठ नियोजन
 
@@ -1559,7 +1512,6 @@ CUM CAH,
 सामग्री
 ० इत्यादि के रुप में प्रयोग की विधि और उपयोगिता।
 
-
 © वैदयुदण्विक उपकरणों - टेलीविजन, कम्प्यूटर, डीजीटल पुस्तक, ई.सामग्रीए सॉफ्ट.वेयरस, मोबाइल
 
 एप्पस और विश्वजाल के सहायक तकनीक व उपकरणों के रूप में प्रयोग की विधि और उपयोगिता।
@@ -1602,10 +1554,9 @@ e लेखन, पठन, FAME, सुलेख ख, तीव्रलेख�
 © चिन्तन दैनन्दिनी, पोर्टफोलियो और आलोचनात्मक विवरणी के उपयोग की समीक्षा और
 इनकी प्रतिकृति का प्रस्तुतिकरण।
 
-
 संदर्भ पुस्तकें -
 
-« पाण्डेय, श्रुतिकान्त (२०१०) हिन्दी शिक्षण : अभिनव आयाम, एक्सिस पब्लिकेशंस,
+« पाण्डेय, श्रुतिकान्त (२०१०) हिन्दी शिक्षण: अभिनव आयाम, एक्सिस पब्लिकेशंस,
 दरियागंज, नई दिल्‍ली
 
 « मंगल, उमा (२००५) हिन्दी शिक्षण, आर्य बुक डिपो करोल बाग, नई दिल्‍ली
@@ -1619,7 +1570,7 @@ e लेखन, पठन, FAME, सुलेख ख, तीव्रलेख�
 ० सिंह, सावित्री (२००४) हिन्दी शिक्षण, इन्टरनेशनल पब्लिशिंग हाउस, मेरठ
 
 * रा.शै. आ. प्र. प. (२०१४) विशेष आवश्यकता वाले बच्चों का समावेशन-प्राथमिक स्तर, राष्ट्रीय
-शैक्षिक अनुसंधान और प्रशिक्षण परिषद्‌, नई दिल्‍ली : रा.शै. अ. प्र. प. (www.ncert.nic.in)
+शैक्षिक अनुसंधान और प्रशिक्षण परिषद्‌, नई दिल्‍ली: रा.शै. अ. प्र. प. (www.ncert.nic.in)
 
 © रा.शै. आ. प्र. प. (२०१५). विशेष आवश्यकता वाले बच्चों का समावेशन-उच्च प्राथमिक स्तर,
 
@@ -1630,7 +1581,7 @@ e लेखन, पठन, FAME, सुलेख ख, तीव्रलेख�
 रा.शै. आ. प्र. प. (२०१९). भाषा शिक्षण-शास्त्र| स्कूल प्रमुखों और शिक्षकों की समग्र उन्नति के
 लिए राष्ट्रीय पहल, नई दिल्‍ली: रा.शै. अ. प्र. प. (www.ncert.nic.in)
 * रा.शै. आ. प्र. प. (२०१४). विशेष आवश्यकता वाले बच्चों का समावेशन-प्राथमिक स्तर, राष्ट्रीय शैक्षिक
-अनुसंधान और प्रशिक्षण परिषद्‌, नई दिल्‍ली : रा.शै. अ. प्र. प. (www.ncert.nic.in)
+अनुसंधान और प्रशिक्षण परिषद्‌, नई दिल्‍ली: रा.शै. अ. प्र. प. (www.ncert.nic.in)
 * रा.शै. आ. प्र. प. (२०१५). विशेष आवश्यकता वाले बच्चों का समावेशन-उच्च प्राथमिक स्तर, राष्ट्रीय
 शैक्षिक अनुसंधान और प्रशिक्षण परिषद्‌, नई दिल्‍ली: रा.शै. अ. प्र. प. (www.ncert.nic.in)
 WY. आ. प्र. प. (२०१९). विद्यालय आधारित आंकलन | स्कूल प्रमुखों और शिक्षकों की समग्र
@@ -1638,13 +1589,12 @@ WY. आ. प्र. प. (२०१९). विद्यालय आधार�
 WY. आ. प्र. प. (२०१९). भाषा शिक्षण-शास्त्र| स्कूल प्रमुखों और शिक्षकों की समग्र उन्नति के
 लिए राष्ट्रीय पहल, नई दिल्‍ली: रा.शै. अ. प्र. प. (www.ncert.nic.in)
 
-
 ## Common · A5 (e) - Pedagogy of Teaching English
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 40–42*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 40–42*
 
 Pedagogy of Teaching English
 
-Course Code: A5 (e)   Credits: 02   Hours: 60
+Course Code: A5 (e) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -1689,9 +1639,8 @@ and Cognitive Academic Language Proficiency (CALP)
 
 - 3.1 Difference between an approach and a method
 
-
-- 3.2 Task     based approach,        collaborative learning,      experiential  learning,
-reflective, inquiry-based approach,   language   across curriculum,
+- 3.2 Task based approach, collaborative learning, experiential learning,
+reflective, inquiry-based approach, language across curriculum,
 communicative language teaching, Bilingual, Multilingual, Eclectic and Constructive
 approach
 - 3.3 Method Teaching of Prose, Poetry, Drama, Grammar and Vocabulary- i)
@@ -1740,7 +1689,6 @@ participation in quizzes, workshops and seminars, exhibitions and competitions.
 
 #### Course Work/ Practical/ Field Engagement
 
-
 - Design teaching programme based on error analysis
 - Develop an Action Research Plan for measuring the effectiveness of a given
 teaching approach in English
@@ -1784,20 +1732,19 @@ NCERT. (available at www.ncert.nic.in)
 Neelkamal Publications, Hyderabad.
 - Sharma, P. (2011). Teaching of English: Skill and Methods. Shipra Publication, Delhi.
 
-
 ## Common · Area F - Overview
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 238–238*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 238–238*
 
 ```text
                                        AREA F
                   AREA F: SUPPORTIVE SKILLS / SCHOOL INTERNSHIP
        Course Course Name
         Code
-         F1   Supportive Skill Training (Assistive Technologies, Functional Academic
+         F1 Supportive Skill Training (Assistive Technologies, Functional Academic
               Skills, etc.)
-         F2   Internship in Disability Specialization
-         F3   Internship at Inclusive School
-         F4   Internship in Other Disability
+         F2 Internship in Disability Specialization
+         F3 Internship at Inclusive School
+         F4 Internship in Other Disability
 
         Each disability specialization varies in requirements of Field engagements/internships;
 hence the same has been worked out accordingly keeping the total number of credits and hours
@@ -1805,13 +1752,12 @@ same. Details have been provided in the respective disability specialization sec
 II of F1 to F4.
 ```
 
-
 ## Common · B1 - Introduction to Disabilities
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 44–46*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 44–46*
 
 #### Introduction to Disabilities
 
-Course Code: B1   Credits: 02   Hours: 60
+Course Code: B1 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -1832,10 +1778,10 @@ Objectives: After completing the course, the learners will be able to:
 
 #### Unit I: Basics of disability
 
-- 1.1    Exceptionality: Concept, Types, Strengths and Characteristics
-- 1.2    Diversity, Difficulty, Delay & Disability in learners
-- 1.3    Myths and realities about disabilities. 2e- Twice exceptionality
-- 1.4    21 Specified disabilities in RPwD (2016) and their educational implications
+- 1.1 Exceptionality: Concept, Types, Strengths and Characteristics
+- 1.2 Diversity, Difficulty, Delay & Disability in learners
+- 1.3 Myths and realities about disabilities. 2e- Twice exceptionality
+- 1.4 21 Specified disabilities in RPwD (2016) and their educational implications
 - 1.5 International Classification of Functioning (ICF) framework of WHO; inaccessible
 environments as a source of barriers for learners with disabilities
 
@@ -1848,7 +1794,6 @@ environments as a source of barriers for learners with disabilities
 - 2.3 Reasonable accommodations, equality and equity
 - 2.4 Accessibility & barrier free environment for different disabilities
 - 2.5 Effective participation and inclusion
-
 
 #### Unit 3 Characteristics, incidence, prevalence, types, and needs of persons with;
 
@@ -1893,7 +1838,6 @@ Delhi: JayPee brothers medical publishers (P) Ltd.
 
 - Chauhan, N. K. (2023). Introduction to disabilities. Book Enclave.
 
-
 - Dogbe, D. S. Q., Yeboah, K. A. (2020). Introduction to special education and disability studies.
 LAMBERT Academic Publishing.
 - Farrell, A. F. (2015). Educating special students: An introduction to provision for learners with
@@ -1922,13 +1866,12 @@ Web links
 292033291428.pdf
 - https://www.nhfdc.nic.in/upload/nhfdc/Persons_Disabilities_31mar21.pdf
 
-
 ## Common · B2 - Introduction to Education of Students with Disabilities
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 47–51*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 47–51*
 
 #### Introduction to Education of Students with Disabilities
 
-Course Code: B2   Credits: 02   Hours: 60
+Course Code: B2 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -1970,61 +1913,59 @@ intervention and education of children with disabilities
 
 #### Unit 2: Current initiatives for education of children with disabilities
 
-- 2.1    Initiatives by various Ministries in setting up of CDEIC and DIEC centers and training of
+- 2.1 Initiatives by various Ministries in setting up of CDEIC and DIEC centers and training of
 Aganwadis for facilitating early identification and intervention for inclusive education
 
-
-- 2.2    Setting up and supporting of special schools, centers, vocational education; provisions of
+- 2.2 Setting up and supporting of special schools, centers, vocational education; provisions of
 various Govt schemes
-- 2.3    ‘Divyanjan’ as SEDGs and their educational empowerment; provisions in NEP 2020 and
+- 2.3 ‘Divyanjan’ as SEDGs and their educational empowerment; provisions in NEP 2020 and
 National Curricular Framework for Foundational Stage (2022), National
 Curricular Framework for School Education (2023)
-- 2.4    Training regular school teachers, norms for special educators, standards for teacher pupil
+- 2.4 Training regular school teachers, norms for special educators, standards for teacher pupil
 ratio for inclusive education and accommodations for learning as directed by Supreme Court
 judgment (2021)
-- 2.5    Reservation of seats under RTE (2009) Act and creating barrier free environment in schools
+- 2.5 Reservation of seats under RTE (2009) Act and creating barrier free environment in schools
 and e-content guidelines, provisions of open schooling
 
 #### Unit 3: Changing role of a special educator
 
-- 3.1    Sensitizing community and Aganwadis for early identification and intervention,
+- 3.1 Sensitizing community and Aganwadis for early identification and intervention,
 development of soft skills, attending skills and knowledge of ICT
-- 3.2    Home visits and need based home training, informed choices, supporting for conducting
+- 3.2 Home visits and need based home training, informed choices, supporting for conducting
 surveys as mentioned in RPwD Act (2016)
-- 3.3    Assisting families in availing facilities in schemes, concessions and preparation of UDID
+- 3.3 Assisting families in availing facilities in schemes, concessions and preparation of UDID
 card and data management
-- 3.4    Working with general school teachers for inclusive pedagogy and supporting basic skills for
+- 3.4 Working with general school teachers for inclusive pedagogy and supporting basic skills for
 learning for children with different disabilities
-- 3.5    Undertaking action research and attending continuous rehabilitation and professional
+- 3.5 Undertaking action research and attending continuous rehabilitation and professional
 development programs
 
 #### Unit 4: Setting up of the special centres and curricular strategies in special schools (12 hrs)
 
-- 4.1    Early intervention (below 3 years) infrastructural requirements, cross disability curriculum,
+- 4.1 Early intervention (below 3 years) infrastructural requirements, cross disability curriculum,
 school readiness programs and transition planning
-- 4.2    Foundational and preparatory (3 yrs to 11 yrs) infrastructural requirements and pedagogical
+- 4.2 Foundational and preparatory (3 yrs to 11 yrs) infrastructural requirements and pedagogical
 practices
-- 4.3    Middle school (11yrs to 14 years) and secondary (14 yrs to 18 years) infrastructural
+- 4.3 Middle school (11yrs to 14 years) and secondary (14 yrs to 18 years) infrastructural
 requirements and pedagogical practices, supporting career education of students with
 disabilities.
-- 4.4    Pedagogical practices for high support needs, multiple disabilities and independent living
+- 4.4 Pedagogical practices for high support needs, multiple disabilities and independent living
 skills
-- 4.5    Maintaining school records and conducting parent meetings and programs for families
+- 4.5 Maintaining school records and conducting parent meetings and programs for families
 
 #### Unit 5: Futuristic requirements for education of students with disabilities
 
-- 5.1    Using technological tools and apps for easing and enhancing communication, reading,
+- 5.1 Using technological tools and apps for easing and enhancing communication, reading,
 writing and computing
-- 5.2    Blended and Web-Based educational service for distance learning for reaching the
+- 5.2 Blended and Web-Based educational service for distance learning for reaching the
 unreached
 
-
-- 5.3   UDL (Universal designs for learning) frameworks
-- 5.4   AI (Artificial intelligence) tools to surpass communication barriers, AI-powered assistive
+- 5.3 UDL (Universal designs for learning) frameworks
+- 5.4 AI (Artificial intelligence) tools to surpass communication barriers, AI-powered assistive
 robots for assisting students with socio-emotional challenges; AI tools for collecting and
 preserving data for monitoring progress, fine-tuning teaching strategies, and identify
 potential learning roadblocks.
-- 5.5   Education for life and career skills: Critical thinking, problem solving, reasoned decisions,
+- 5.5 Education for life and career skills: Critical thinking, problem solving, reasoned decisions,
 financial literacy, entrepreneurship skills, collaborations and risk taking abilities
 
 #### Transaction:
@@ -2064,7 +2005,6 @@ publishers, Hyderbad
 for Teaching Learners with Special Needs, Pearson publisher
 - G, Shirly., Kunnath, S K., Varghese, A., George, V M., (Eds) (2019). Disability: an
 overview. Trivandrum, NISH. ISBN: 9788193985007.
-
 
 - G. Lokanadha Reddy (2015). Role Performance of Special Education Teachers: Problems
 and Prospects. Discovery Publishing Pvt.Ltd
@@ -2110,7 +2050,6 @@ Web based readings
 - https://ici-s.umn.edu/files/qTxnhxmNxT/inclusive-education-strategies-textbook
 - https://main.sci.gov.in/supremecourt/2016/6641/6641_2016_3_1501_30887_Judgement_28-
 
-
 Oct-2021.pdf
 - https://manuu.ac.in/DDE-SelfLearnmaterial/BEDD116DST_July4.pdf
 - https://n20.ncert.org.in/pdf/publication/otherpublications/tiicsnups101.pdf
@@ -2138,13 +2077,12 @@ df
 Disabilities-ENG.pdf
 - https://www2.ed.gov/documents/ai-report/ai-report.pdf
 
-
 ## Common · B3 - Equitable and Inclusive Education
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 52–54*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 52–54*
 
 Equitable and Inclusive Education
 
-Course Code: B 3   Credits: 02   Hours: 60
+Course Code: B 3 Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -2196,12 +2134,11 @@ Learning)
 
 - 4.1 Planning for Classroom engagement for all (Lesson Planning for different Subjects)
 
-
-- 4.2   Advocacy & Leadership for Inclusion in Education; Stakeholders of Inclusive Education &
+- 4.2 Advocacy & Leadership for Inclusion in Education; Stakeholders of Inclusive Education &
 their Responsibilities
-- 4.3   Resource rooms and the role of special educators
-- 4.4   Integration of ICT for Inclusion
-- 4.5   Family Support & Community Involvement for Inclusion
+- 4.3 Resource rooms and the role of special educators
+- 4.4 Integration of ICT for Inclusion
+- 4.5 Family Support & Community Involvement for Inclusion
 
 #### Unit 5: Positive Behaviour Supports
 
@@ -2243,13 +2180,12 @@ Belmont: Wadsworth.
 Classrooms. Baltimore: P. H. Brookes Publishers.
 - Giuliani, G.A. & Pierangelo, R. (2007). Understanding, Developing and Writing IEPs. Corwin
 press: Sage Publishers.
-- Gore, M.C. (2004) . Successful Inclusion Strategies for Secondary and Middle School Teachers,
+- Gore, M.C. (2004). Successful Inclusion Strategies for Secondary and Middle School Teachers,
 Crowin Press, Sage Publications.
 - Hegarthy, S. & Alur, M. (2002). Education of Children with Special Needs: from Segregation to
 Inclusion, Corwin Press, Sage Publishers.
 - Karant, P., & Rozario, J. ((2003). Learning Disabilities in India. Sage Publications.
 - Karten, T. J. (2007). More Inclusion Strategies that Work. Corwin Press, Sage Publications.
-
 
 - King‐Sears, M. (1994). Curriculum‐Based Assessment in Special Education. California:
 Singular Publications.
@@ -2272,13 +2208,12 @@ Open University Press.
 Strategies for the Regular Classroom. 4th Edition, London Routledge Falmer: Taylor & Francis
 Group.
 
-
 ## Common · B4 - Life Skills across Life Span
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 55–57*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 55–57*
 
 LIFE SKILLS ACROSS LIFE SPAN
 
-Course Code: B4   Credits: 02   Hours: 60
+Course Code: B4 Credits: 02 Hours: 60
 
 #### Introduction: Teaching life skills is essential for fostering independence, social integration,
 
@@ -2327,7 +2262,6 @@ insights from Current Research
 AACs) and Emotional Regulation (identification, expression and stress management)
 - 4.3. Self-care, personal hygiene, privacy and sexuality, and independent living
 - 4.4. Financial literacy and functional life skills (home, educational, training and employment setup)
-
 
 - 4.5. Leadership and self-advocacy, community participation, rights, leisure and recreation
 
@@ -2382,7 +2316,6 @@ Personality: an international journal, 42(2), 197-209.
 Life Skills Curriculum in India and research (https://dreamadream.org/life-skills-curriculum/ &
 https://dreamadream.org/financialstype/research-papers/ )
 
-
 Mannix, D. (2009). Life skills activities for secondary students with special needs. John Wiley &
 Sons.
 Pearson, D., Kennedy, F. C., Bhat, S., Talreja, V., & Newman-Taylor, K. (2021). Thriving in
@@ -2415,14 +2348,13 @@ the research say?. Teachers College Press.
 https://aif.org/wp-content/uploads/2018/10/Lifeskills-2018a_MAST.pdf
 https://www.unicef.org/india/media/2571/file/Comprehensive-lifeskills-framework.pdf
 https://www.autismspeaks.org/life-skills-and-autism
-⁠ https://www.autismlevelup.com/
-
+ https://www.autismlevelup.com/
 
 ## Common · B5 - Supportive Skills for the Education of Children with Disabilities
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 58–61*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 58–61*
 
 Supportive Skills for the Education of Children with Disabilities
-Course Code: B5   Credits: 2   Hours: 60
+Course Code: B5 Credits: 2 Hours: 60
 
 #### Introduction: This course is designed to assist the learners in developing the basic skills required
 
@@ -2443,63 +2375,62 @@ issues and functional skills
 
 #### Unit 1: Welcoming and safe school environment
 
-- 1.1   Creating positive school climate, inclusive school policy, use of auditory, visual and
+- 1.1 Creating positive school climate, inclusive school policy, use of auditory, visual and
 tactile signage and icons
-- 1.2   Safe corridors, classrooms, windows with grills and student friendly spaces including
+- 1.2 Safe corridors, classrooms, windows with grills and student friendly spaces including
 toilets and drinking water
-- 1.3   Teaching and non-teaching staff displaying positive attitude and using inclusive
+- 1.3 Teaching and non-teaching staff displaying positive attitude and using inclusive
 respectable language
-- 1.4   Creating buddy systems, prevention of bullying, POCSO committee and redressal
+- 1.4 Creating buddy systems, prevention of bullying, POCSO committee and redressal
 cell
-- 1.5   The power of embracing mistakes, rectifying and learning from failures
+- 1.5 The power of embracing mistakes, rectifying and learning from failures
 
 #### Unit 2: Basics of ISL, Tactile signs & Speech reading for students with HI or deafblindness or
 
 other disabilities
-- 2.1     Finger spelling and signing basic vocabulary of names, numbers, colours, days,
+- 2.1 Finger spelling and signing basic vocabulary of names, numbers, colours, days,
 months and question forms
-- 2.2     Signing class essentials such as home work, attendance, transport, family members,
+- 2.2 Signing class essentials such as home work, attendance, transport, family members,
 school subjects and school activities
-- 2.3     Signing essential communications for curricular and cross curricular activities
-- 2.4     Manual alphabets for tactile signs; hand shapes, positions and movement of hands
-- 2.5     Speech/lip reading skills and oral transliteration for educational settings
+- 2.3 Signing essential communications for curricular and cross curricular activities
+- 2.4 Manual alphabets for tactile signs; hand shapes, positions and movement of hands
+- 2.5 Speech/lip reading skills and oral transliteration for educational settings
 
 #### Unit 3: Basics of Braille and mobility orientation for Low vision or VI
 
-- 3.1    Pre-Braille skills for the development of tactile sense
-- 3.2    Introduction to Braille alphabets in English, Hindi and Braille of regional languages.
+- 3.1 Pre-Braille skills for the development of tactile sense
+- 3.2 Introduction to Braille alphabets in English, Hindi and Braille of regional languages.
 Numerals, numbers and signs and symbols of basic operation in Braille
 
-
-- 3.3    Colour contrasts and large print for low vision. Use of tactile shapes for denoting
+- 3.3 Colour contrasts and large print for low vision. Use of tactile shapes for denoting
 various objects for school environment.
-- 3.4     Orientation and mobility instructions and pre cane skills and protective techniques
-- 3.5     Use of Multimedia books, screen readers and magnifiers.
+- 3.4 Orientation and mobility instructions and pre cane skills and protective techniques
+- 3.5 Use of Multimedia books, screen readers and magnifiers.
 
 #### Unit 4: Adapted communication aids and AAC Methods for students with CP and ASD
 
-- 4.1   Communication cards, & displays, gupshup books, text to speech and speech to text
-- 4.2   Use of adapted reading and writing instruments and appropriate positioning for
+- 4.1 Communication cards, & displays, gupshup books, text to speech and speech to text
+- 4.2 Use of adapted reading and writing instruments and appropriate positioning for
 students with CP
-- 4.3   Use of structured, visual strategies, for creating sensory friendly and predictable
+- 4.3 Use of structured, visual strategies, for creating sensory friendly and predictable
 environment for ASD
-- 4.4   Using interests and motivation, self-stimulatory behavior and echolalia to promote
+- 4.4 Using interests and motivation, self-stimulatory behavior and echolalia to promote
 learning
-- 4.5   Using AACs to foster communication and learning in students with CP and ASD
+- 4.5 Using AACs to foster communication and learning in students with CP and ASD
 
 #### Unit 5: Supporting academic learning for students with ID and SLD
 
-- 5.1      Support in academics – Literacy and numeracy skills for students with SLD and ID.
+- 5.1 Support in academics – Literacy and numeracy skills for students with SLD and ID.
 Use of prior knowledge, colour coding, chunking, graphic organizers and
 collaborative reading groups for reading
-- 5.2      Use of tablets, laptops, calculators for numeracy. Multimedia books for reading,
+- 5.2 Use of tablets, laptops, calculators for numeracy. Multimedia books for reading,
 sketching, pointing and use of transparency and fading strategy for writing and
 numeracy
-- 5.3      Functional academics for specific students with ID who have difficulty in learning
+- 5.3 Functional academics for specific students with ID who have difficulty in learning
 academics: Use of suitable learning and functional aids. Breaking learning tasks into
 small steps,
-- 5.4      Self-help skills - adaptations in the gadgets used to suit the need of the students.
-- 5.5      Adaptations of tools and instruments, for safety of students with ID in work stations.
+- 5.4 Self-help skills - adaptations in the gadgets used to suit the need of the students.
+- 5.5 Adaptations of tools and instruments, for safety of students with ID in work stations.
 
 #### Transaction
 
@@ -2525,7 +2456,6 @@ House.
 - Creating Inclusion and Well-being for Marginalized Students
 - Dash, M. (2000). Education in India: Problems and Perspectives. India: Atlantic Publishers
 and Distributors.
-
 
 - Dickinson, C., Hernandez Trillo, A., Crossland, M. (2022). Low Vision - E-Book: Principles
 and Management. Netherlands: Elsevier Health Sciences.
@@ -2574,7 +2504,6 @@ Burden, Impact and Protective Measures. Springer Nature, Singapore
 - Warrick, A. & Kaul, S. (2002). Everyone is Talking: Making Communication Displays,
 IICP, Kolkata
 
-
 - Warrick, A. & Kaul, S. (2002). Everyone is Talking: Using Communication Displays, IICP,
 Kolkata
 
@@ -2598,13 +2527,12 @@ Numeracy_Conversations_Across_the_Fields
 - https://www.unicef.org/india/media/1191/file/Making-Schools-Accessible.pdf
 - https://divyangjan.depwd.gov.in/islrtc/
 
-
 ## Common · B6 (A) - Guidance and Counselling
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 62–64*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 62–64*
 
 Guidance and Counseling
 
-Course Code: B 6(A)   Credits: 02   Hours: 60
+Course Code: B 6(A) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -2648,7 +2576,6 @@ academic performance, special educational needs
 affect the students such as separation/death of dear ones, other traumatic conditions
 
 #### Unit 3: Enhancing Self Image and Self Esteem
-
 
 - 3.1.Concept of Self as a human being.
 - 3.2.Understanding emotions, feelings and changes
@@ -2697,7 +2624,6 @@ III. Review documents on vocational guidance and write an essay.
 - Naik, P.S. (2013). Counselling Skills for Educationists. New Delhi: Soujanya Books.
 - Nayak, A.K. (1997). Guidance and Counselling. New Delhi: APH Publishing.
 
-
 - Rao, V. K., & Reddy, R.S. (2003). Academic Environment: Advice, Counsel and
 Activities. New Delhi: Soujanya Books.
 - Shah, A. (2008). Basics in Guidance and Counselling. New Delhi: Global Vision
@@ -2711,13 +2637,12 @@ TUDIES%20IN%20INDIA.pdf
 - https://www.niepid.nic.in/Protocol_Psy.pdf
 - https://www.mheducation.co.in/counselling-and-guidance-9781259005077-india
 
-
 ## Common · B6 (B) - Positive Behaviour Supports
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 65–67*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 65–67*
 
 POSITIVE BEHAVIOUR SUPPORTS
 
-Course Code: B6 (B)   Credits: 02   Hours: 60
+Course Code: B6 (B) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -2742,12 +2667,12 @@ After undertaking the course the learners will be able to
 
 #### Unit 1: Understanding Behaviour
 
-- 1.1       Behaviour – Historic perspective, classical conditioning, operant conditioning and other
+- 1.1 Behaviour – Historic perspective, classical conditioning, operant conditioning and other
 methods used in promoting appropriate behaviour
-- 1.2       Understanding behaviours – Definition, features, topography and functions of behaviour
-- 1.3       Understanding the communicative and non-communicative functions of behaviours
-- 1.4       Role of internal factors (pain, hormones, sleep, physical and mental health and medication)
-- 1.5       Role of external factors (unpredictability, lack of clarity, sudden changes)
+- 1.2 Understanding behaviours – Definition, features, topography and functions of behaviour
+- 1.3 Understanding the communicative and non-communicative functions of behaviours
+- 1.4 Role of internal factors (pain, hormones, sleep, physical and mental health and medication)
+- 1.5 Role of external factors (unpredictability, lack of clarity, sudden changes)
 
 #### Unit 2: Positive Behavioural Intervention and Support
 
@@ -2767,7 +2692,6 @@ Prevention and Intervention, Tier 3 Tertiary Prevention and Intervention
 - 3.3 Developing PBIS matrix
 - 3.4 Monitoring implementation
 - 3.5 Points to consider for successful implementation of PBIS
-
 
 #### Unit 4: Positive Strategies for Behaviour Support
 
@@ -2818,9 +2742,8 @@ needs. Ohio: Pearson
 Timothy and William, J (2019) Applied behavioural analysis. Boston: Pearson Publishers.
 What is School-Wide Positive Behavioural Intervention and Supports? (2010). Positive
 
-
 Behavioural Intervention and Supports. http://pbis.org/school/what_is_swpbs.aspx
-Whitman, M.A. (1975) Behaviour Modification: Introduction and Implications , 24 DePaul L. Rev.
+Whitman, M.A. (1975) Behaviour Modification: Introduction and Implications, 24 DePaul L. Rev.
 949 Available at: https://via.library.depaul.edu/law-review/vol24/iss4/6
 
 Websites
@@ -2836,13 +2759,12 @@ Positive-Behavioral-Supports.pdf
 - https://www.unicef.org/easterncaribbean/media/1191/file/7-Key-Steps-to-Implementing-
 Positive-Behavioural-Systems-at-You-School-2017.pdf
 
-
 ## Common · B6 (C) - Early Childhood Care and Education
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 68–70*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 68–70*
 
 Early Childhood Care and Education
 
-Course Code: B 6 (C)   Credits: 02   Hours: 60
+Course Code: B 6 (C) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -2883,10 +2805,9 @@ from individual and family circumstances.
 - 2.4 Cross disability approach for early intervention
 - 2.5 Play as a tool for screening children
 
-
 #### Unit 3: Requirements and provisions for Inclusive ECE
 
-- 3.1 Service Delivery systems for ECCE and EI : ICDS under Ministry of Women &
+- 3.1 Service Delivery systems for ECCE and EI: ICDS under Ministry of Women &
 Child development, DECIC under MoH and CDEIC under DEPwD of MSJ&E
 - 3.2 The ecosystem model for inclusive ECCE: Provisions at individual (child and family
 outcomes) micro system (Peer and teacher interactions), meso system (curriculum
@@ -2931,7 +2852,6 @@ for children in inclusive early childhood education programs
 #### Transactions
 
 Visits, Observations & Workshops.
-
 
 #### Suggested Readings
 
@@ -2981,13 +2901,12 @@ and Education. Neelkamal Publications Private Limited. New Delhi.
 - https://itpd.ncert.gov.in/pluginfile.php/1541285/mod_resource/content/1/1_7_eng_ecce
 _in_india.pdf
 
-
 ## Common · B6 (D) - Community-Based Rehabilitation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 71–72*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 71–72*
 
 Community-Based Rehabilitation
 
-Course Code: B6 (D)   Credits: 02   Hours: 60
+Course Code: B6 (D) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -3041,7 +2960,6 @@ Management Skills
 - 4.3 Advocacy and collaboration with government departments
 - 4.4 Identifying needs of families and developing IFSP
 
-
 - 4.5 Disability and poverty
 
 #### Unit 5: Mobilising Community for inclusion of persons with disabilities
@@ -3078,17 +2996,16 @@ Business Development Model. Campus Press Inc. York University.
 Ministry of Social Welfare, Govt. of India, New Delhi.
 - Scheme of Assistance to Organizations for Disabled Persons, Ministry of Social
 Welfare, Govt. of India, New Delhi.
-- WHO .(1982). Community Based Rehabilitation — Report of a WHO International
+- WHO .(1982). Community Based Rehabilitation: Report of a WHO International
 Consultation, Colombo, Sri Lanka, 28 June- 3 July. WHO (RHB/IR/82.1)
 - WHO .(1984). "Rehabilitation For AIl" in World Health Magazine, WHO, Geneva.
 
-
 ## Common · B6 (E) - Application of ICT in Education
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 73–74*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 73–74*
 
 Application of ICT in Education
 
-Course Code: B6 (E)   Credits: 02   Hours: 60
+Course Code: B6 (E) Credits: 02 Hours: 60
 
 #### Course Description
 
@@ -3134,7 +3051,6 @@ Sources
 - 3.2 Developing PPT Slide Show for Classroom
 - 3.3 Organising virtual classroom and virtual meetings
 
-
 - 3.4 Organizing Teleconferencing and Video-Conferencing
 - 3.5 Assessment Strategies and Scope of ICT
 
@@ -3174,13 +3090,12 @@ Open University Press, Maidenhead.
 Educational Media Centre for Asia (CEMCA).
 - UNESCO (2023). UNESCO's ICT Competency Framework for Teachers
 
-
 ## Common · B6 (F) - Disability, SEDGs, and Gender
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 75–79*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 75–79*
 
 Disability, SEDGs, and Gender
 
-Course Code: B 6 (F)   Credits: 02   Hours: 60
+Course Code: B 6 (F) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -3226,7 +3141,6 @@ empowerment, enforceability, indivisibility, participation, legal and social pro
 and security, and advocacy
 - 1.5 Socio-Economically Disadvantaged Groups (SEDGs) and human empowerment– SEDGs-
 social and legal identities, their socio-economic conditions, empowerment provisions for their
-
 
 health care, education, employment, legal protection and justice, accessible public spaces and
 services, social inclusion and community participation.
@@ -3281,7 +3195,6 @@ projects area, international boundaries area.
 access to education, access to rehabilitation services, infrastructural conditions, language
 and culture, availability and accessibility of resources, services, information, communication
 
-
 and transport.
 - 4.3 Educational initiatives in difficult terrains: Government schemes and programmes,
 intervention in aspirational districts, PM- New15 point programmes, Special Education
@@ -3335,7 +3248,6 @@ process and learning.
 
 - Design activity- log to establish a Gender Justice Club or Disability Support Circle in
 
-
 school.
 - Study the case of a woman with disability and submit a report.
 - Explore internet and document case-studies of transgender with disability
@@ -3380,7 +3292,6 @@ National Council of Educational Research and Training, New Delhi.
 - NCERT (2020). Inclusion in Education-A Manual for School Management Committee.
 National Council of Educational Research and Training, New Delhi.
 
-
 - NCERT (2021). Educational Rights of Children with Special Needs-Frequently Asked
 Questions. National Council of Educational Research and Training, New Delhi.
 - O'Brien, J., & Forde, C. (2008). Tackling Gender Inequality, Raising Pupil
@@ -3398,9 +3309,9 @@ Odisha, Scheduled Caste and Scheduled Tribe Research and Training Institution, G
 Odisha.
 - Smith, B. G., & Hutchison, B. (2013). Gendering Disability. Rutger University Press, New
 Jersey.
-- THE       Criminal     Law       (Amendment)        ACT,     2018     Available               at
+- THE Criminal Law (Amendment) ACT, 2018 Available at
 https://www.mha.gov.in/sites/default/files/CSdivTheCriminalLawAct_14082018_0.pdf
-- The     Criminal   Law      Amendment                Act       2013,           available      at
+- The Criminal Law Amendment Act 2013, available at
 The_Criminal_Law_Amendment_Act_2013_0.pdf
 - The Juvenile Justice (Care and Prtection of Children) Act, 2015, available at
 https://www.indiacode.nic.in/bitstream/123456789/8864/1/201602.juvenile2015pdf.pdf
@@ -3412,20 +3323,19 @@ https://lddashboard.legislative.gov.in/sites/default/files/A2005-43.pdf
 - The Right of Children to Free and Compulsory Education Amendment Act 2012, available
 at https://www.ldexplained.org/wp-content/uploads/2022/01/Right-of-Children-to-Free-and-
 Compulsory-Education-Amendment-Act-2012-English-Copiable_Searchable.pdf
-- The     Rights    of     Persons     with      Disabilities Act,       2016,     available    at
+- The Rights of Persons with Disabilities Act, 2016, available at
 https://www.iitg.ac.in/eo/sites/default/files/RPwDAct2016.pdf
-- The        Transgender      Persons     (Protection    of     Rights)      Act    2019
+- The Transgender Persons (Protection of Rights) Act 2019
 https://thc.nic.in/Central_Governmental_Acts/Transgender_Persons_(Protection_of_Rights)
 _Act,_2019.pdf
 - Treas, J., & Drobnic, S. (2010). Dividing the Domestic: Men, Women, and Household
 Work in Cross-National Perspective. Stanford University Press, Stanford.
 
-
 ## Common · D1 - Reading and Reflecting on Texts
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 189–191*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 189–191*
 
 Reading and Reflecting on Texts
-Course code: D1   Credits: 02   Hours: 60
+Course code: D1 Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -3472,7 +3382,6 @@ commenting and discussing
 advertisement, resume, story books and novels
 - 3.4 Web search, digital and e-books
 - 3.5 Reading preferences, reading for pleasure
-
 
 #### Unit 4: Writing as a Process and Product
 
@@ -3524,7 +3433,6 @@ Stenhouse Publishers.
 - May, F. B. (2001). Unravelling the seven myths of reading. Allyn and Bacon, Boston.
 - McGregor, T. (2007). Comprehension Connections: Bridges to Strategic Reading.
 
-
 Heinemann Educational Books.
 - Miller. D. (2002). Reading with Meaning: Teaching Comprehension in the Primary
 Grades.Stenhouse Publishers, New York.
@@ -3539,13 +3447,12 @@ Strategies for Adolescent Readers. Stenhouse Publishers.
 https://www.landmarkoutreach.org/wp-content/uploads/Challs-Stages-of-Reading-Development.pdf
 https://www.learner.org/wp-content/uploads/2019/06/RWD.DLU1_.ChallsStages.pdf
 
-
 ## Common · D2 - Drama and Art in Education
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 192–193*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 192–193*
 
 DRAMA AND ART IN EDUCATION
 
-Course Code: D2   Credits: 02   Hours: 60
+Course Code: D2 Credits: 02 Hours: 60
 
 #### Introduction: The rich Indian field of art may be translated into our education system to give
 
@@ -3602,8 +3509,7 @@ settings
 - 4.3 Exposure to selective basic skills
 - 4.4 Enhancing learning through visual arts: strategies and adaptations
 
-
-- 4.5   Adaptations, modifications, and strategies to facilitate participation in cultural and community
+- 4.5 Adaptations, modifications, and strategies to facilitate participation in cultural and community
 settings
 
 #### Unit 5: Media and Electronic Arts
@@ -3658,12 +3564,11 @@ needs (pp. 142–154).National Art Education Association, Reston, VA.
 - Vaze, P. (1999). How to Draw and Paint Nature. Jyosna Prakashan, Mumbai
 - Ward, A. (1993). Sound and Music. Franklin Watts, New York.
 
-
 ## Common · D3 - Basic Research and Basic Statistics
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 194–196*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 194–196*
 
 Basic Research and Basic Statistics
-Course code: D3   Credits: 2   Hours: 60
+Course code: D3 Credits: 2 Hours: 60
 
 #### Introduction:
 
@@ -3709,7 +3614,6 @@ Empirical
 
 - 3.1 Research Design – concept, types and its uses
 - 3.2 Tools of Research: Tests, Questionnaire, Checklist and Rating Scale
-
 
 - 3.3 Standardization of Tool- Reliability and Validity
 - 3.4 Sample and Sampling Techniques
@@ -3760,7 +3664,6 @@ Doughnut, Bubble, radar
 - Professional Development Opportunities in Research
 - Reflective Journals and Reports
 
-
 #### Recommended readings
 
 - Basic Research and Statistics Book Material, Dr. B.R.Ambedkar Open University,
@@ -3786,7 +3689,7 @@ Publishing, New Delhi.
 Publication Private Limited
 - Koul, L. (1996). Methodology of Educational Research. Vikas Publishing House, New
 Delhi.
-- Nancy et. al. (1999) Basic Research Methods and Statistics : An Integrated Approach: An
+- Nancy et. al. (1999) Basic Research Methods and Statistics: An Integrated Approach: An
 integrated approach, S.Chand (G/L) & Company Ltd Publishers
 - P.K. Mohanty & S.K. Patel (2019), Basic Statistics 2nd Edition, Scientific Publishers
 - Potti, L.R. (2004). Research Methodology. Yamuna Publications, Thiruvananathapuram.
@@ -3804,14 +3707,13 @@ esearch%20report.
 - https://makemeanalyst.com/basic-statistics-for-data-analysis/
 - https://www.scribbr.com/methodology/research-ethics/
 
-
 ## Common · G - Employability Skills
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 278–278*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 278–278*
 
 ```text
    AREA G – EMPLOYABILITY SKILLS
-   Course Code                 Title                               Credit     Hours
-   G           EMPLOYABILITY SKILLS                                2          60
+   Course Code Title Credit Hours
+   G EMPLOYABILITY SKILLS 2 60
 
 The resources are freely downloadable at www.employabilityskills.net. This module will
 enable and empower the trainees with readiness skills for applying, preparing for
@@ -3819,29 +3721,26 @@ interviews and developing soft skills for working as professionals in supporting
 clients across different setups.
 ```
 
-
 ## Common · Contributors
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 279–279*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 279–279*
 
 ```text
                              Contributions
 
-
 Writers & Editors
-Dr Ajit Kumar                     Dr Akhil Paul
-Dr Amitav Mishra                  Dr Aparna Nandurkar
-Dr Apoorva Panshikar              Mr A.S. Narayanan
-Dr Harish Soni                    Dr Jayanti Pujari
-Dr Jayanthi Narayan               Dr Sr. Jeesa Grace
-Dr Jignya Shah                    Mr Ketan Kothari
-Dr Muthaiah N                     Dr Nidhi Singhal
-Ms Pallavi Kulshrestha            Dr Pankaj Kumar
-Dr Rajesh Ramachandran            Prof. S. R. Mittal
-Dr Sudha Kaul                     Dr J. Sujathamalini
-Mr Sunil Sahasrabudhe             Dr Uttam Kumar
-Dr Varsha Gathoo                  Prof. Victoria Naomi
-Dr Vinay Kumar Singh              Prof. Sangeeta
-
+Dr Ajit Kumar Dr Akhil Paul
+Dr Amitav Mishra Dr Aparna Nandurkar
+Dr Apoorva Panshikar Mr A.S. Narayanan
+Dr Harish Soni Dr Jayanti Pujari
+Dr Jayanthi Narayan Dr Sr. Jeesa Grace
+Dr Jignya Shah Mr Ketan Kothari
+Dr Muthaiah N Dr Nidhi Singhal
+Ms Pallavi Kulshrestha Dr Pankaj Kumar
+Dr Rajesh Ramachandran Prof. S. R. Mittal
+Dr Sudha Kaul Dr J. Sujathamalini
+Mr Sunil Sahasrabudhe Dr Uttam Kumar
+Dr Varsha Gathoo Prof. Victoria Naomi
+Dr Vinay Kumar Singh Prof. Sangeeta
 
 Coordinators and Compilers
 Dr Sandeep Tambe
@@ -3849,15 +3748,13 @@ Dr Varsha Gathoo
 Dr Pankaj Kumar
 ```
 
-
 # Part 2: Autism Spectrum Disorders (ASD)
 
-
 ## ASD · C1 - Identification of Disability and Assessment of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 81–85*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 81–85*
 
 Identification of Disability and Assessment of Needs
-Course Code: C1 (ASD)   Credits: 02   Hours: 60
+Course Code: C1 (ASD) Credits: 02 Hours: 60
 
 #### Introduction: Screening, assessment and identification of needs in individuals with autism are
 
@@ -3898,14 +3795,13 @@ Monotropism, Sensory Perception Theory
 
 #### Unit 3. Related Conditions
 
-- 3.1   Motor and sensory conditions
-- 3.2   Developmental conditions (ID, LD, Hyperlexia, Semantic Pragmatic Disorder, Non-Verbal
+- 3.1 Motor and sensory conditions
+- 3.2 Developmental conditions (ID, LD, Hyperlexia, Semantic Pragmatic Disorder, Non-Verbal
 Learning Disability)
-- 3.3   Neurological conditions (Seizures, ADHD, Tourette’s)
-- 3.4   Physical health (Autoimmune, gut-related conditions)
+- 3.3 Neurological conditions (Seizures, ADHD, Tourette’s)
+- 3.4 Physical health (Autoimmune, gut-related conditions)
 
-
-- 3.5   Mental health (Depression, Anxiety, OCD, Masking and Camouflaging)
+- 3.5 Mental health (Depression, Anxiety, OCD, Masking and Camouflaging)
 
 #### Unit 4. Identification and Assessment of Needs of Individuals across Autism Spectrum
 
@@ -3928,7 +3824,7 @@ Diagnostic Scale-Revised (RAADS-R), Social Responsiveness Scale, Second Edition
 - Developmental: (Infant-Toddler Checklist, Child Developmental Screening)
 - Psychological: (WISC, MISIC, Binet-Kamath, Raven’s Progressive Matrices, Seguin
 Form Board)
-- Adaptive and Functional: (Vineland Adaptive Behaviour Scales—Second Edition
+- Adaptive and Functional: (Vineland Adaptive Behaviour Scales: Second Edition
 (VABS-2); Verbal Behaviour Milestones Assessment and Placement Program (VB-
 MAPP)
 - Educational: Psycho-Educational Profile (PEP-R); Adolescents and Adults Psycho-
@@ -3942,11 +3838,11 @@ Learning Skills (ABLLS), BASIC-MR, and BASAL-MR
 
 #### Unit 5. Critical Aspects of Assessment
 
-- 5.1   Autism assessment from a gender perspective
-- 5.2   Autism assessment across age (adolescence and adulthood) and abilities
-- 5.3   Understanding and enhancing Quality of Life
-- 5.4   Differential diagnosis (ADHD, ID, social anxiety)
-- 5.5   Role of medication and alternative therapies
+- 5.1 Autism assessment from a gender perspective
+- 5.2 Autism assessment across age (adolescence and adulthood) and abilities
+- 5.3 Understanding and enhancing Quality of Life
+- 5.4 Differential diagnosis (ADHD, ID, social anxiety)
+- 5.5 Role of medication and alternative therapies
 
 #### Transaction
 
@@ -3954,7 +3850,6 @@ The concepts may be explained through real-life examples and selected case studi
 be encouraged to conduct hands-on observations and critically review the materials.
 - Lectures and discussions
 - Field visits
-
 
 - Hands-on experiential demonstrations
 - Workshops and seminars
@@ -3983,7 +3878,7 @@ Autism (ISAA). National Institute for the Mentally Handicapped, Secunderabad.
 Kingsley
 - Autism (ISAA). National Institute for the Mentally Handicapped, Secunderabad: NIMH.
 - Barua M. & Daley T. (2008). Autism Spectrum Disorders. New Delhi: Aahan
-Publications.   http://www.autism-
+Publications. http://www.autism-
 india.org/docs/Advocacy_Attachments_Autistic%20Spectrum%20Disorder%20A%2
 0Guide%20for%20Paediatricians.pdf
 - Constantino, J. N., & Gruber, C. P. (2012). Social Responsiveness Scale, Second Edition
@@ -4005,7 +3900,6 @@ Sagar, R., Paul, V. K., Sharma, S. AIIMS-Modified INCLEN Diagnostic Tool for Aut
 Spectrum Disorder (AIIMS Modified INDT-ASD). http://pedneuroaiims.org/Tools-
 Combined.pdf
 
-
 - Jeyachandaran, P., & Vimala, V. (2000). Madras Developmental Programming System.
 Chennai: Vijay human services
 - Jordon, R. Roberts, J.M., & Hume, K. (Eds) (2019). The SAGE Handbook of Autism and
@@ -4014,7 +3908,7 @@ Education. United Kingdom: SAGE Publications.
 J., Guthrie, W. (2012). Autism Diagnostic Observation Schedule, Second Edition (ADOS-2).
 CA: Western Psychological Services.
 - Malin’s Intelligence Scale for Indian Children (MISIC)
-- Mesibov, G. Thomas, J.B., Chapman, S. M. , Schopler, E. (2007). TEACCH Transition
+- Mesibov, G. Thomas, J.B., Chapman, S. M., Schopler, E. (2007). TEACCH Transition
 Assessment Profile-Second Edition (TTAP-2). Austin, TX: Pro-Ed.
 - Mesibov, G. B., Schopler, E., Schaffer, B., & Landrus, R. (1988). Individualized assessment
 and treatment for autistic and developmentally disabled children: Vol. 4. Adolescent and
@@ -4033,7 +3927,7 @@ Kingdom: Guilford Publications.
 (Available in Hindi and English languages)
 - Peshawaria, R. & Venkatesan, S. (1992): Behavioural Assessment Scales for Indian Children
 with Mental Retardation.
-- Rao, S. , Narayan, J (2000) Aarambh, School readiness package. Secunderabad: NIMH
+- Rao, S., Narayan, J (2000) Aarambh, School readiness package. Secunderabad: NIMH
 - Ritvo, R. A., Ritvo, E. R., Guthrie, D. et al. (2011). The ritvo autism asperger diagnostic
 scale-revised (RAADS-R): a scale to assist the diagnosis of autism spectrum disorder in
 adults: an international validation study. Journal of Autism and Developmental Disorders.
@@ -4051,9 +3945,8 @@ Third edition (PEP-3). Austin, TX: Pro-Ed.
 - Shapiro,E.S & Kratochwill,T.R. (2000), Conducting school-based assessments of child and
 adolescent behavior. New York, NY: Guilford Press.
 - Shore, S. M. (2006). Understanding autism for dummies. Hoboken (NJ): Wiley.
-- Sparrow, S. S., Cicchetti, D. V., Balla, D. A., (2006). Vineland Adaptive Behaviour Scales—
+- Sparrow, S. S., Cicchetti, D. V., Balla, D. A., (2006). Vineland Adaptive Behaviour Scales
 Second Edition (VABS-2). Circle Pines MN: AGS Publishing.
-
 
 - Sundberg, M. L. (2008). VB-MAPP Verbal Behaviour Milestones Assessment and Placement
 Program: A Language and Social Skills Assessment Program for Children with Autism Or
@@ -4069,13 +3962,12 @@ available from: http://www.who.int/classifications/icf/training/icfchecklist.pdf
 - World Health Organization (2019). International statistical classification of diseases and
 related health problems (11th ed.). https://icd.who.int/
 
-
 ## ASD · C2 - Curriculum Development, Adaptation and Evaluation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 86–89*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 86–89*
 
 Curriculum Development, Adaptation and Evaluation
 
-Course Code: C2 (ASD)   Credits: 02   Hours: 60
+Course Code: C2 (ASD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -4098,30 +3990,29 @@ individuals with ASD
 
 #### Unit 1: Definition and Approaches to Curriculum Development
 
-- 1.1   Concept, meaning, and principles of curriculum development
-- 1.2   Types of curriculums: core, support, collateral, hidden and co-curriculum
-- 1.3   Approaches to curriculum development - developmental, functional, ecological, eclectic,
+- 1.1 Concept, meaning, and principles of curriculum development
+- 1.2 Types of curriculums: core, support, collateral, hidden and co-curriculum
+- 1.3 Approaches to curriculum development - developmental, functional, ecological, eclectic,
 school-based
-- 1.4   Approaches to curriculum transaction – person-centred, activity-centred, holistic
-- 1.5   Role of special educator in curriculum development for students with diverse learning needs
+- 1.4 Approaches to curriculum transaction – person-centred, activity-centred, holistic
+- 1.5 Role of special educator in curriculum development for students with diverse learning needs
 
 #### Unit 2: Curriculum Adaptation and Evaluation for Individuals Across Autism Spectrum
 
-- 2.1   Evaluation of curriculum based on recent developments and trends
-- 2.2   Curriculum designing based on the individual profile - Individualized Educational Programme
+- 2.1 Evaluation of curriculum based on recent developments and trends
+- 2.2 Curriculum designing based on the individual profile - Individualized Educational Programme
 (IEP) and Individualized Family Support Programme (IFSP)
-- 2.3   Curricular adaptation to meet needs in different settings – home-based settings, special
+- 2.3 Curricular adaptation to meet needs in different settings – home-based settings, special
 schools, inclusive schools; vocational and work settings, in-person, online, and blended
 learning
-- 2.4   Role of technology in curriculum development
-- 2.5   Considerations during curriculum development (lifespan approach, context-based learning,
+- 2.4 Role of technology in curriculum development
+- 2.5 Considerations during curriculum development (lifespan approach, context-based learning,
 neurodiversity affirming, strength and interest focus)
 
 #### Unit 3: Curriculum Development and Teaching
 
-- 3.1   Community and learners need assessment
-- 3.2   Aims, goals and objectives
-
+- 3.1 Community and learners need assessment
+- 3.2 Aims, goals and objectives
 
 - 3.3 Selection and preparation of teaching methods and material
 - Microteaching
@@ -4133,27 +4024,27 @@ not explicit rules, processes and procedures, social hierarchies and protocols)
 
 #### Unit 4: Curricular Focus for Individuals across the Autism Spectrum
 
-- 4.1   Attending skills and pre-academics, functional academics and academics
-- 4.2   Language and communication (verbal, non-verbal and AAC)
+- 4.1 Attending skills and pre-academics, functional academics and academics
+- 4.2 Language and communication (verbal, non-verbal and AAC)
 
-- 4.3   Play, leisure and recreation
+- 4.3 Play, leisure and recreation
 
-- 4.4   Vocational, skill development and employment
+- 4.4 Vocational, skill development and employment
 
-- 4.5   Preparing for transitions (across age and environments)
+- 4.5 Preparing for transitions (across age and environments)
 
 #### Unit 5: Curricular Focus on Life Skills for Individuals across the Autism Spectrum
 
-- 5.1   Perspective-taking and executive functioning
+- 5.1 Perspective-taking and executive functioning
 
-- 5.2   Social interactions (interpersonal skills and conflict resolution), and emotional regulation
+- 5.2 Social interactions (interpersonal skills and conflict resolution), and emotional regulation
 (identification, expression and stress management)
 
-- 5.3   Self-care, personal hygiene, privacy and sexuality, and independent living
+- 5.3 Self-care, personal hygiene, privacy and sexuality, and independent living
 
-- 5.4   Community participation and engagement
+- 5.4 Community participation and engagement
 
-- 5.5   Leadership and self-advocacy
+- 5.5 Leadership and self-advocacy
 
 #### Transaction
 
@@ -4171,7 +4062,6 @@ be encouraged to conduct hands-on observations and critically review the materia
 - Development of curriculum for selected children with autism using a suitable approach
 - Adaptation of existing curriculum for children with ASD in inclusive schools for selected
 grades and subjects
-
 
 - Development of curriculum for children with ASD in special schools for specific learning
 needs
@@ -4208,7 +4098,7 @@ of India: New Delhi, India.
 - NIMH Video Films. (2002). Help Them Learn, Make it Easy, NIMH, Secunderabad.
 - Sennott S. & Loman S. (2015). Comprehensive Individualized Curriculum and Instructional
 Design: Curriculum and Instruction for Students with Developmental Disabilities/Autism
-Spectrum   Disorders.   Portland   State   University   Library.   USA.
+Spectrum Disorders. Portland State University Library. USA.
 https://open.umn.edu/opentextbooks/textbooks/comprehensive-individualized-curriculum-
 and-instructional-design-curriculum-and-instruction-for-students-with-developmental-
 disabilities-autism-spectrum-disorders
@@ -4219,7 +4109,6 @@ Assessment. NY: Sage Publication
 - Zager, D., & Wehmeyer, M. L. (2019). Teaching Adolescents and Young Adults with Autism
 Spectrum Disorder: Curriculum Planning and Strategies. London: Routledge
 
-
 #### Web References:
 
 - https://www.unom.ac.in/asc/Pdf/CURRICULUM%20DESIGN%20AND%20DEVELOPMEN
@@ -4228,12 +4117,11 @@ T-1.pdf
 - https://files.eric.ed.gov/fulltext/ED358637.pdf
 - https://www.researchgate.net/publication/315515592_Curriculum_Approaches_and_Theories
 
-
 ## ASD · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 90–92*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 90–92*
 
 Intervention and Teaching Strategies
-Course Code: C3 (ASD)   Credits: 02   Hours: 60
+Course Code: C3 (ASD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -4255,56 +4143,55 @@ group and large-group teaching
 
 #### Unit 1: Learning Characteristics, Teaching Techniques and Strategies
 
-- 1.1.    Concept and meaning of learning characteristics and types of learners (visual learners,
+- 1.1. Concept and meaning of learning characteristics and types of learners (visual learners,
 auditory learners, tactile, kinaesthetic learners)
-- 1.2.    Stages of learning: Acquisition, maintenance, fluency and generalization
+- 1.2. Stages of learning: Acquisition, maintenance, fluency and generalization
 
-- 1.3.    Principles of teaching (concrete, iconic, representational, symbolic), teaching methods
+- 1.3. Principles of teaching (concrete, iconic, representational, symbolic), teaching methods
 (multisensory, playway, Montessori, project-based)
-- 1.4.    Teaching strategies (environmental structure, reinforcement, task analysis, prompting,
+- 1.4. Teaching strategies (environmental structure, reinforcement, task analysis, prompting,
 fading, shaping chaining,)
-- 1.5.    Evaluation (continuous and comprehensive evaluation, progress monitoring and
+- 1.5. Evaluation (continuous and comprehensive evaluation, progress monitoring and
 documentation)
 
 #### Unit 2: Teaching Strategies across Different Settings for Individuals with Autism
 
-- 2.1    Universal design for learning (UDL) and differentiated instruction (DI)
-- 2.2    Teaching process and procedures in home-based teaching programmes
-- 2.3    Teaching strategies for educational and vocational setups: individual, small group and large
+- 2.1 Universal design for learning (UDL) and differentiated instruction (DI)
+- 2.2 Teaching process and procedures in home-based teaching programmes
+- 2.3 Teaching strategies for educational and vocational setups: individual, small group and large
 groups
-- 2.4    Classroom management (team teaching, shadow teaching, peer engagement and cooperative
+- 2.4 Classroom management (team teaching, shadow teaching, peer engagement and cooperative
 learning)
-- 2.5    Peer-mediated programs and teaching strategies to foster participation in educational setups
+- 2.5 Peer-mediated programs and teaching strategies to foster participation in educational setups
 and community
-
 
 #### Unit 3: Visual Teaching Strategies for Individuals across the Autism Spectrum
 
-- 3.1   Using structure and visual supports – introduction, principles, needs and importance
-- 3.2   Teaching curricular and co-curricular activities in educational setups using visual strategies
-- 3.3   Creating reasonable accommodations in vocational and work settings using structure and
+- 3.1 Using structure and visual supports – introduction, principles, needs and importance
+- 3.2 Teaching curricular and co-curricular activities in educational setups using visual strategies
+- 3.3 Creating reasonable accommodations in vocational and work settings using structure and
 visual supports
-- 3.4   Using visual strategies in home-based learning and self-care
-- 3.5   Use of Social Stories, and Comic Strips to facilitate transitions and emotional regulation
+- 3.4 Using visual strategies in home-based learning and self-care
+- 3.5 Use of Social Stories, and Comic Strips to facilitate transitions and emotional regulation
 
 #### Unit 4: Essential Interventions for Individuals across the Autism Spectrum
 
-- 4.1   Sensory and occupational therapy for autistic individuals
-- 4.2   Speech-language therapy and Assistive and Augmentative Communication (AACs)
-- 4.3   Positive behaviour support
-- 4.4   Fostering independence in public spaces (restaurants, movies, shopping, public transport)
-- 4.5   Special considerations for age (adolescents and adults) and genders
+- 4.1 Sensory and occupational therapy for autistic individuals
+- 4.2 Speech-language therapy and Assistive and Augmentative Communication (AACs)
+- 4.3 Positive behaviour support
+- 4.4 Fostering independence in public spaces (restaurants, movies, shopping, public transport)
+- 4.5 Special considerations for age (adolescents and adults) and genders
 
 #### Unit 5: Other Approaches to Teaching Methods and Strategies for Individuals with Autism
 
-- 5.1   Developmental approaches [(Learning Experiences and Alternate Program for Preschoolers
+- 5.1 Developmental approaches [(Learning Experiences and Alternate Program for Preschoolers
 and their Parents (LEAP), Early Start Denver Model (ESDM), The Joint Attention, Symbolic
 Play, Engagement & Regulation (JASPER), Floortime)]
-- 5.2   Behavioural approaches [(Applied Behaviour Analysis (ABA), Verbal Behaviour Analysis
+- 5.2 Behavioural approaches [(Applied Behaviour Analysis (ABA), Verbal Behaviour Analysis
 (VBA), Cognitive Behaviour Therapy (CBT)]
-- 5.3   Parent professional collaborations and parent empowerment programs
-- 5.4   Social skill training e.g. PEERS
-- 5.5   Consideration for learning and teaching methods in ASD (e.g. stages of learning, individual
+- 5.3 Parent professional collaborations and parent empowerment programs
+- 5.4 Social skill training e.g. PEERS
+- 5.5 Consideration for learning and teaching methods in ASD (e.g. stages of learning, individual
 and group teaching)
 
 #### Transaction
@@ -4328,7 +4215,6 @@ different settings
 - Vocational setup
 - Workplace
 - Home
-
 
 #### Recommended Readings
 
@@ -4363,7 +4249,7 @@ Diverse Classroom. N.Y: Sage Publication
 - Rose, R. Confronting obstacles to inclusion: International responses to developing inclusive
 education. London, UK: Routledge.
 - Sarva Shiksha Abhiyan (2013). Module on Training of Resource Teachers for Autism
-Spectrum   Disorders.   SSA.
+Spectrum Disorders. SSA.
 http://14.139.60.153/bitstream/123456789/1585/1/Training%20Module%20on%20Autism%
 20Spectrum%20Disorders.pdf
 - Singhal N. (2022). Independence in Self-Care Routines: A Curriculum for Professionals and
@@ -4379,12 +4265,11 @@ spectrum-disorder
 - https://files.eric.ed.gov/fulltext/ED491496.pdf
 - https://wac.colostate.edu/resources/teaching/guides/ld/
 
-
 ## ASD · C4 - ICT and Assistive Technology
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 93–95*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 93–95*
 
 ICT and Assistive Technology
-Course Code: C4 (ASD)   Credits: 02   Hours: 60
+Course Code: C4 (ASD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -4404,45 +4289,44 @@ teaching and planning
 
 #### Unit 1: Educational Technology
 
-- 1.1.    Educational technology – definition, meaning, scope and current trends
-- 1.2.    Use of technology in a teaching-learning environment
-- 1.3.    Assistive technology - hardware and software in supporting students with developmental
+- 1.1. Educational technology – definition, meaning, scope and current trends
+- 1.2. Use of technology in a teaching-learning environment
+- 1.3. Assistive technology - hardware and software in supporting students with developmental
 disabilities
-- 1.4.    Advantages and limitations in the use of technology
-- 1.5.    Enabling optimum support through technology including self-regulation
+- 1.4. Advantages and limitations in the use of technology
+- 1.5. Enabling optimum support through technology including self-regulation
 
 #### Unit 2: Using ICT in Teaching
 
-- 2.1    Assistive Technology (AT): concept and definition; Assistive Devices (AD)
-- 2.2    AT categories: low-tech devices, mid-tech devices, high-tech devices
-- 2.3    Computer-assisted and computer-managed instructions, cybernetics, e-learning, use of search
+- 2.1 Assistive Technology (AT): concept and definition; Assistive Devices (AD)
+- 2.2 AT categories: low-tech devices, mid-tech devices, high-tech devices
+- 2.3 Computer-assisted and computer-managed instructions, cybernetics, e-learning, use of search
 engines and the role of artificial intelligence
-- 2.4    Application of technology in lesson planning, TLMs, implementation of lessons, report
+- 2.4 Application of technology in lesson planning, TLMs, implementation of lessons, report
 writing and evaluation procedures
-- 2.5    Blended learning to meet the learner's needs
+- 2.5 Blended learning to meet the learner's needs
 
 #### Unit 3: Need Assessment and Planning for AT with Individuals across the Autism Spectrum
 
-- 3.1    Planning and preparation: Training in AT for use to select goals and technology,
-- 3.2    Assessment of environmental support
-- 3.3    Speech, language and communication: Indian and international tools and apps
+- 3.1 Planning and preparation: Training in AT for use to select goals and technology,
+- 3.2 Assessment of environmental support
+- 3.3 Speech, language and communication: Indian and international tools and apps
 
-
-- 3.4   AT for academic learning and evaluation (e.g., reading, writing & mathematics - talking
+- 3.4 AT for academic learning and evaluation (e.g., reading, writing & mathematics - talking
 books, recorder, optical character recognition, speech recognition systems, alternative writing
 surfaces, pencil grips, podcasts, proofreading software, talking calculators, electronic math
 worksheets, fluidity software)
-- 3.5   Use of technology in vocational and work skills
+- 3.5 Use of technology in vocational and work skills
 
 #### Unit 4: Integration of AT in the Everyday Life of Individuals across the Autism Spectrum
 
-- 4.1   AT for adaptive and functional skills
-- 4.2   AT to provide positive behaviour support (e.g., visual schedules, social stories; use of social
+- 4.1 AT for adaptive and functional skills
+- 4.2 AT to provide positive behaviour support (e.g., visual schedules, social stories; use of social
 media, electronic musical instruments)
-- 4.3   AT for teaching executive functioning skills (e.g., organisers, sticky notes, highlighter pens,
+- 4.3 AT for teaching executive functioning skills (e.g., organisers, sticky notes, highlighter pens,
 or highlighter tape, graphic organisers, digital organisers, calendars)
-- 4.4   AT for self-learning, recreation and transitions
-- 4.5   AT to address motor, sensory and other concerns
+- 4.4 AT for self-learning, recreation and transitions
+- 4.5 AT to address motor, sensory and other concerns
 
 #### Unit 5: Trends & Issues in Using Technology
 
@@ -4471,7 +4355,6 @@ be encouraged to conduct hands-on observations and critically review the materia
 - Plan an educational unit that integrates the usage of AT
 
 #### Recommended Readings
-
 
 - Berkowitz, S. (2018). Make the Connection: A Practical Guide to Parents and Practitioners
 for Teaching the Nonverbal Child to Communicate - with AAC. Herding Cats Press.
@@ -4510,12 +4393,11 @@ students-with-disabilities/
 - https://assistedtechnology.weebly.com/sett-framework.html
 - https://www.cdac.in/index.aspxid=st_ict_Enhanc
 
-
 ## ASD · C5 - Psychosocial and Family Issues
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 96–98*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 96–98*
 
 Psychosocial and Family Issues
-Course Code: C5 (ASD)   Credits: 02   Hours: 60
+Course Code: C5 (ASD) Credits: 02 Hours: 60
 
 #### Introduction: The proof of successful learning is found in positive life outcomes post-education.
 
@@ -4555,31 +4437,30 @@ individuals with ASD and their families
 
 #### Unit 3. Physical and Mental Health
 
-- 3.1   Understanding trauma and abuse (physical, psychological, sexual, emotional,
+- 3.1 Understanding trauma and abuse (physical, psychological, sexual, emotional,
 pharmacological)
-- 3.2   Addressing mental health concerns (depression, anxiety, trauma, well-being, quality of life)
-- 3.3   Promoting agency, self-determination and self-advocacy
-- 3.4   Facilitating a suitable social environment
-- 3.5   Legal rights and advocacy
+- 3.2 Addressing mental health concerns (depression, anxiety, trauma, well-being, quality of life)
+- 3.3 Promoting agency, self-determination and self-advocacy
+- 3.4 Facilitating a suitable social environment
+- 3.5 Legal rights and advocacy
 
 #### Unit 4. Issues related to families of individuals with ASD
 
-
-- 4.1       A parent’s journey: assessment and life goals
-- 4.2       Living with a person with autism: Parent perspectives
-- 4.3       Living with a person with autism: Sibling perspectives
-- 4.4       Living with a person without autism: Perspectives from autistic self-advocates
-- 4.5       Social attitude – neighbourhood, parents of other children, friendship, support, societal
+- 4.1 A parent’s journey: assessment and life goals
+- 4.2 Living with a person with autism: Parent perspectives
+- 4.3 Living with a person with autism: Sibling perspectives
+- 4.4 Living with a person without autism: Perspectives from autistic self-advocates
+- 4.5 Social attitude – neighbourhood, parents of other children, friendship, support, societal
 responses, myths and misconceptions
 
 #### Unit 5: Empowering Person with Autism and their Families
 
-- 5.1       Role and responsibilities of parents, caregivers, siblings and extended family
-- 5.2       Family-centred practices: family systems programs, Instructional programs,
+- 5.1 Role and responsibilities of parents, caregivers, siblings and extended family
+- 5.2 Family-centred practices: family systems programs, Instructional programs,
 Interactional programs
-- 5.3       Parent-empowered training programs
-- 5.4       Role of parents and family members in service delivery and advocacy
-- 5.5       Access to legal framework and government scheme
+- 5.3 Parent-empowered training programs
+- 5.4 Role of parents and family members in service delivery and advocacy
+- 5.5 Access to legal framework and government scheme
 
 #### Transaction
 
@@ -4611,7 +4492,6 @@ In S. Dutta & M. De (Eds.), Understanding Autism (pp.32-46). Kolkata, West Benga
 Asiatic Society.
 - Neuville, E., Cardozo, P., De, M., & Lemay, R. (2023). Social Role Valorization Theory in
 
-
 India: An Idea with Consequences. In Understanding Disability: Interdisciplinary Critical
 Approaches (pp. 25–38). essay, Singapore: Springer Nature
 - Peshawaria, R Menon, DK Ganguly R. Roy, S. Pilla y R.P.R.S. & Gupta A (1995)
@@ -4639,49 +4519,47 @@ Springer.
 - www.whoint.publications>cbr
 - www.zapddznz.org
 
-
 ## ASD · E1 - Diversity and Inclusion
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 198–198*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 198–198*
 
 ```text
                     PRACTICUM: AUTISM SPECTRUM DISORDERS (ASD)
                              DIVERSITY AND INCLUSION
 
-Course Code: E1 (ASD)                                   Credits: 04                             Hours: 120
+Course Code: E1 (ASD) Credits: 04 Hours: 120
 
                           Educational
-       Focus                                           Tasks for the Learners                        Hours
+       Focus Tasks for the Learners Hours
                             Setting
                                                 Observe and understand
                                                                                                 Minimum
- Neurotypical                                   neurotypical and neurodiverse
+ Neurotypical neurotypical and neurodiverse
                                                                                                 10 hours or
- Early                Preschools                development.
+ Early Preschools development.
                                                                                                 3 full days
  Development
                                                 Write a report and submit.
- Other                                                                                          Minimum
+ Other Minimum
                                                 Classroom Observations.
- disabilities:        Special schools                                                           5 hours or
- HI, VI, CP,          for each disability                                                       1full day for
+ disabilities: Special schools 5 hours or
+ HI, VI, CP, for each disability 1full day for
                                                 Write a report and submit.
- ID, MD, SLD                                                                                    each disability
+ ID, MD, SLD each disability
                                                                                                 Minimum
                                                 Classroom Observation.
                                                                                                 25 school
- Inclusion            Inclusive schools
+ Inclusion Inclusive schools
                                                                                                 periods or
                                                 Write a report and submit.
                                                                                                 5 full days
                                                 Observation of groups from early
                                                                                                 Minimum
- Disability           ASD special               intervention /preparatory level to
+ Disability ASD special intervention /preparatory level to
                                                                                                 60 hours or
- Specialization       school and                secondary/ vocational levels.
+ Specialization school and secondary/ vocational levels.
                                                                                                 20 full days
- (ASD)                vocational centre
+ (ASD) vocational centre
                                                 Write a report and submit.
-
 
 Please Note:
 - The schedule for respective visits shall be included in the timetable and 20 working days may be
@@ -4692,19 +4570,18 @@ Please Note:
    being provided in the resource room or home-based education.
 ```
 
-
 ## ASD · E2 - Development of TLMs and Lesson Planning
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 199–200*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 199–200*
 
 ```text
                 DEVELOPMENT OF TLMs AND LESSON PLANNING
 
-Course Code: E2 (ASD)                             Credits: 04                  Hours: 120
+Course Code: E2 (ASD) Credits: 04 Hours: 120
 
-        Focus                Setting              Tasks for the Learners             Hours
- Two persons with       Early intervention For each child:                        Minimum
- ASD                    centre or preschool                                       40 hours
- Ages: 2-10 years                           Observe –
+        Focus Setting Tasks for the Learners Hours
+ Two persons with Early intervention For each child: Minimum
+ ASD centre or preschool 40 hours
+ Ages: 2-10 years Observe –
                                              - Assessments
                                              - Support services
                                              - Parent interactions
@@ -4721,9 +4598,9 @@ Course Code: E2 (ASD)                             Credits: 04                  H
                                                  - Group activity
                                                  - Individual teaching
                                                  - Transition plan
- One person with        Special school       Observe –                           Minimum
- ASD                                            - Assessments                    20 hours
- Ages: 10-18 years                              - Support services
+ One person with Special school Observe – Minimum
+ ASD - Assessments 20 hours
+ Ages: 10-18 years - Support services
                                                 - Parent interaction
 
                                              Develop and submit -
@@ -4738,15 +4615,14 @@ Course Code: E2 (ASD)                             Credits: 04                  H
                                                  - Group activity
                                                  - Individual teaching
                                                  - Transition plan
-                        Vocational centre/   Observe –                            Minimum
-                        Supported               - Assessments                     20 hours
- One person with        workplace               - Support services
- ASD Age: 18+ years                             - Parent interaction
+                        Vocational centre/ Observe – Minimum
+                        Supported - Assessments 20 hours
+ One person with workplace - Support services
+ ASD Age: 18+ years - Parent interaction
                                              Develop and submit –
                                              - TLMs
                                              - 15 Lesson Plans including at
 ```
-
 
 ```text
                                                    least one of each -
@@ -4758,11 +4634,11 @@ Course Code: E2 (ASD)                             Credits: 04                  H
                                                       - Group activity
                                                       - Individual teaching
                                                       - Transition plan
-                            Inclusive school/      For each child:                            Minimum
- Two persons with           Resource room                                                     40 hours
- ASD                                               Observe –
- Ages: 5-18 years                                     - Assessments
- Grades: Prep-12                                      - Support services
+                            Inclusive school/ For each child: Minimum
+ Two persons with Resource room 40 hours
+ ASD Observe –
+ Ages: 5-18 years - Assessments
+ Grades: Prep-12 - Support services
                                                       - Parent interaction
                                                    Develop and submit-
                                                    - TLMs
@@ -4789,23 +4665,22 @@ Course Code: E2 (ASD)                             Credits: 04                  H
    available to the external examiner during the final practical examination.
 ```
 
-
 ## ASD · E3 - Preparing IEPs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 201–203*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 201–203*
 
 ```text
                 PRACTICUM: AUTISM SPECTRUM DISORDERS (ASD)
                               PREPARING IEPs
 
-Course Code: E3 (ASD)                           Credits: 04                   Hours: 120
+Course Code: E3 (ASD) Credits: 04 Hours: 120
 
                          Educational
-        Focus                                 Tasks for the Learners              Hours
+        Focus Tasks for the Learners Hours
                             Setting
-                        Early          Develop and submit-                      Minimum
- One person with        intervention   - Individualised Educational Plan        30 hours
- ASD                    centre or      - Individualised Family Support Plan
- Ages: 2-10 years       preschool      - TLMs
+                        Early Develop and submit- Minimum
+ One person with intervention - Individualised Educational Plan 30 hours
+ ASD centre or - Individualised Family Support Plan
+ Ages: 2-10 years preschool - TLMs
                                        - 10 Lesson Plans including at least
                                        one of each -
                                           - Language subject
@@ -4823,9 +4698,9 @@ Course Code: E3 (ASD)                           Credits: 04                   Ho
                                        - Parent Interviews
                                        - Teaching of selected skills
                                        - Peer and Supervisor Feedback
- One person with        Special school Develop and submit-                      Minimum
- ASD                                   - Individualised Educational Plan        30 hours
- Ages: 10-18 years                     - Individualised Family Support Plan
+ One person with Special school Develop and submit- Minimum
+ ASD - Individualised Educational Plan 30 hours
+ Ages: 10-18 years - Individualised Family Support Plan
                                        - TLMs
                                        - 10 Lesson Plans including at least
                                        one of each -
@@ -4846,12 +4721,11 @@ Course Code: E3 (ASD)                           Credits: 04                   Ho
                                        - Peer and Supervisor Feedback
 ```
 
-
 ```text
- One person with         Vocational       Develop and submit-                        Minimum
- ASD                     centre /         - Individualised Educational Plan          30 hours
- Ages: 18+ years         Supported        - Individualised Family Support Plan
-                         workplace        - TLMs
+ One person with Vocational Develop and submit- Minimum
+ ASD centre / - Individualised Educational Plan 30 hours
+ Ages: 18+ years Supported - Individualised Family Support Plan
+                         workplace - TLMs
                                           - 10 Lesson Plans including at least
                                           one of each -
                                              - Job skill
@@ -4871,10 +4745,10 @@ Course Code: E3 (ASD)                           Credits: 04                   Ho
                                           - Simulated sensitisation talks for
                                           employer and colleagues
                                           - Peer and Supervisor Feedback
- One person with         Inclusive        For each child, develop and submit-        Minimum
- ASD                     schools/         - Individualised Educational Plan          30 hours
- Ages: 2-10 years        Resource         - Individualised Family Support Plan
-                         rooms            - TLMs
+ One person with Inclusive For each child, develop and submit- Minimum
+ ASD schools/ - Individualised Educational Plan 30 hours
+ Ages: 2-10 years Resource - Individualised Family Support Plan
+                         rooms - TLMs
                                           - 10 Lesson Plans including at least
                                              one of each -
                                              - Language subject
@@ -4893,12 +4767,10 @@ Course Code: E3 (ASD)                           Credits: 04                   Ho
                                             teachers, peers and parents
                                           - Peer and Supervisor Feedback
 
-
 Please Note:
 - Schedule for the practical shall be included in the timetable and required working days
 allocated.
 ```
-
 
 ```text
 - The tasks mentioned are essential and the content/hours may be adapted as per feasibility and
@@ -4914,22 +4786,21 @@ college.
 available to the external examiner during the final practical examination.
 ```
 
-
 ## ASD · E4 - Subject Teaching
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 204–206*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 204–206*
 
 ```text
                 PRACTICUM: AUTISM SPECTRUM DISORDERS (ASD)
                             SUBJECT TEACHING
 
-Course Code: E4 (ASD)                            Credits: 04
+Course Code: E4 (ASD) Credits: 04
       Hours 120
 
-        Focus              Setting            Tasks for the Learners                   Hours
- One child with ASD     Early          Develop and submit-                           Minimum
- Ages: 2-5 years        intervention   - Individualised Educational Plan             30 hours
- Grades: Preschool      centre or      - Individualised Family Support Plan
-                        preschool      - TLMs
+        Focus Setting Tasks for the Learners Hours
+ One child with ASD Early Develop and submit- Minimum
+ Ages: 2-5 years intervention - Individualised Educational Plan 30 hours
+ Grades: Preschool centre or - Individualised Family Support Plan
+                        preschool - TLMs
                                        - 10 Lesson Plans including at least
                                        one of each -
                                           - Language subject
@@ -4947,12 +4818,12 @@ Course Code: E4 (ASD)                            Credits: 04
                                        - Parent Interviews
                                        - Teaching of selected skills
                                        - Supervisor Feedback
- Disability           Inclusive        Develop and submit-                           Minimum
- Specialization (ASD) school/          - Individualised Educational Plan             30 hours
-                      Resource         - Individualised Family Support Plan
- One child with ASD rooms              - TLMs
- Ages: 5-12 years                      - 10 Lesson Plans including at least
- Grades: 1- 5                          one of each -
+ Disability Inclusive Develop and submit- Minimum
+ Specialization (ASD) school/ - Individualised Educational Plan 30 hours
+                      Resource - Individualised Family Support Plan
+ One child with ASD rooms - TLMs
+ Ages: 5-12 years - 10 Lesson Plans including at least
+ Grades: 1- 5 one of each -
                                           - Language subject
                                           - Non-language subjects
                                           - Non-academic activities
@@ -4969,17 +4840,16 @@ Course Code: E4 (ASD)                            Credits: 04
                                        - Teaching of selected skills
 ```
 
-
 ```text
                                           - Supervisor Feedback
 
- Disability           Inclusive           Develop and submit-                           Minimum
- Specialization (ASD) school/             - Individualised Educational Plan             30 hours
-                      Resource            - Individualised Family Support Plan
- One person with      rooms               - TLMs
- ASD                                      - 10 Lesson Plans including at least
- Ages: 13-18 years                        one of each -
- Grades: 6-12                                - Language subject
+ Disability Inclusive Develop and submit- Minimum
+ Specialization (ASD) school/ - Individualised Educational Plan 30 hours
+                      Resource - Individualised Family Support Plan
+ One person with rooms - TLMs
+ ASD - 10 Lesson Plans including at least
+ Ages: 13-18 years one of each -
+ Grades: 6-12 - Language subject
                                              - Non-language subjects
                                              - Non-academic activities
                                              - ADL / Self-care
@@ -4994,12 +4864,12 @@ Course Code: E4 (ASD)                            Credits: 04
                                           - Parent Interviews
                                           - Teaching of selected skills
                                           - Supervisor Feedback
- Disability           Vocational          Develop and submit-                           Minimum
- Specialization (ASD) centre /            - Individualised Educational Plan             30 hours
-                      Supported           - Individualised Family Support Plan
- One person with      workplace           - TLMs
- ASD                                      - 10 Lesson Plans including at least
- Ages: 18+ years                          one of each -
+ Disability Vocational Develop and submit- Minimum
+ Specialization (ASD) centre / - Individualised Educational Plan 30 hours
+                      Supported - Individualised Family Support Plan
+ One person with workplace - TLMs
+ ASD - 10 Lesson Plans including at least
+ Ages: 18+ years one of each -
                                              - Job skill
                                              - ICT-based job skill
                                              - Soft skills (workplace related)
@@ -5016,12 +4886,10 @@ Course Code: E4 (ASD)                            Credits: 04
                                           - Teaching of selected skills
                                           - Supervisor Feedback
 
-
 Please Note:
 - Schedule for the practical shall be included in the timetable and required working days
 allocated.
 ```
-
 
 ```text
 - The tasks mentioned are essential and the content/hours may be adapted as per feasibility and
@@ -5034,39 +4902,35 @@ school.
 examiner during the final practical examination.
 ```
 
-
 ## ASD · F1 - Internship in Other Disability Special School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 240–240*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 240–240*
 
 ```text
         INTERNSHIP IN OTHER DISABILITY SPECIAL SCHOOL
 
-
-Course Code: F1 (ASD)                         Credits: 04                   Hours: 120
-
+Course Code: F1 (ASD) Credits: 04 Hours: 120
 
 The internship will be guided by the course supervisor and will include placement of the
 learner in a special school for at least two weeks or 10 working days. The student trainee
 will carry out the following during the placement period and report after getting the
 certificate and endorsement of the school authority.
-1.     Observe schools and organisations. Observe children with and without any diagnosed
+1. Observe schools and organisations. Observe children with and without any diagnosed
        conditions. Write a comprehensive report on the different milestones and behaviours
        observed.
-2.     Participate in at least one parent training programme, cultural programme, social event
+2. Participate in at least one parent training programme, cultural programme, social event
        or sports event in a school in consultation with the respective school authorities with
        inclusion in focus.
-3.     Any other academic/cultural activity for which the school authorities advise the learner.
+3. Any other academic/cultural activity for which the school authorities advise the learner.
 ```
 
-
 ## ASD · F2 - Supportive Skill Training - Assistive Technology, and Other Accessibility Measures
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 241–241*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 241–241*
 
 ```text
                     SUPPORTIVE SKILL TRAINING:
      ASSISTIVE TECHNOLOGY, AND OTHER ACCESSIBILITY MEASURES
 
-Course Code: F2 (ASD)                        Credits: 04                   Hours: 120
+Course Code: F2 (ASD) Credits: 04 Hours: 120
 
 All the practical work in Area E and the internship in Area F require to have assistive
 technology and accessibility measures incorporated suitably. Each learner is expected to
@@ -5082,22 +4946,21 @@ and associated conditions, the schemes by the government of India for availing a
 devices such as ADIP and other schemes. In addition, any TLM developed for classroom
 transactions that involve technology may also be included and certified by the respective
 course coordinator and submitted during the final practical examination.
-1.    Observe schools and organisations. Write a comprehensive report on the needs and
+1. Observe schools and organisations. Write a comprehensive report on the needs and
       supports observed.
-2.    Participate in at least one parent training programme, cultural programme, social event
+2. Participate in at least one parent training programme, cultural programme, social event
       or sports event in a school in consultation with the respective school authorities with
       inclusion in focus.
-3.    Any other academic/cultural activity for which the school authorities advise the learner.
+3. Any other academic/cultural activity for which the school authorities advise the learner.
 ```
 
-
 ## ASD · F3 - Internship in Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 242–242*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 242–242*
 
 ```text
                            Internship in Disability Specialisation
 
-Course Code: F3 (ASD)                         Credits: 08                      Hours: 240
+Course Code: F3 (ASD) Credits: 08 Hours: 240
 
 The internship will be guided by the course supervisor and will include placement of the
 learner in a special school for at least six weeks or 30 working days. During the placement,
@@ -5105,60 +4968,57 @@ the learner is expected to work in classes ranging from early intervention/presc
 vocational training and work placement. The learner is expected to carry out the following
 activities and submit a report endorsed by the school authority along with the certification of
 completion of the internship.
-1.     Assessment of at least four students using formal and informal tools and identify the
+1. Assessment of at least four students using formal and informal tools and identify the
        specific learning problems (at least one in each level/class) and write a comprehensive
        report.
-2.     Develop an appropriate individualised educational plan (IEP) (current level, annual
+2. Develop an appropriate individualised educational plan (IEP) (current level, annual
        goals, short-term objectives, methods, material and evaluation) and implement at least
        10 sessions for each child using appropriate methods and TLMs. Based on the child, the
        session may range from 20-45 minutes.
-3.     Collaborate with the class teachers and plan group teaching lessons for each class in at
+3. Collaborate with the class teachers and plan group teaching lessons for each class in at
        least two different areas. After getting the lesson plans approved at least five lessons
        teach in the respective classes.
-4.     Organise at least one parent training programme, one cultural programme, social event
+4. Organise at least one parent training programme, one cultural programme, social event
        or sports event in a school in consultation with the principal and respective class
        teacher.
-5.     Any other academic/cultural activity for which the school authorities advise the learner.
+5. Any other academic/cultural activity for which the school authorities advise the learner.
 ```
 
-
 ## ASD · F4 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 243–243*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 243–243*
 
 ```text
                         INTERNSHIP AT INCLUSIVE SCHOOL
 
-Course Code: F4 (ASD)                 Credits: 08                           Hours: 240
+Course Code: F4 (ASD) Credits: 08 Hours: 240
 
 The internship will be guided by the course supervisor and will include placement of the
 learner in an inclusive school for at least four weeks or 20 working days. The learner is
 expected to carry out the following activities and submit a report endorsed by the school
 authority along with the certification of completion of an internship.
-1.    Assessment of at least four students (in different classes) with special educational needs
+1. Assessment of at least four students (in different classes) with special educational needs
       in inclusive classrooms using formal and informal tools and identifying the specific
       learning concerns consult the respective class teacher and write a comprehensive report.
-2.    Develop an appropriate educational programme with accommodations and
+2. Develop an appropriate educational programme with accommodations and
       modifications for each of the students. Collaborate with the class teachers and plan at
       least 5 group teaching lessons for each inclusive class where the assessed students are
       placed. The lessons will be taught in inclusive classes with all other students.
-3.    In addition, plan five lessons and co-teach/team teach with the class teacher in different
+3. In addition, plan five lessons and co-teach/team teach with the class teacher in different
       inclusive classes in at least three different subjects.
-4.    Organise at least one parent training programme, one cultural programme, social event
+4. Organise at least one parent training programme, one cultural programme, social event
       or sports event in a school in consultation with the principal and respective class
       teacher with inclusion in focus.
 Any other academic/cultural activity for which the school authorities
 ```
 
-
 # Part 3: Hearing Impairment (HI)
 
-
 ## HI · C1 - Identification of Disability and Assessment of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 100–103*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 100–103*
 
 Identification of Disability and Assessment of Needs
 
-Course Code: C1 (HI)   Credits: 02   Hours: 60
+Course Code: C1 (HI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -5182,39 +5042,38 @@ educational needs of children with hearing impairment.
 
 #### Unit 1: Early Identification of Hearing Loss: Need and Strategies
 
-- 1.1    Need for and importance of early identification of hearing loss for preventing speech and
+- 1.1 Need for and importance of early identification of hearing loss for preventing speech and
 language deprivation.
-- 1.2    Overview of behavioral and objective techniques in screening for hearing loss.
-- 1.3    Team members involved in hearing screening and their role. Need to sensitize them on
+- 1.2 Overview of behavioral and objective techniques in screening for hearing loss.
+- 1.3 Team members involved in hearing screening and their role. Need to sensitize them on
 language deprivation, sign language & deaf community.
-- 1.4    Use of checklists and behavioral observation in early identification of hearing loss by
+- 1.4 Use of checklists and behavioral observation in early identification of hearing loss by
 school teachers (congenital & acquired).
-- 1.5    Referral of children based on signs and symptoms of hearing loss.
+- 1.5 Referral of children based on signs and symptoms of hearing loss.
 
 #### Unit 2: Audiological Assessment
 
-- 2.1    Orientation: Sound, Physical and psychological parameters/attributes, concept of decibel,
+- 2.1 Orientation: Sound, Physical and psychological parameters/attributes, concept of decibel,
 Behavioral Auditory developmental milestones in typical children (0-2 years).
-- 2.2    Assessment & methods of assessment: Subjective & Objective tests; Orientation to these
-
+- 2.2 Assessment & methods of assessment: Subjective & Objective tests; Orientation to these
 
 tests and their importance.
-- 2.3    Audiometer: Block diagram, parts & use; Types of audiometry [sound field (BOA,
+- 2.3 Audiometer: Block diagram, parts & use; Types of audiometry [sound field (BOA,
 VRA)].
-- 2.4    Audiogram: Understanding of audiogram and its implication in assessing the educational
+- 2.4 Audiogram: Understanding of audiogram and its implication in assessing the educational
 needs of children with different types and degrees of hearing loss.
-- 2.5    Concept of unaided, aided audiograms, speech spectrum and its applications. Orientation to
+- 2.5 Concept of unaided, aided audiograms, speech spectrum and its applications. Orientation to
 auditory processing of speech and impact of its disorder.
 
 #### Unit 3: Assessment of Communication & Language
 
-- 3.1    Communication: Meaning, types and barriers.
-- 3.2    Communication and language milestones of typically developing children.
-- 3.3    Impact of various types, degrees and onset of hearing loss on communication and
+- 3.1 Communication: Meaning, types and barriers.
+- 3.2 Communication and language milestones of typically developing children.
+- 3.3 Impact of various types, degrees and onset of hearing loss on communication and
 language.
-- 3.4    Impact of various environmental factors such as parental hearing status, family
+- 3.4 Impact of various environmental factors such as parental hearing status, family
 involvement on communication and language.
-- 3.5    Receptive and expressive verbal language and ISL and need for its assessment.
+- 3.5 Receptive and expressive verbal language and ISL and need for its assessment.
 
 #### Unit 4: Assessment of Speech and ISL
 
@@ -5234,7 +5093,6 @@ expressions, or body posture).
 - 5.2 Factors affecting educational performance: individual, family and environment.
 - 5.3 Types of Assessment (as/of/for): Norm referenced and Criterion Referenced tests,
 Comprehensive and Continuous assessment, Summative and Formative, Formal and
-
 
 Informal, Conventional and alternate, Performance based and Curriculum based.
 - 5.4 Tools and techniques of educational assessment: Observations, Interviews, Developmental
@@ -5274,7 +5132,6 @@ and Bacon, Boston.
 - Linn, R. L., & Gronlund, N. E. (1995). Measurement and Assessment in Teaching.
 (7thed). Prentice Hall Publication, New Jersey.
 
-
 - Martin, F. N., & Clark, J. G. (2012). Introduction to Audiology (11thed.). Pearson
 Education, Boston.
 - Mathew, S., & Misra, A. (2010). Knowledge based evaluation of students with hearing
@@ -5302,13 +5159,12 @@ Rehabilitation Council of India, New Delhi.
 http://www.unicef.org/ceecis/new_trends_dev_evaluation.pdf
 - VCSL Checklist: https://vl2.gallaudet.edu/visual-communication-and-sign-language
 
-
 ## HI · C2 - Curriculum Development, Adaptation and Evaluation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 104–106*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 104–106*
 
 Curriculum Development, Adaptation and Evaluation
 
-Course Code: C2 (HI)   Credits: 02   Hours: 60
+Course Code: C2 (HI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -5331,45 +5187,44 @@ evaluating it.
 
 #### Unit 1: Curriculum and Its Designing
 
-- 1.1.     Curriculum - Concept, Types and Models.
-- 1.2.     Approaches and Steps for Curriculum designing.
-- 1.3.     Curricular needs of children with hearing impairment in scholastic areas.
-- 1.4.     Curricular needs of children with hearing impairment in non-scholastic areas.
-- 1.5.     Curricular framework for 21st Century.
+- 1.1. Curriculum - Concept, Types and Models.
+- 1.2. Approaches and Steps for Curriculum designing.
+- 1.3. Curricular needs of children with hearing impairment in scholastic areas.
+- 1.4. Curricular needs of children with hearing impairment in non-scholastic areas.
+- 1.5. Curricular framework for 21st Century.
 
 #### Unit 2: Developing Literacy skills: Reading
 
-- 2.1.     Pre-requisites for reading and emergent reading skills.
-- 2.2.     Assessment of reading skills at different levels.
-- 2.3.     Approaches and strategies to develop reading skills and independent reading.
-- 2.4.     Types and models of developing reading skills.
-- 2.5.     Challenges and remedial strategies including Bilingual strategies to develop reading skills.
-
+- 2.1. Pre-requisites for reading and emergent reading skills.
+- 2.2. Assessment of reading skills at different levels.
+- 2.3. Approaches and strategies to develop reading skills and independent reading.
+- 2.4. Types and models of developing reading skills.
+- 2.5. Challenges and remedial strategies including Bilingual strategies to develop reading skills.
 
 #### Unit 3: Developing Literacy Skills: Writing
 
-- 3.1.       Pre-requisites for writing and emergent writing skills.
-- 3.2.       Assessment of written language at different levels.
-- 3.3.       Components and types of writing.
-- 3.4.       Steps and strategies in developing writing.
-- 3.5.       Challenges and remedial strategies including Bilingual strategies to develop writing skills.
+- 3.1. Pre-requisites for writing and emergent writing skills.
+- 3.2. Assessment of written language at different levels.
+- 3.3. Components and types of writing.
+- 3.4. Steps and strategies in developing writing.
+- 3.5. Challenges and remedial strategies including Bilingual strategies to develop writing skills.
 
 #### Unit 4: Curricular Adaptation
 
-- 4.1.       Curricular Adaptation- Meaning and principles.
-- 4.2.       Need assessment and decision making for adaptation.
-- 4.3.       Adapting Curriculum- Content, teaching-learning material, and instruction.
-- 4.4.       Types of adaptation and process.
-- 4.5.       Adaptation and accommodations in student’s evaluation and examinations.
+- 4.1. Curricular Adaptation- Meaning and principles.
+- 4.2. Need assessment and decision making for adaptation.
+- 4.3. Adapting Curriculum- Content, teaching-learning material, and instruction.
+- 4.4. Types of adaptation and process.
+- 4.5. Adaptation and accommodations in student’s evaluation and examinations.
 
 #### Unit 5: Curricular Evaluation
 
-- 5.1.       Concept and need for curricular evaluation.
-- 5.2.       Factors associated with curricular evaluation (Learner, Content, Instructor and
+- 5.1. Concept and need for curricular evaluation.
+- 5.2. Factors associated with curricular evaluation (Learner, Content, Instructor and
 Resources).
-- 5.3.       Areas of curricular evaluation: Context, Input, Process and Product.
-- 5.4.       Methods and tools for curricular evaluation.
-- 5.5.       Challenges in curricular evaluation.
+- 5.3. Areas of curricular evaluation: Context, Input, Process and Product.
+- 5.4. Methods and tools for curricular evaluation.
+- 5.5. Challenges in curricular evaluation.
 
 #### Course Work/Practical/Field Engagement
 
@@ -5383,7 +5238,6 @@ adapt the content and presentations of the same for a child with hearing impairm
 #### Transaction & Evaluation
 
 Lecture-cum-Demonstrations, Group assignments, Discussion, Assignments and
-
 
 Tests.
 
@@ -5406,13 +5260,12 @@ instruction. Gallaudet University Press.
 - Posner, G. J., & Rudnitsky, A. N. (2005). Course Design: A Guide to curriculum
 Development for Teachers. Pearson, London.
 
-
 ## HI · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 107–111*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 107–111*
 
 Intervention and Teaching Strategies
 
-Course Code: C3 (HI)   Credits: 02   Hours: 60
+Course Code: C3 (HI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -5436,61 +5289,59 @@ intervention.
 
 #### Unit 1: Need & Strategies for Early Intervention of Hearing Loss
 
-- 1.1      Parent-infant programmes for children with HI: Overview, need, requirements and plan
-of action.   Early Indian Sign Language Services for Infants and Parents for Language
+- 1.1 Parent-infant programmes for children with HI: Overview, need, requirements and plan
+of action. Early Indian Sign Language Services for Infants and Parents for Language
 Development.
-- 1.2      Pre-school training programmes: Overview, need, requirements and plan of action.
-- 1.3      Individual speech-language therapy programmes: Overview, need, requirements, and plan of
+- 1.2 Pre-school training programmes: Overview, need, requirements and plan of action.
+- 1.3 Individual speech-language therapy programmes: Overview, need, requirements, and plan of
 action.
-- 1.4      Impact of early intervention on school outcomes.
-- 1.5      Intervention of late identified children with hearing impairment: Challenges & strategies.
+- 1.4 Impact of early intervention on school outcomes.
+- 1.5 Intervention of late identified children with hearing impairment: Challenges & strategies.
 
 #### Unit 2: Auditory Learning, Speechreading and Speech intervention strategies
 
-- 2.1.     Auditory training – Rationale, importance, stages, types (individual and group) and methods.
-
+- 2.1. Auditory training – Rationale, importance, stages, types (individual and group) and methods.
 
 Factors affecting auditory training. Challenges in auditory training.
-- 2.2.   Auditory Verbal Therapy – Principles, pre-requisites, strategies, importance and role of
+- 2.2. Auditory Verbal Therapy – Principles, pre-requisites, strategies, importance and role of
 teacher in AVT. Orientation to speech acoustics. Similarities and differences between
 auditory training and AVT.
-- 2.3.   Speechreading – Rationale, need, pre-requisites and methods. Factors affecting
+- 2.3. Speechreading – Rationale, need, pre-requisites and methods. Factors affecting
 speechreading.
-- 2.4.   Speech intervention strategies - Approaches (Auditory Global approach, Multisensory
+- 2.4. Speech intervention strategies - Approaches (Auditory Global approach, Multisensory
 syllable unit approach, Ling’s approach), Uni-sensory and multisensory approach. Measuring
 outcomes.
-- 2.5.   Teaching speech to CwHI – Formulation of lesson plan and activities for speech teaching and
+- 2.5. Teaching speech to CwHI – Formulation of lesson plan and activities for speech teaching and
 correction, strategies for production of speech (modelling, shaping), individual and group
 speech teaching and their strengths and limitations.
 
 #### Unit 3: Bilingual Teaching Strategies for Deaf Children
 
-- 3.1.   Importance of Early Sign Language Foundation, with ISL as first language (L1)
-- 3.2.   Use of ISL in classroom for teaching subjects.
-- 3.3.   Bilingual education strategies in the classroom.
-- 3.4.   Collaborative and team-based strategies.
-- 3.5.   International trends in Bilingual, Bicultural Teaching strategies.
+- 3.1. Importance of Early Sign Language Foundation, with ISL as first language (L1)
+- 3.2. Use of ISL in classroom for teaching subjects.
+- 3.3. Bilingual education strategies in the classroom.
+- 3.4. Collaborative and team-based strategies.
+- 3.5. International trends in Bilingual, Bicultural Teaching strategies.
 
 #### Unit 4: Communication and Language Teaching Strategies
 
-- 4.1    Principles of developing language.
-- 4.2    Methods of teaching language: Natural, Structural and Combined.
-- 4.3    Techniques of teaching language.
-- 4.4    Maxims of teaching language.
-- 4.5    Tuning the environment (home and school) for facilitating language and communication.
+- 4.1 Principles of developing language.
+- 4.2 Methods of teaching language: Natural, Structural and Combined.
+- 4.3 Techniques of teaching language.
+- 4.4 Maxims of teaching language.
+- 4.5 Tuning the environment (home and school) for facilitating language and communication.
 
 #### Unit 5: Educational Intervention Strategies
 
-- 5.1    Educational Intervention: Concept, Need & Areas (curricular & co-curricular) &
+- 5.1 Educational Intervention: Concept, Need & Areas (curricular & co-curricular) &
 Types of educational intervention (group, individual, developmental, remedial).
-- 5.2    Principles and practices in early educational intervention: Family centred,
+- 5.2 Principles and practices in early educational intervention: Family centred,
 contextualized (natural & inclusive environment) & integrated (collaborative) support
 and services.
 
-
-- 5.3       Early language acquisition and literacy development.
-- 5.4       Partnership of various professionals & agencies in educational intervention.
-- 5.5       Child & Family Outcomes of Early Educational Intervention.
+- 5.3 Early language acquisition and literacy development.
+- 5.4 Partnership of various professionals & agencies in educational intervention.
+- 5.5 Child & Family Outcomes of Early Educational Intervention.
 
 #### Course Work/Practical//Field Engagement
 
@@ -5527,7 +5378,6 @@ Association for Deaf, Washington DC.
 Auditory disorders in school children. Thieme-Stratton, New York.
 
 - Guralnick, M, J, (2005). The Developmental Systems Approach to Early Intervention.
-
 
 Brooks, London.
 
@@ -5566,7 +5416,6 @@ approach. Charles C. Thomas, Springfield: Illinois.
 - Sanders, D. A. (1993). Management of hearing handicap: Infants to elderly (3rd ed.).
 Englewood Cliffs, Prentice-Hall, New York.
 
-
 - Schirmer, B. R. (2001). Psychological, Social and Educational Dimensions of Deafness.
 Allyn and Bacon, Boston.
 - VanRiper, C., & von Emerick, L. (1984). Speech correction – An introduction to speech
@@ -5574,13 +5423,12 @@ pathology and audiology. 7th Ed. Englewood Cliffs Prentice Hall Inc. NJ.
 - Vasishta, Madan and Ahuja, Gayatri. An Introduction to Education of Deaf and Hard of
 Hearing Children.
 
-
 ## HI · C4 - Technology and Disability
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 112–115*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 112–115*
 
 Technology and Disability
 
-Course Code: C4 (HI)   Credits: 02   Hours: 60
+Course Code: C4 (HI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -5607,66 +5455,64 @@ hearing impairment.
 
 #### Unit 1: Listening Devices and Classroom Acoustics
 
-- 1.1    Listening devices: Types (Individual & Group), functioning of hearing aids,
+- 1.1 Listening devices: Types (Individual & Group), functioning of hearing aids,
 classification of hearing aids based on style (body level, ear level), technology
 (analog, programmable, digital), Ling’s six sound test and other outcome measures,
 care, maintenance and basic troubleshooting of hearing aids.
-- 1.2    Ear moulds: Types, importance, care & maintenance.
-- 1.3    Classroom amplification devices: Speech Trainer, Hard wire, loop induction, infra-
+- 1.2 Ear moulds: Types, importance, care & maintenance.
+- 1.3 Classroom amplification devices: Speech Trainer, Hard wire, loop induction, infra-
 red & FM systems, their importance in educational management.
-- 1.4    Cochlear implant, middle ear implant, bone conduction implant, & Auditory
+- 1.4 Cochlear implant, middle ear implant, bone conduction implant, & Auditory
 Brainstem implant: Candidacy, components, functioning & importance with special
 reference to ADIP 2014 scheme.
 
-
-- 1.5   Comparison between individual hearing aids, group hearing aids & cochlear
+- 1.5 Comparison between individual hearing aids, group hearing aids & cochlear
 implant and their care & maintenance.
 
 #### Unit 2: Technology for Management of Speech
 
-- 2.1   Computer based training aids/equipment for management of speech (Dr. Speech;
+- 2.1 Computer based training aids/equipment for management of speech (Dr. Speech;
 Vaghmi; Speech viewer).
-- 2.2   Use of computer-based speech equipment for management of voice in children with
+- 2.2 Use of computer-based speech equipment for management of voice in children with
 hearing impairment.
-- 2.3   Use of computer-based speech equipment for management of supra-segmental
+- 2.3 Use of computer-based speech equipment for management of supra-segmental
 features of speech in children with hearing impairment.
-- 2.4   Basic infrastructure required for using computer-based speech training aids/equipment.
-- 2.5   Tele speech therapy.
+- 2.4 Basic infrastructure required for using computer-based speech training aids/equipment.
+- 2.5 Tele speech therapy.
 
 #### Unit 3: Technology for Facilitating Language & Communication
 
-- 3.1   Low-cost technology and its application in the development of teaching learning
+- 3.1 Low-cost technology and its application in the development of teaching learning
 material.
-- 3.2   Electronic and web-based technology applications: TV, Digital recorders,
+- 3.2 Electronic and web-based technology applications: TV, Digital recorders,
 Downloaded AV films, search engines, online learning material, Language Apps.
-- 3.3   Web based technology for ISL.
-- 3.4   Sign to text and Text to sign technology and Closed captioning.
-- 3.5   Augmentative and Alternative communication (AAC) for children with hearing
+- 3.3 Web based technology for ISL.
+- 3.4 Sign to text and Text to sign technology and Closed captioning.
+- 3.5 Augmentative and Alternative communication (AAC) for children with hearing
 impairment with additional/associating concerns.
 
 #### Unit 4: Technology for Facilitating Education
 
-- 4.1   Impact of Technology on Education: Evolving Trends.
-- 4.2   Technology    products    for   educational   purposes:    Listening   (Induction
+- 4.1 Impact of Technology on Education: Evolving Trends.
+- 4.2 Technology products for educational purposes: Listening (Induction
 loop/FM/IR), Visual (Speech to text/text to speech) Audio-Visual (computer-
 based learning & self-learning packages, Multimedia).
-- 4.3   Technology Based Educational Services: Online learning, Web based learning,
+- 4.3 Technology Based Educational Services: Online learning, Web based learning,
 Computer assisted Learning, Video remote interpreting, C-Print technology,
 Open, Close and real time Captioning.
-- 4.4   ICT and education of children with Hearing Impairment: Planning,
+- 4.4 ICT and education of children with Hearing Impairment: Planning,
 Implementation & Evaluation of teaching-learning.
 
-
-- 4.5       Universal Design of Learning: Meaning & Scope.
+- 4.5 Universal Design of Learning: Meaning & Scope.
 
 #### Unit 5: Resource Mobilization for Technology
 
-- 5.1       Agencies for Aids & Appliances: Government and non-government.
-- 5.2       Eligibility criteria for availing funding under Government schemes.
-- 5.3       Procedure for availing funding from different agents.
-- 5.4       Challenges encountered with cost involved in maintenance of devices after
+- 5.1 Agencies for Aids & Appliances: Government and non-government.
+- 5.2 Eligibility criteria for availing funding under Government schemes.
+- 5.3 Procedure for availing funding from different agents.
+- 5.4 Challenges encountered with cost involved in maintenance of devices after
 availing funding and ways to overcome.
-- 5.5       Locating Human Resources for Services and Referrals
+- 5.5 Locating Human Resources for Services and Referrals
 
 #### Course work/Practical//Field Engagement
 
@@ -5697,7 +5543,6 @@ Plural Publishing, San Diego.
 - Finitzo-Hieber, T. (1981). Classroom Acoustics. In R. J. Roeser & M. P. Downs
 (Eds.) Auditory disorders in school children. Theime-Stratton, New York.
 
-
 - Kumar, K. L. (2009). Educational Technology: A Practical Textbook for Students,
 Teachers, Professionals and Trainers. Amazon Pub.
 - Mathew, S. M. (2012). Technology for persons with hearing impairment. Status of
@@ -5716,12 +5561,11 @@ Students: Content, Strategies & Curriculum. Allyn & Bacon, London.
 - Tweedie, J. (1987). Children’s Hearing Problems, Their Significance, Detection
 and Management. The Bath Press, Bristol.
 
-
 ## HI · C5 - Psycho-Social and Family Issues
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 116–118*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 116–118*
 
 Psycho-Social and Family Issues
-Course Code: C5 (HI)   Credits: 02   Hours: 60
+Course Code: C5 (HI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -5745,50 +5589,49 @@ with disabilities.
 
 #### Unit 1: Psychosocial Aspects and Disability
 
-- 1.1    Overview of psychosocial development; wellbeing and quality of life.
-- 1.2    Implications of hearing impairment on domains of psychosocial development.
-- 1.3    Role of family in psychosocial development
-- 1.4    Role of Deaf Mentors / Role Models, Peers and Community
-- 1.5    Challenges and issues in psychosocial development
+- 1.1 Overview of psychosocial development; wellbeing and quality of life.
+- 1.2 Implications of hearing impairment on domains of psychosocial development.
+- 1.3 Role of family in psychosocial development
+- 1.4 Role of Deaf Mentors / Role Models, Peers and Community
+- 1.5 Challenges and issues in psychosocial development
 
 #### Unit 2: Family Needs
 
-- 2.1    Identifying family needs for information, decision making, skill transfer and referral.
-- 2.2    Fostering family’s acceptance: from hearing loss to deaf gain
-- 2.3    Building parents’ confidence for making informed choices (communication options,
+- 2.1 Identifying family needs for information, decision making, skill transfer and referral.
+- 2.2 Fostering family’s acceptance: from hearing loss to deaf gain
+- 2.3 Building parents’ confidence for making informed choices (communication options,
 options for listening devices, school placement, advocacy).
-- 2.4    Supporting family in raising children with hearing impairment: Facilitating availing of
+- 2.4 Supporting family in raising children with hearing impairment: Facilitating availing of
 concessions, facilities and scholarship & other benefits.
-- 2.5    Encouraging family participation in self-help groups and family support networking.
-
+- 2.5 Encouraging family participation in self-help groups and family support networking.
 
 #### Unit 3: Family Empowerment
 
-- 3.1     Encouraging family centered practices, parent self-efficacy belief and family
+- 3.1 Encouraging family centered practices, parent self-efficacy belief and family
 involvement in child’s learning and parenting. Promoting Family Acceptance of
 Assistive Devices
-- 3.2     Creating Language Rich Environment in Families
-- 3.3     Involving Family in Play, Recreation, and Values
-- 3.4     Encouraging family involvement in educational programme and participation in
+- 3.2 Creating Language Rich Environment in Families
+- 3.3 Involving Family in Play, Recreation, and Values
+- 3.4 Encouraging family involvement in educational programme and participation in
 community-based rehabilitation programme.
 
 #### Unit 4: Collaborative Practices for Psycho-social Development
 
-- 4.1     Interdisciplinary collaboration for psycho-social development.
-- 4.2     Role of positive experiences and language exposure
-- 4.3     Identity crisis, Deaf identity, Audism and Deafhood.
-- 4.4     Need for Indian Sign language communication for families.
-- 4.5     Bilingual, Bimodal and Bicultural collaboration.
+- 4.1 Interdisciplinary collaboration for psycho-social development.
+- 4.2 Role of positive experiences and language exposure
+- 4.3 Identity crisis, Deaf identity, Audism and Deafhood.
+- 4.4 Need for Indian Sign language communication for families.
+- 4.5 Bilingual, Bimodal and Bicultural collaboration.
 
 #### Unit 5: Shifting the Mindset
 
-- 5.1     Intersectionality in Deaf Community and their families.
-- 5.2     Comparing the experiences within families with multiple deaf members and families with
+- 5.1 Intersectionality in Deaf Community and their families.
+- 5.2 Comparing the experiences within families with multiple deaf members and families with
 only one deaf member.
-- 5.3     Importance of social emotional connect with various family members.
-- 5.4     Importance of Self Advocacy, and Participation in Decision Making by deaf members in
+- 5.3 Importance of social emotional connect with various family members.
+- 5.4 Importance of Self Advocacy, and Participation in Decision Making by deaf members in
 their families.
-- 5.5     Nothing About Us, Without Us – Including Deaf Voices in the Discourse.
+- 5.5 Nothing About Us, Without Us – Including Deaf Voices in the Discourse.
 
 #### Course work/Practical/ Field Engagement
 
@@ -5798,7 +5641,6 @@ dynamics, challenges, and strategies for support.
 - Maintain a reflective journal throughout the course, documenting their interactions with
 different families during practical engagements, especially note the differences in the
 experiences within families with multiple deaf members and families with only one deaf
-
 
 member.
 - Compile five activities that could be undertaken to foster parents’ acceptance of their
@@ -5836,14 +5678,12 @@ Cambridge University Press, Cambridge.
 - Spencer, P. E., Erting, C. J., & Marschark, M. (2000). The deaf child in the family
 and school. Lawrence Erlbaum, New York.
 
-
 ## HI · E1 - Visits & Writing Reports
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 208–209*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 208–209*
 
 ```text
                                Visits & Writing Reports
-Course Code: Area E1 (HI)                         Credits: 2                       Hours: 60
-
+Course Code: Area E1 (HI) Credits: 2 Hours: 60
 
 Brief description: Visits to different organisations wil help learners in understanding the
 disabilities and their implications. It will equip them with foundational skills required for
@@ -5851,25 +5691,24 @@ communicating and teaching. This practical is therefore designed to provide expo
 teaching learning processes (group / individual one to one), various modes of communication
 and the infrastructure in various set ups.
 
-
-Sl.    Tasks           Educationa      Specific activities Hours         Submissions
-No.                    l settings
- 1 Visits to           Special       Study the               45           Writing
-    special            schools for    infrastructure,                      reports
-    schools/ Deaf      children       resources available     (It is       including
-    Associations/T     with           in a special school,    desirable reflections
-    raining            hearing        Deaf Associations/      that         on
-    Centres which      impairment     Training Centres and exposure teaching-
-    use                               observe the various     to all       learning
-    a) Educational                    services being          approache process.
-    Bilingualism                      offered.                s may be Reports
-    b) Total                         Identify the            provided can be
-    Communicatio                      communication           and          written and
-    n                                 mode being used by      should be    in the form
-    c) Oral-aural                     the school.             spread       of ISL
-    approach                         List the best practices across all   video
-                                      offered by the          semesters submission
-                                      schools/organizations )              .
+Sl. Tasks Educationa Specific activities Hours Submissions
+No. l settings
+ 1 Visits to Special  Study the 45 Writing
+    special schools for infrastructure, reports
+    schools/ Deaf children resources available (It is including
+    Associations/T with in a special school, desirable reflections
+    raining hearing Deaf Associations/ that on
+    Centres which impairment Training Centres and exposure teaching-
+    use observe the various to all learning
+    a) Educational services being approache process.
+    Bilingualism offered. s may be Reports
+    b) Total  Identify the provided can be
+    Communicatio communication and written and
+    n mode being used by should be in the form
+    c) Oral-aural the school. spread of ISL
+    approach  List the best practices across all video
+                                      offered by the semesters submission
+                                      schools/organizations ).
                                       visited.
                                      Write a report on the
                                       quality of education
@@ -5883,13 +5722,12 @@ No.                    l settings
                                       suggestions on what
                                       can be done to make
                                       it better.
-  2   Visit to         Speech and  Observe hearing           15         Writing
-      speech and       hearing        assessment in                      reports
-      hearing          clinic         children of various                including
-      center/clinic                   age groups                         reflections.
+  2 Visit to Speech and  Observe hearing 15 Writing
+      speech and hearing assessment in reports
+      hearing clinic children of various including
+      center/clinic age groups reflections.
                                     Observe hearing aid
 ```
-
 
 ```text
      trial and fitting in
@@ -5934,18 +5772,16 @@ No.                    l settings
      resources and best
      practices in the
      settings
-TOTAL                        60
+TOTAL 60
 ```
 
-
 ## HI · E2 - Classroom Observation at Different Levels and of Different Subjects
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 210–211*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 210–211*
 
 ```text
        Classroom Observation at Different Levels and of Different Subjects
 
-Course Code: Area E2 (HI)               Credits: 2                             Hours: 60
-
+Course Code: Area E2 (HI) Credits: 2 Hours: 60
 
 Brief description: In this practical, the learners as teacher trainees will undertake detailed
 observations in classroom set ups of special schools, inclusive set ups, or training centres. This
@@ -5953,46 +5789,45 @@ practical is aimed at giving exposure to teacher trainees in observation of diff
 learning processes, use of different strategies and techniques of teaching language and
 communication in various set ups.
 
-   S      Tasks             Educatio           Specific activities     Hou    Submissions
-   l                         nalsetti                                  rs
-   .                         ngs
+   S Tasks Educatio Specific activities Hou Submissions
+   l nalsetti rs
+   . ngs
   N
   o
   .
- 1      Classroom          Special          Observe the teaching        60    Observation
-        teaching           school s for     of children with                  Report for
-        observation at     children with    hearing impairment                each
-        different levels   hearing          using:                            observation
-        and of different   impairment       a) Educational                    (in written
-        subjects using :                    Bilingualism                      language or
-        a) Educational                      b) Total                          ISL or both)
-        Bilingualism                        Communication
-        b) Total                            c) Oral-aural approach            Presentation
-        Communicati                                                           by the
-        on                                    Observe various                candidate
-        c) Oral-aural                          activities such as             sharing the
-        approach                               conversation, visits,          summary of
-                                               directed activity,             their
-                                               story-telling/poem             observations
-                                               and ensure                     & reflections.
+ 1 Classroom Special Observe the teaching 60 Observation
+        teaching school s for of children with Report for
+        observation at children with hearing impairment each
+        different levels hearing using: observation
+        and of different impairment a) Educational (in written
+        subjects using: Bilingualism language or
+        a) Educational b) Total ISL or both)
+        Bilingualism Communication
+        b) Total c) Oral-aural approach Presentation
+        Communicati by the
+        on  Observe various candidate
+        c) Oral-aural activities such as sharing the
+        approach conversation, visits, summary of
+                                               directed activity, their
+                                               story-telling/poem observations
+                                               and ensure & reflections.
                                                observation for
                                                teaching various
                                                class subjects.
-                                              Write the
+                                            Write the
                                                observation
                                                reports at different
                                                levels and of
                                                different subjects.
-                                              Include the
+                                            Include the
                                                learnings &
                                                insights, feedback,
                                                areas of
                                                improvement in
                                                the observation
                                                report.
-                                              It is desirable that
+                                            It is desirable that
 ```
-
 
 ```text
        observation of
@@ -6010,19 +5845,16 @@ communication in various set ups.
      Preparatory Stage,
      Middle Stage, and
      Secondary Stage
-TOTAL                            60
+TOTAL 60
 ```
 
-
 ## HI · E3 - Lesson Planning & Development of TLM
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 212–214*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 212–214*
 
 ```text
                      Lesson Planning & Development of TLM
 
-
-Course Code: Area E3 (HI)           Credits: 06                              Hours: 180
-
+Course Code: Area E3 (HI) Credits: 06 Hours: 180
 
 Brief description: Lesson plans are essential tools for educators, that aiding in imparting
 knowledge, skills, and competencies. It assists in guiding content delivery, organization,
@@ -6032,17 +5864,17 @@ practical component is focused to train learners in making effective lesson plan
 preparing Teaching Learning Materials under the guidance of supervisors. This practicum will
 cover the areas mentioned in the table below:
 
-  S Tasks for Teacher         Educatio      Specific activities      Hours    Submission
-  r. Educators                nal
- N                            settings
+  S Tasks for Teacher Educatio Specific activities Hours Submission
+  r. Educators nal
+ N settings
  o.
- 1 Lesson Planning at        Special         Exploring the           80      Lesson
-     different levels and    School for       latest practices &              Plans
-     of different subjects   children         formats in lesson
-     using the different     with hearing     planning.
-     modes of                impairment      Lesson planning
-     communication (EB,                       at different levels
-     TC, oral)                                and for different
+ 1 Lesson Planning at Special  Exploring the 80 Lesson
+     different levels and School for latest practices & Plans
+     of different subjects children formats in lesson
+     using the different with hearing planning.
+     modes of impairment  Lesson planning
+     communication (EB, at different levels
+     TC, oral) and for different
                                               school subjects.
                                              At least 4 Lessons
                                               in each stage
@@ -6061,13 +5893,11 @@ cover the areas mentioned in the table below:
                                               appropriate to the
                                               lessons.
 
-
- 2   Lesson planning for                      Lesson Planning         20      Lesson
-     cross-curricular                       for various cross-                Plans
-     activities                             curricular activities
+ 2 Lesson planning for Lesson Planning 20 Lesson
+     cross-curricular for various cross- Plans
+     activities curricular activities
                                             such as theatre, arts,
 ```
-
 
 ```text
                          sports, activities,
@@ -6076,12 +5906,12 @@ cover the areas mentioned in the table below:
                          life skills related
                          areas.
 
-3   Content reading of    Content reading of    30     Adapted
-    school textbooks       school textbooks             content
-    for all grades and     of all grades and
-    adaptation of          reflecting on the
-    content of school      same.
-    subjects              Preparing
+3 Content reading of  Content reading of 30 Adapted
+    school textbooks school textbooks content
+    for all grades and of all grades and
+    adaptation of reflecting on the
+    content of school same.
+    subjects  Preparing
                            adaptations by
                            selecting various
                            topics related to
@@ -6089,20 +5919,20 @@ cover the areas mentioned in the table below:
                            (Language, Maths,
                            Social Science,
                            Science, poem).
-4   Development of        Collate list of        50    TLMs and
-    Teaching Learning      resources in                 List of
-    Material (TLM)         UDL for                      Existing
-    based on               different lessons            Resources
-    principles of          at different
-    Universal Design       levels. (including
-    of Learning (UDL)      list of existing e-
-    including              content in ISL,
-    Information and        ICT tools, web
-    Communication          resources etc.)
-    Technology (ICT),     Development of
-    and use of             TLMs for
-    Artificial             various lessons
-    Intelligence (AI)      appropriate for
+4 Development of  Collate list of 50 TLMs and
+    Teaching Learning resources in List of
+    Material (TLM) UDL for Existing
+    based on different lessons Resources
+    principles of at different
+    Universal Design levels. (including
+    of Learning (UDL) list of existing e-
+    including content in ISL,
+    Information and ICT tools, web
+    Communication resources etc.)
+    Technology (ICT),  Development of
+    and use of TLMs for
+    Artificial various lessons
+    Intelligence (AI) appropriate for
                            various learning
                            styles in
                            classroom
@@ -6120,7 +5950,6 @@ cover the areas mentioned in the table below:
                            the teaching
                            practice lessons
 ```
-
 
 ```text
           related to
@@ -6142,19 +5971,16 @@ cover the areas mentioned in the table below:
           including one in
           ISL)
 
-TOTAL                          180
+TOTAL 180
 ```
 
-
 ## HI · E4 - Execution of Lesson (Teaching Practice)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 215–216*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 215–216*
 
 ```text
                        Execution of Lesson (Teaching Practice)
 
-
-Course Code: Area E4 (HI)                      Credits: 6                     Hours: 180
-
+Course Code: Area E4 (HI) Credits: 6 Hours: 180
 
 Brief description: Teaching practice allows student teachers to practice the art and science of
 teaching, under the supervision and support of experienced teachers. This particular practical of
@@ -6163,17 +5989,17 @@ of how the schooling is done. This field experience provides a challenging nonet
 rewarding experience of working with students in actual classrooms and acquiring professional
 competence. This practicum will cover the areas mentioned in the table below:
 
- Sr.    Tasks for              Educatio      Specific activities       Hours     Submission
- No.    Teacher                nal
-        Educators              settings
- 1     Undertaking             Special      Undertaking teaching        120      Journal
-       teaching practice       schools,     practice lessons for                 with
-       lessons at different    Inclusive    the CWHI related to                  reports &
-       levels and of           schools      curriculum at                        reflection
-       different subjects                   different levels                     s
+ Sr. Tasks for Educatio Specific activities Hours Submission
+ No. Teacher nal
+        Educators settings
+ 1 Undertaking Special Undertaking teaching 120 Journal
+       teaching practice schools, practice lessons for with
+       lessons at different Inclusive the CWHI related to reports &
+       levels and of schools curriculum at reflection
+       different subjects different levels s
        using the different
-       modes of                             At least 4 Lessons in
-       communication                        each stage (5+3+3+4)
+       modes of At least 4 Lessons in
+       communication each stage (5+3+3+4)
        (EB, TC, Oral)
                                             Integrating hands on/
                                             experiential learning,
@@ -6182,9 +6008,9 @@ competence. This practicum will cover the areas mentioned in the table below:
                                             and relevant life skills
                                             in teaching practice.
 
- 2     Undertaking                          Teaching practice in        20
-       cross-curricular                     various cross-
-       teaching                             curricular activities
+ 2 Undertaking Teaching practice in 20
+       cross-curricular various cross-
+       teaching curricular activities
                                             such as theatre, arts,
                                             sports, activities,
                                             social emotional
@@ -6194,41 +6020,38 @@ competence. This practicum will cover the areas mentioned in the table below:
                                             lessons)
 ```
 
-
 ```text
-3   Assessment and               Preparing IEP for        20
-    implementation of            two CWHI
-    Individualised               (10 IEP for each
-    Educational Plan             student)
-    (IEP) for school             a) Assessment of the
-    readiness                    students
+3 Assessment and Preparing IEP for 20
+    implementation of two CWHI
+    Individualised (10 IEP for each
+    Educational Plan student)
+    (IEP) for school a) Assessment of the
+    readiness students
                                  b) Preparing IEPs
                                  based on the result of
                                  assessment
                                  c)Implementation of
                                  IEP
-4   Creating bilingual            Creating bilingual       20
-    videos for                    videos (ISL &
-    teaching topics at            English/Hindi/othe
-    different levels              r language) for
-    and of different              teaching topics at
-    subjects                      different levels and
+4 Creating bilingual Creating bilingual 20
+    videos for videos (ISL &
+    teaching topics at English/Hindi/othe
+    different levels r language) for
+    and of different teaching topics at
+    subjects different levels and
                                   of different
                                   subjects. (At least
                                   10)
 
-                         TOTAL                            180
+                         TOTAL 180
 ```
 
-
 ## HI · F1 - Supportive Skill Training (ISL & Assistive Technologies)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 245–248*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 245–248*
 
 ```text
            Supportive Skill Training (ISL & Assistive Technologies)
 
-Course Code: F1 (HI)                        Credits: 6                   Hours: 180
-
+Course Code: F1 (HI) Credits: 6 Hours: 180
 
 Brief description:
 
@@ -6242,36 +6065,35 @@ impairment.
 
 F1 Supportive Skill Training - ISL
 
- Sl.     Tasks            Educational         Specificactivities           Hrs Submission
- No.                       settings
+ Sl. Tasks Educational Specificactivities Hrs Submission
+ No. settings
 
- 1     Compilation of     Training       Create a list of at least 10    5       Videos in
-       resources          Center /       different resources (Websites           ISL and
-       available          Bilingual      / YouTube channels / Apps /             Journal
-       foreducational     Center         online courses etc.) available          on
-       content through                   for learning educational                Bilingual
-       ISL                               content through ISL, along              Teaching
+ 1 Compilation of Training Create a list of at least 10 5 Videos in
+       resources Center / different resources (Websites ISL and
+       available Bilingual / YouTube channels / Apps / Journal
+       foreducational Center online courses etc.) available on
+       content through for learning educational Bilingual
+       ISL content through ISL, along Teaching
                                          with links and topics.
- 2     ISL                               Learn and practice ISL          20
-       Communication                     Communication in daily life
+ 2 ISL Learn and practice ISL 20
+       Communication Communication in daily life
                                          through basic vocabulary,
                                          sentences & questions.
                                          Practice dialogues in ISL about
                                          various topics.
- 3     ISL Vocabulary                    Learn and practice the          20
-       for teaching                      expansion of ISL vocabulary for
-       subjects/ papers                  teaching various subjects /
+ 3 ISL Vocabulary Learn and practice the 20
+       for teaching expansion of ISL vocabulary for
+       subjects/ papers teaching various subjects /
                                          papers. (Refer to the ISLRTC
                                          dictionary of 10,000 words and
                                          other existing resources)
 ```
 
-
 ```text
-4   Teaching             Observing subject wise e-          20
-    Concepts using       content is available in ISL
-    ISL in various       (SIGN LIBRARY, ISLRTC,
-    subjects             NIOS etc.)
+4 Teaching Observing subject wise e- 20
+    Concepts using content is available in ISL
+    ISL in various (SIGN LIBRARY, ISLRTC,
+    subjects NIOS etc.)
                          Observing lessons in ISL given
                          by deaf instructors.
                          Delivering lessons using
@@ -6279,18 +6101,18 @@ F1 Supportive Skill Training - ISL
                          and taking feedback from deaf
                          instructors on the ISL quality
                          and grammar.
-5   Abstract Concepts    Understanding and delivering       10
-    in ISL               abstract educational concepts in
+5 Abstract Concepts Understanding and delivering 10
+    in ISL abstract educational concepts in
                          ISL
-6   Creative             Story telling in ISL, Poetry in    10
-    Expressions in       ISL, Debates in ISL, Use of
-    ISL                  visual vernacular, News in ISL,
+6 Creative Story telling in ISL, Poetry in 10
+    Expressions in ISL, Debates in ISL, Use of
+    ISL visual vernacular, News in ISL,
                          Presentations in ISL, Interviews
                          in ISL, ISL Competitions
                          (Observe, practice and sign at
                          least 5 examples each)
-7   Regional variation   Observe the regional variations    5
-    in ISL               in ISL and note the importance
+7 Regional variation Observe the regional variations 5
+    in ISL in ISL and note the importance
                          of knowing this variation while
                          teaching.
                          Record regional variations in
@@ -6298,7 +6120,7 @@ F1 Supportive Skill Training - ISL
                          Discuss the importance of
                          regional variations with the deaf
                          students.
-8   ISL Grammar          ISL Parameters, Signing Space, 20
+8 ISL Grammar ISL Parameters, Signing Space, 20
                          Sign Families, Word Order,
                          Size/Shapes in ISL, Different
                          types of ISL sentences
@@ -6306,72 +6128,69 @@ F1 Supportive Skill Training - ISL
                          ISL, Tenses in ISL, Different
                          Verbs in ISL, Classifiers,
                          Indexing, and Localization
-9   ISL Games &          Participate and create various     10
-     Competitions        games, activities or
+9 ISL Games & Participate and create various 10
+     Competitions games, activities or
                          competitions related to ISL
-                         Total                             120
+                         Total 120
 ```
-
 
 ```text
 Supportive Skill Training (Assistive Technologies) 60 hours
 
-Sl.   Tasks          Educational                 Specific activities     Hours Submission
-No.                     settings                                               s
-1   Types of hearing Audiology           Use demo                          5   Journal
-    devices used     clinic              kits/posters/videos or
-    with PwHI                            dummies to look at the
+Sl. Tasks Educational Specific activities Hours Submission
+No. settings s
+1 Types of hearing Audiology Use demo 5 Journal
+    devices used clinic kits/posters/videos or
+    with PwHI dummies to look at the
                                          different type of individual
                                          and group hearing devices
                                          available for PwHI and
                                          understand their advantages
                                          and limitations and
                                          selection criteria.
- 2    Listening check   Institute /     - Carrying out daily               5   Reports in
-      of hearing        Clinic            listening checks on                  journal
-      devices                             devices of children with
+ 2 Listening check Institute / - Carrying out daily 5 Reports in
+      of hearing Clinic listening checks on journal
+      devices devices of children with
                                           hearing impairment (5
                                           children)
- 3    Developing a     Institute /      - Understand the Dos and          10   Prepared
-      pamphlet/poster/ Clinic             Don’ts for care and                  material
-      video for                           maintenance of hearing
-      describing care                     aids, cochlear implants,
-      and maintenance                     group hearing devices
-      of hearing                        - Put down the points along
-      devices to                          with graphics, illustrations
-      parents of CwHI                     in simple language for use
+ 3 Developing a Institute / - Understand the Dos and 10 Prepared
+      pamphlet/poster/ Clinic Don’ts for care and material
+      video for maintenance of hearing
+      describing care aids, cochlear implants,
+      and maintenance group hearing devices
+      of hearing - Put down the points along
+      devices to with graphics, illustrations
+      parents of CwHI in simple language for use
                                           with parents/family
                                           members.
                                         - Use the developed material
                                           to explain care and
                                           maintenance to parents of
                                           CwHI (5 children)
- 4    Troubleshooting Audiology         - Observe the audiologist          5   Observation
-      of hearing aids clinic              performing                           report
-      and cochlear                        troubleshooting of child’s
-      implants                            devices (2 children)
+ 4 Troubleshooting Audiology - Observe the audiologist 5 Observation
+      of hearing aids clinic performing report
+      and cochlear troubleshooting of child’s
+      implants devices (2 children)
                                         - Troubleshoot devices of
                                           CwHI (2 children)
- 5    Hearing Assistive Hearing and      Compile a list of hearing        5   Prepared list
-      Technology        speech Clinic     assistive technology/                in journal
+ 5 Hearing Assistive Hearing and  Compile a list of hearing 5 Prepared list
+      Technology speech Clinic assistive technology/ in journal
                                           assistive listening devices
                                           available for PwHI,
                                           including alerting devices,
 ```
 
-
 ```text
                                            in terms of their providers,
                                            pricing, etc.
 
-
-6   Schemes for          Hearing and      Prepare a list of all            5
-    procurement of       speech Clinic     available schemes that
-    hearing devices                        provide different types of
+6 Schemes for Hearing and  Prepare a list of all 5
+    procurement of speech Clinic available schemes that
+    hearing devices provide different types of
                                            hearing devices to PwHI
                                            and list the provisions
                                            under the schemes.
-7   Listening training                    Prepare and demonstrate          10
+7 Listening training Prepare and demonstrate 10
                                           lesson plans for listening
                                           training for children
                                            Below 2 years (2 plans)
@@ -6379,8 +6198,8 @@ No.                     settings                                               s
                                             plans)
                                            Above 5 years (2
                                             children)
-8   Speech                Clinic          - List out the available         15
-    intervention                            devices for speech
+8 Speech Clinic - List out the available 15
+    intervention devices for speech
                                             teaching and
                                             correction, including
                                             various Apps.
@@ -6398,18 +6217,16 @@ No.                     settings                                               s
                                             segmental
                                             aspects of speech (2
                                             children)
-                                         TOTAL                             60
+                                         TOTAL 60
 ```
 
-
 ## HI · F2 - Internship in Disability Specialization
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 249–252*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 249–252*
 
 ```text
                         Internship in Disability Specialization
 
-Course Code: F2 (HI)                                Credits: 10                Hours: 300
-
+Course Code: F2 (HI) Credits: 10 Hours: 300
 
 Brief description: The Internship in Disability Specialization (Area F2) is a comprehensive
 300-hour practicum focused on hearing impairment within special school settings. This
@@ -6424,34 +6241,32 @@ strategies. Upon completion, participants will possess a competitive edge in the
 network of professional connections, and a strong foundation for continued professional
 growth in the field of disability specialization.
 
+   Sr. Tasks Educational Specific activities Hrs Submissio
+   No. settings 200 n
 
-   Sr.     Tasks                 Educational            Specific activities        Hrs    Submissio
-   No.                            settings                                         200       n
-
-  1      Practicing           Special       Undertaking teaching                    100    Journal
-         functioning as a     schools/      lessons as per the assigned                    with
-         Special Educator     Deaf          time-table by the                              reports
-                              Associations/ organization using daily                       &
-         - Intern /           Training                                                     reflectio
+  1 Practicing Special Undertaking teaching 100 Journal
+         functioning as a schools/ lessons as per the assigned with
+         Special Educator Deaf time-table by the reports
+                              Associations/ organization using daily &
+         - Intern / Training reflectio
                                             diary system for planning
-         Assistant Teacher    Centres       and recording.                                 ns
-         for the CWHI         which use
-                              a)            Maintaining records and
+         Assistant Teacher Centres and recording. ns
+         for the CWHI which use
+                              a) Maintaining records and
                               Educational reports
                               Bilingualism
-                              b) Total      Requesting feedback from
+                              b) Total Requesting feedback from
                               Communicat the stakeholders (students /
-                              ion           mentors / other teachers) and
+                              ion mentors / other teachers) and
                               c) Oral-aural reflecting on how to make
-                              approach      the teaching learning process
+                              approach the teaching learning process
                                             better.
-  2      Assisting Special                  Assisting Special educators             30
-         educators in                       in classroom activities and
-         classroom activities               management such as
-         and management                      Prayers, sharing news in the
+  2 Assisting Special Assisting Special educators 30
+         educators in in classroom activities and
+         classroom activities management such as
+         and management Prayers, sharing news in the
                                             assembly, checking devices,
 ```
-
 
 ```text
                           attendance, home work/class
@@ -6461,16 +6276,16 @@ growth in the field of disability specialization.
                           recapitulation, and break
                           times, conducting / organizing
                           cultural activities
-3   Assisting in the       Assisting in exam related         10
-    school examinations    planning, setting question
+3 Assisting in the Assisting in exam related 10
+    school examinations planning, setting question
                            papers, assessing, entering
                            outcome in records, writing
                            progress reports, feedback
                            to students and parents,
                            drawing pedagogic
                            decisions.
-4   Understanding            Participating in School         10
-    beyond classrooms        committees meetings,
+4 Understanding Participating in School 10
+    beyond classrooms committees meetings,
                              Planning different
                              activities Sports, Picnics,
                              trips, visits, Parent Teacher
@@ -6479,11 +6294,11 @@ growth in the field of disability specialization.
                              Celebrations, annual
                              gatherings,
                              medical camp/check ups
-5 Development of            Developing 3 Teaching          10
-   (TLM), Worksheet        Learning Material (TLM)
+5 Development of Developing 3 Teaching 10
+   (TLM), Worksheet Learning Material (TLM)
                            and 10 worksheet for the
                            assigned class
-6 Document study            Reading and reporting on       10
+6 Document study Reading and reporting on 10
                            academic calendars, time
                            table, diaries, work books,
                            progress reports, case files,
@@ -6492,42 +6307,41 @@ growth in the field of disability specialization.
                            exemptions and
                            concessions, assessment
                            formats for pre-school
-7 Use of internet and       Using technology for           10
-   modern technology       classroom teaching, art
-   for improving the       education, record keeping,
-   class                   communication,
-  processes                downloading power points,
+7 Use of internet and Using technology for 10
+   modern technology classroom teaching, art
+   for improving the education, record keeping,
+   class communication,
+  processes downloading power points,
                            AVs for concept
                            development involving
                            students
 ```
 
-
 ```text
-8 Compilations of                        Compiling language            10
-   language teaching                     material news,
-   material news,                        conversations, stories and
-   conversation, stories                 unseen pictures, Directed
-   and unseen                            activities
+8 Compilations of Compiling language 10
+   language teaching material news,
+   material news, conversations, stories and
+   conversation, stories unseen pictures, Directed
+   and unseen activities
   pictures
-9 Compiling list of deaf Special School Make a list of deaf            10         Journal
-   associations, deaf    / Deaf          associations, deaf schools              /Written
-   schools and other     Association/    and other supporting                     Report
+9 Compiling list of deaf Special School Make a list of deaf 10 Journal
+   associations, deaf / Deaf associations, deaf schools /Written
+   schools and other Association/ and other supporting Report
                                                                                   /Video
-   supporting agencies Training          agencies in the area and                 Report
-   in the area.          Center  with    their contact information.                in ISL
+   supporting agencies Training agencies in the area and Report
+   in the area. Center with their contact information. in ISL
                          Deaf Teachers / Create a chart of deaf role
-                         Mentors and     models in India, including
-                         use of ISL      the successful deaf adults
+                         Mentors and models in India, including
+                         use of ISL the successful deaf adults
                                          from that area.
-10 Assisting Deaf                        Assist a deaf               20
-    Teacher / Mentor in                  teacher/mentor in designing
-    organizing and                       an ISL course on teaching
-    conducting                           ISL vocabulary to family
-    awareness about                      members using local
-    importance of ISL,                   language.
-    Deaf Community                       Assisting Deaf Teacher /
-    and Deaf Culture                     Mentor in organizing and
+10 Assisting Deaf Assist a deaf 20
+    Teacher / Mentor in teacher/mentor in designing
+    organizing and an ISL course on teaching
+    conducting ISL vocabulary to family
+    awareness about members using local
+    importance of ISL, language.
+    Deaf Community Assisting Deaf Teacher /
+    and Deaf Culture Mentor in organizing and
                                          conducting awareness
                                          about importance of ISL,
                                          Deaf Community and Deaf
@@ -6544,49 +6358,46 @@ growth in the field of disability specialization.
                                          the stakeholders and
                                          recommendations for the
                                          follow ups.
-11 Assisting Deaf                        Assisting Deaf                20
-    Teacher/Mentor in                    Teacher/Mentor in
-    Teaching ISL                         designing specific
+11 Assisting Deaf Assisting Deaf 20
+    Teacher/Mentor in Teacher/Mentor in
+    Teaching ISL designing specific
 ```
-
 
 ```text
                                         curriculum and teaching
                                         ISL to various stakeholders
-  12 Assisting Deaf                     Assisting Deaf                      20
-      Teacher/Mentor in                 Teacher/Mentor in
-      Communication                     Communication Support in
-      Support                           academic settings by
+  12 Assisting Deaf Assisting Deaf 20
+      Teacher/Mentor in Teacher/Mentor in
+      Communication Communication Support in
+      Support academic settings by
                                         providing assistance /
                                         access through ISL, verbal
                                         or written communication,
                                         where ever needed.
-  13 Assisting Deaf      Special School Assisting Deaf                      20
-      Teacher/Mentor in / Training      Teacher/Mentor in creating
-      Educational        Institute      educational content videos
-      Bilingualism                      in ISL.
+  13 Assisting Deaf Special School Assisting Deaf 20
+      Teacher/Mentor in / Training Teacher/Mentor in creating
+      Educational Institute educational content videos
+      Bilingualism in ISL.
                                         Assisting Deaf
                                         Teacher/Mentor in lesson
                                         planning for live sessions
                                         on academic topics.
-  14 Assisting Deaf                     Assisting Deaf                      10
-      Teacher/Mentor in                 Teacher/Mentor in
-      Assessment for ISL                Designing and Delivering
+  14 Assisting Deaf Assisting Deaf 10
+      Teacher/Mentor in Teacher/Mentor in
+      Assessment for ISL Designing and Delivering
                                         Formative Assessment for
                                         ISL specialized for the age
                                         groups and planning
                                         language intervention
                                         strategies accordingly.
-  15 Program end                        Power point presentation            10
-      presentation                      on consolidations,
+  15 Program end Power point presentation 10
+      presentation on consolidations,
                                         reflections and take away
                                         points from field
                                         engagement to be able to
                                         become a teacher/ Special
                                         Educator
-                                        Total                               300
-
-
+                                        Total 300
 
 *Certificate from school head grading the performance on 5 point scale. Candidates
 below the score 3 repeat the placement
@@ -6595,89 +6406,80 @@ below the score 3 repeat the placement
 expected to support as the long term mentor for the student placed in her / his class.
 ```
 
-
 ## HI · F3 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 253–254*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 253–254*
 
 ```text
 Internship at Inclusive School
-Course Code: F3 (HI)                    Credits: 4                       Hours: 120
-
+Course Code: F3 (HI) Credits: 4 Hours: 120
 
 Brief description: This practicum specifically focuses on undergoing internship program in
 the Inclusive school set up. It also focuses on the hands on experience in undertaking
 responsibility by assisting the special Educators / mainstream teachers in the inclusive
 schools.
 
-
-
-
-  Sr.      Tasks for    Educationa     Specific activities          Hrs.    Submissions
-  No.       Teacher          l                                      120
-            Educators     settings
-  1     Understanding   Inclusive  Studying the background           10     Report with
-        the children in School     of children in the allotted              reflections
-        the                        class
+  Sr. Tasks for Educationa Specific activities Hrs. Submissions
+  No. Teacher l 120
+            Educators settings
+  1 Understanding Inclusive Studying the background 10 Report with
+        the children in School of children in the allotted reflections
+        the class
         classroom
-  2     Barrier Free               Studying the extent of            05
-        Environment at             barrier free environment
-        an Inclusive               (Infrastructure including
-        school                     Assistive devices,
+  2 Barrier Free Studying the extent of 05
+        Environment at barrier free environment
+        an Inclusive (Infrastructure including
+        school Assistive devices,
                                    Human resource &
                                    Inclusive teaching
                                    practices) available in an
                                    Inclusive school
-  3     Understanding              Studying the half yearly,        05
-        the plans                  Monthly & Unit plans and
+  3 Understanding Studying the half yearly, 05
+        the plans Monthly & Unit plans and
                                    Calendar of activities and
                                    Progress report
-  4     Teaching                   Assisting the teachers in       50
-        support                    Adaptation of content,
+  4 Teaching Assisting the teachers in 50
+        support Adaptation of content,
                                    Lesson planning,
                                    Scheduling, Resource
                                    mobilisation, Preparing
                                    TLM &Planning
                                    celebrations
-  5     Remedial                   Teaching special children         30
-        support                    for specialised support for
+  5 Remedial Teaching special children 30
+        support for specialised support for
                                    achieving the content
                                    mastery - 2 students
 ```
 
-
 ```text
-6   Student      Assist the teachers in          20
-    evaluation   developing Teacher made
+6 Student Assist the teachers in 20
+    evaluation developing Teacher made
                  tests, conducting unit tests,
                  Marking scheme, Scoring
                  key, Exam supervision,
                  Evaluation of answer scripts
                  & Reporting
-                   TOTAL                         120
+                   TOTAL 120
 ```
 
-
 ## HI · F4 - Internship in Other Disability
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 255–256*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 255–256*
 
 ```text
                              Internship in Other Disability
-Course Code: F4 (HI)                     Credits: 4                         Hours: 120
-
+Course Code: F4 (HI) Credits: 4 Hours: 120
 
 Brief description: This practicum specifically focuses on undergoing internship program
 in Other Disability apart from specialization chosen by the learners. It also focuses on the
 hands on experience in undertaking responsibility by assisting the Special Educators in the
 Special schools for other disabilities
 
-
-  Sl.    Tasks for          Educational               Specific activities   Hrs. Submissions
-  No.    Teacher               settings
+  Sl. Tasks for Educational Specific activities Hrs. Submissions
+  No. Teacher settings
          Educators
-    1    Teacher Assistant Special             Working as teacher            50    Journal of
-                           school of           assistant for                       daily
-                           other               Prayers/assembly,                   reflections
-                           disability          Attendance, Home                    and learning
+    1 Teacher Assistant Special Working as teacher 50 Journal of
+                           school of assistant for daily
+                           other Prayers/assembly, reflections
+                           disability Attendance, Home and learning
                                                work/class work,
                                                Writing diaries &
                                                Assisting in school
@@ -6688,15 +6490,15 @@ Special schools for other disabilities
                                                teaching children with
                                                other disabilities.
 
-    2     Additional                           Learning the basics of 40
-                                               Additional            Skills
-          Skills (Other                        required to teach children
-          Disabilities)                        with other disabilities
+    2 Additional Learning the basics of 40
+                                               Additional Skills
+          Skills (Other required to teach children
+          Disabilities) with other disabilities
                                                such as Orientation &
                                                Mobility / Braille /
                                                Tactile Sign Language /
                                                Any Other Relevant Skill
-    3     Document Study                       Studying the                 5      Journal
+    3 Document Study Studying the 5 Journal
                                                background of the
                                                children in the allotted
                                                class & Reading and
@@ -6709,790 +6511,772 @@ Special schools for other disabilities
                                                Forms to avail
 ```
 
-
 ```text
                        exemptions and
                        concessions, Assessment
                        formats,
-4   Studying           Prepare a document on         10
-    differences in     finding differences in
-    different areas    Barriers faced by other
+4 Studying Prepare a document on 10
+    differences in finding differences in
+    different areas Barriers faced by other
                        disabilities, Aids and
                        Appliances, Do’s and
                        Don’ts
-5   Student            Assist the teachers in        5
-    evaluation         developing Teacher
+5 Student Assist the teachers in 5
+    evaluation developing Teacher
                        made tests, conducting
                        unit tests, Marking
                        scheme, Scoring key,
                        Exam supervision,
                        Evaluation of answer
                        scripts & Reporting
-6   Undertaking        Conducting various            10
-    Cross Curricular   activities of art , craft,
-    Activities         painting, celebrations of
+6 Undertaking Conducting various 10
+    Cross Curricular activities of art, craft,
+    Activities painting, celebrations of
                        festivals
-                                             Total   120
+                                             Total 120
 ```
 
-
 ## HI · Appendix - Suggestive Reading, Indian Authors (HI) 2024
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 302–312*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 302–312*
 
 ```text
 Suggestive Reading (Indian Authors) B.Ed. Special Education (HI) 2024
-Sr.No                                 Title                                          Author              ISBN
-  1     A Chronicle of Educational Research                               K. Rema Devi            978-93-91450-90-8
-  2     A Complete Textbook on Soft Skills                                Peeta Bobby Vardhan     978-93-89484-57-1
-  3     A Discourse on Educational Programmes in India                    Ajit Mondal             978-81-8457-746-4
-  4     Abnormal Psychology: Causes and Remedies                          Prem Prakash            978-81-8457-372-5
-  5     Accredited Institutions of Rehabilitation Council of India        C.L. Kundu              978-81-7391-796-5
-  6     Action Research: Process, Methods and Guidelines                  B. Ramaswamy            978-81-8457-797-6
+Sr.No Title Author ISBN
+  1 A Chronicle of Educational Research K. Rema Devi 978-93-91450-90-8
+  2 A Complete Textbook on Soft Skills Peeta Bobby Vardhan 978-93-89484-57-1
+  3 A Discourse on Educational Programmes in India Ajit Mondal 978-81-8457-746-4
+  4 Abnormal Psychology: Causes and Remedies Prem Prakash 978-81-8457-372-5
+  5 Accredited Institutions of Rehabilitation Council of India C.L. Kundu 978-81-7391-796-5
+  6 Action Research: Process, Methods and Guidelines B. Ramaswamy 978-81-8457-797-6
         Action Research and Grounded Theory: Evidence-Based Practices
-  7                                                                       Sandeep Kumar           978-81-8457-862-1
+  7 Sandeep Kumar 978-81-8457-862-1
         in Education
-  8     Administration and Reorganisation of Teacher Education            Maitreya Balsara        978-81-7391-452-4
-  9     Adolescent Concerns Through Own Eyes                              Sushila Singhal         978-81-7391-622-5
- 10     Adult Education and Social Growth                                 S.N. Sharma             978-81-7391-152-5
- 11     Adult Education in India: Some Reflections                        Mubarak Singh           978-81-7391-624-1
- 12     Adulthood, Family and Community Needs                             Shikha Pokhriyal        978-93-91450-62-5
- 13     Advanced Curriculum Construction                                  Janardan Prasad         978-81-7391-196-7
- 14     Advanced Educational Administration                               Tara Chand              978-81-7391-197-5
- 15     Advanced Educational Psychology                                   Tara Chand              978-81-7391-198-3
- 16     Advanced Educational Technology                                   Janardan Prasad         978-81-7391-201-7
- 17     Advanced Educational Technology Management and Evaluation         Madhulika Sharma        978-81-8457-679-5
- 18     Advanced Methods of Physical and Health Education                 Tara Chand              978-81-7391-207-6
- 19     Advanced Research Methodology                                     Ranjit Kaur Bhalla      978-81-8457-446-3
- 20     Agenda for Education: Design and Direction                        Hemlata Talesra         978-81-7391-383-8
- 21     Application of New Educational Technologies and Programmes        Shashi Prabha Sharma    978-81-8457-464-7
- 22     Art Education: Concepts, Epistemacy and Role                      Janardan Prasad         978-81-7391-727-2
- 23     A S D and Associated Conditions                                   Shikha Pokhriyal        978-93-91450-68-7
- 24     Assessment and Identification of Needs                            Shikha Pokhriyal        978-93-91450-69-4
- 25     Assessment and Teaching Methods for Children with ASD             Shikha Pokhriyal        978-93-91450-63-2
- 26     Assessment of Children with Developmental Disabilities            Shikha Pokhriyal        978-93-91450-30-4
+  8 Administration and Reorganisation of Teacher Education Maitreya Balsara 978-81-7391-452-4
+  9 Adolescent Concerns Through Own Eyes Sushila Singhal 978-81-7391-622-5
+ 10 Adult Education and Social Growth S.N. Sharma 978-81-7391-152-5
+ 11 Adult Education in India: Some Reflections Mubarak Singh 978-81-7391-624-1
+ 12 Adulthood, Family and Community Needs Shikha Pokhriyal 978-93-91450-62-5
+ 13 Advanced Curriculum Construction Janardan Prasad 978-81-7391-196-7
+ 14 Advanced Educational Administration Tara Chand 978-81-7391-197-5
+ 15 Advanced Educational Psychology Tara Chand 978-81-7391-198-3
+ 16 Advanced Educational Technology Janardan Prasad 978-81-7391-201-7
+ 17 Advanced Educational Technology Management and Evaluation Madhulika Sharma 978-81-8457-679-5
+ 18 Advanced Methods of Physical and Health Education Tara Chand 978-81-7391-207-6
+ 19 Advanced Research Methodology Ranjit Kaur Bhalla 978-81-8457-446-3
+ 20 Agenda for Education: Design and Direction Hemlata Talesra 978-81-7391-383-8
+ 21 Application of New Educational Technologies and Programmes Shashi Prabha Sharma 978-81-8457-464-7
+ 22 Art Education: Concepts, Epistemacy and Role Janardan Prasad 978-81-7391-727-2
+ 23 A S D and Associated Conditions Shikha Pokhriyal 978-93-91450-68-7
+ 24 Assessment and Identification of Needs Shikha Pokhriyal 978-93-91450-69-4
+ 25 Assessment and Teaching Methods for Children with ASD Shikha Pokhriyal 978-93-91450-63-2
+ 26 Assessment of Children with Developmental Disabilities Shikha Pokhriyal 978-93-91450-30-4
         Assistive Technology for Students with Specific Learning
- 27                                                                       P. Ramakrishna          978-93-93322-18-0
+ 27 P. Ramakrishna 978-93-93322-18-0
         Disabilities
- 28     Audio-Visual Education: Teaching Innovative Techniques            Janardan Prasad         978-81-7391-771-X
- 29     Autism, Nature and Needs                                          Merry Barua             978-81-7391-982-4
- 30     Autism: Nature, Needs and Diagnosis                               P.N. Sharma             978-81-8457-849-2
+ 28 Audio-Visual Education: Teaching Innovative Techniques Janardan Prasad 978-81-7391-771-X
+ 29 Autism, Nature and Needs Merry Barua 978-81-7391-982-4
+ 30 Autism: Nature, Needs and Diagnosis P.N. Sharma 978-81-8457-849-2
         Autism Spectrum Disorders (ASD): Diagnosis, Treatments and
- 31                                                                       Latika Menon            978-81-8457-330-5
+ 31 Latika Menon 978-81-8457-330-5
         Support Groups
- 32     Autism Spectrum Disorders: Nature, Needs and Etiology             Shikha Pokhriyal        978-93-91450-53-3
- 33     Basic Ideas in Educational Psychology                             K.K. Shrivastava        978-81-8457-681-8
- 34     Basic Principles of Education                                     Shashi Prabha Sharma    978-81-7391-695-0
- 35     Basics of Educational Research Methodology                        Suman Bhanot            978-81-8457-459-3
- 36     Career Guidance and Counselling: Principles and Techniques        Shashi Prabha Sharma    978-81-7391-711-6
+ 32 Autism Spectrum Disorders: Nature, Needs and Etiology Shikha Pokhriyal 978-93-91450-53-3
+ 33 Basic Ideas in Educational Psychology K.K. Shrivastava 978-81-8457-681-8
+ 34 Basic Principles of Education Shashi Prabha Sharma 978-81-7391-695-0
+ 35 Basics of Educational Research Methodology Suman Bhanot 978-81-8457-459-3
+ 36 Career Guidance and Counselling: Principles and Techniques Shashi Prabha Sharma 978-81-7391-711-6
         Causes, Prevention, Identification and Assessment of Mental
- 37                                                                       P. Jayachandran         978-81-7391-863-5
+ 37 P. Jayachandran 978-81-7391-863-5
         Retardation
- 38     Cerebral Palsy: Symptoms, Causes and Treatment                    Sarala Ranganathan      978-81-8457-660-3
- 39     Characteristics of Children with Developmental Disabilities       Ranveer Singh Chouhan   978-93-91450-54-0
- 40     Characteristics of Children with Developmental Disabilities       Shikha Pokhriyal        978-93-91450-46-5
- 41     Child Development and Learning                                    Ranveer Singh Chouhan   978-93-91450-55-7
- 42     Child Development and Learning                                    Shikha Pokhriyal        978-93-91450-43-4
- 43     Child Education and Learning Process                              Anjum Mahdi             978-81-8457-772-3
- 44     Child Education and Social Development                            Janardan Prasad         978-81-7391-149-5
- 45     Child Survival and Safe Motherhood: Experiences from India        B.S. Nagi               978-81-7391-338-2
+ 38 Cerebral Palsy: Symptoms, Causes and Treatment Sarala Ranganathan 978-81-8457-660-3
+ 39 Characteristics of Children with Developmental Disabilities Ranveer Singh Chouhan 978-93-91450-54-0
+ 40 Characteristics of Children with Developmental Disabilities Shikha Pokhriyal 978-93-91450-46-5
+ 41 Child Development and Learning Ranveer Singh Chouhan 978-93-91450-55-7
+ 42 Child Development and Learning Shikha Pokhriyal 978-93-91450-43-4
+ 43 Child Education and Learning Process Anjum Mahdi 978-81-8457-772-3
+ 44 Child Education and Social Development Janardan Prasad 978-81-7391-149-5
+ 45 Child Survival and Safe Motherhood: Experiences from India B.S. Nagi 978-81-7391-338-2
         Children with Autism: A Study on the Impact of Parents’ Psycho-
- 46                                                                       A. Rani                 978-81-8457-439-5
+ 46 A. Rani 978-81-8457-439-5
         social Factors
- 47     Children with Mental Retardation and Associated Disabilities      P. Jayachandran         978-81-7391-981-7
+ 47 Children with Mental Retardation and Associated Disabilities P. Jayachandran 978-81-7391-981-7
                                                                                                         300
 ```
 
-
 ```text
-48   Chronology of Science and Technology: 4000 B.C.-2000 A.D.            Ahrar Husain              978-81-8457-203-2
-49   Classroom Management: A Reflective Perspective                       Amarjit Singh             978-81-7391-373-0
-50   Clinical Psychology: Basic and Advanced Aspects                      Anjum Mahdi               978-81-8457-445-6
-51   Commerce Education and Teaching: Elements and Dimensions             Suman Bhanot              978-81-8457-477-7
-52   Committees and Commissions on Education in India                     Abhiram Kulshreshtha      978-81-8457-781-5
+48 Chronology of Science and Technology: 4000 B.C.-2000 A.D. Ahrar Husain 978-81-8457-203-2
+49 Classroom Management: A Reflective Perspective Amarjit Singh 978-81-7391-373-0
+50 Clinical Psychology: Basic and Advanced Aspects Anjum Mahdi 978-81-8457-445-6
+51 Commerce Education and Teaching: Elements and Dimensions Suman Bhanot 978-81-8457-477-7
+52 Committees and Commissions on Education in India Abhiram Kulshreshtha 978-81-8457-781-5
      Community Work for Vocational Training and Employment of
-53                                                                        A.T. Thressia Kutty       978-81-7391-862-7
+53 A.T. Thressia Kutty 978-81-7391-862-7
      Persons with Mental Retardation
-54   Comparative Education                                                Ismail Thamarasseri       978-81-8457-553-8
+54 Comparative Education Ismail Thamarasseri 978-81-8457-553-8
      Comparative Education: A Comparative Study of Educational
-55                                                                        Y.K. Sharma               978-81-7391-612-8
+55 Y.K. Sharma 978-81-7391-612-8
      Systems
-56   Conceptual and Practical Aspects of English Teaching                 Yogendra K. Sharma        978-81-8457-254-4
-57   Contemporary India and Education                                     Arun Khurana              978-81-8457-721-1
-58   Contemporary India and Education                                     R.P. Pathak               978-81-8457-845-4
-59   Contemporary India and Education                                     Shikha Pokhriyal          978-93-91450-75-5
-60   Contemporary Issues in Indian Education                              Dinesh Kumar Krishnan     978-81-8457-435-7
-61   Critical Issues in Special Education                                 James E. Ysseldyke        978-81-7391-280-7
+56 Conceptual and Practical Aspects of English Teaching Yogendra K. Sharma 978-81-8457-254-4
+57 Contemporary India and Education Arun Khurana 978-81-8457-721-1
+58 Contemporary India and Education R.P. Pathak 978-81-8457-845-4
+59 Contemporary India and Education Shikha Pokhriyal 978-93-91450-75-5
+60 Contemporary Issues in Indian Education Dinesh Kumar Krishnan 978-81-8457-435-7
+61 Critical Issues in Special Education James E. Ysseldyke 978-81-7391-280-7
      Cultural Diversity, Pluralism and Education in India: Continuity,
-62                                                                        Amrita Katyayni           978-81-974682-1-6
+62 Amrita Katyayni 978-81-974682-1-6
      Challenges and the Road Ahead
-63   Current Developments in Indian Education                             Ismail Thamarasseri       978-81-8457-303-9
-64   Curricular Aspects for Children with Hearing Impairment              P. Ramakrishna            978-93-89484-42-7
-65   Curricular Strategies                                                Usha Grover               978-81-8457-158-5
+63 Current Developments in Indian Education Ismail Thamarasseri 978-81-8457-303-9
+64 Curricular Aspects for Children with Hearing Impairment P. Ramakrishna 978-93-89484-42-7
+65 Curricular Strategies Usha Grover 978-81-8457-158-5
      Curricular Strategies and Adaptation of Children with Autism
-66                                                                        Anjum Mahdi               978-81-8457-777-8
+66 Anjum Mahdi 978-81-8457-777-8
      Spectrum Disorder (ASD)
      Curricular Strategies and Adaptations for Children with Hearing
-67                                                                        Varsha Gathoo             978-81-7391-808-2
+67 Varsha Gathoo 978-81-7391-808-2
      Impairment
      Curricular Strategies and Adaptation of Children with Mental
-68                                                                        Anjum Mahdi               978-81-8457-789-1
+68 Anjum Mahdi 978-81-8457-789-1
      Retardation
-69   Curriculum and Educational Programme                                 Shikha Pokhriyal          978-93-91450-64-9
-70   Curriculum and Teaching                                              Merry Barua               978-81-7391-870-8
-71   Curriculum Designing, Adaptation and Evaluation                      Shikha Pokhriyal          978-93-91450-70-0
-72   Curriculum Development                                               Shikha Pokhriyal          978-93-91450-38-0
-73   Curriculum Reform: Change and Continuity                             B.D. Bhatt                978-81-7391-091-X
-74   Deaf Education                                                       Alka Saxena               978-93-91450-57-1
-75   Development and Management of Special Needs Education                Fatima E. Siddiqi         978-81-8457-611-5
-76   Development of Education System in India                             Sanjay R. Jha             978-81-8457-779-2
+69 Curriculum and Educational Programme Shikha Pokhriyal 978-93-91450-64-9
+70 Curriculum and Teaching Merry Barua 978-81-7391-870-8
+71 Curriculum Designing, Adaptation and Evaluation Shikha Pokhriyal 978-93-91450-70-0
+72 Curriculum Development Shikha Pokhriyal 978-93-91450-38-0
+73 Curriculum Reform: Change and Continuity B.D. Bhatt 978-81-7391-091-X
+74 Deaf Education Alka Saxena 978-93-91450-57-1
+75 Development and Management of Special Needs Education Fatima E. Siddiqi 978-81-8457-611-5
+76 Development of Education System in India Sanjay R. Jha 978-81-8457-779-2
      Development of Independent Living Skills and Teaching-Learning
-77                                                                        Shikha Pokhriyal          978-93-91450-58-8
+77 Shikha Pokhriyal 978-93-91450-58-8
      Material (TLM)
      Development of Value Education Curriculum (VEC) for Children
-78                                                                        Sampurna Guha             978-93-89484-45-8
+78 Sampurna Guha 978-93-89484-45-8
      with Intellectual Disability (CwID)
-79   Development of Women’s Education in India 1850-1920                  Sabyasachi Bhattacharya   978-81-7391-370-6
-80   Development Strategies in Modern Indian Education                    R.S. Pandey               978-81-7391-180-0
-81   Diagnosis and Treatment of Autism: An Overview                       Rajendra Prasad Singh     978-81-8457-620-7
+79 Development of Women’s Education in India 1850-1920 Sabyasachi Bhattacharya 978-81-7391-370-6
+80 Development Strategies in Modern Indian Education R.S. Pandey 978-81-7391-180-0
+81 Diagnosis and Treatment of Autism: An Overview Rajendra Prasad Singh 978-81-8457-620-7
      Diagnosis and Treatment of Deaf and Hearing Impaired: An
-82                                                                        Suchitra Deshprabhu       978-81-8457-601-6
+82 Suchitra Deshprabhu 978-81-8457-601-6
      Overview
-83   Dictionary of Education: A Practical Approach                        P.M. Lohithakshan         978-81-7391-462-1
-84   Dictionary of Information Communication Technology (ICT)             Ismail Thamarasseri       978-81-8457-149-3
-85   Dictionary of Special Education                                      Seema Singh               978-81-7391-904-6
-86   Dictionary of Teaching and Learning                                  Santhosh Vallikkad        978-81-8457-257-5
-87   Digital Culture and Social Media on Education                        Deepa Varghese            978-93-91450-05-2
-88   Digital Culture, Digital Literacy and Inclusive Education in India   Premachandaran P          978-93-91450-06-9
+83 Dictionary of Education: A Practical Approach P.M. Lohithakshan 978-81-7391-462-1
+84 Dictionary of Information Communication Technology (ICT) Ismail Thamarasseri 978-81-8457-149-3
+85 Dictionary of Special Education Seema Singh 978-81-7391-904-6
+86 Dictionary of Teaching and Learning Santhosh Vallikkad 978-81-8457-257-5
+87 Digital Culture and Social Media on Education Deepa Varghese 978-93-91450-05-2
+88 Digital Culture, Digital Literacy and Inclusive Education in India Premachandaran P 978-93-91450-06-9
      Digital Education: Redefine Pedagogy for Sustainable
-89                                                                        Mary Ann Paul C           978-81-969411-9-2
+89 Mary Ann Paul C 978-81-969411-9-2
      Development
-90   Digital Education in India: A Virtual Reality                        Peeta Bobby Vardhan       978-93-91450-34-2
-91   Digital Equity and Inclusion in Education                            Bincy O G                 978-81-969411-3-0
-92   Disability and Special Needs: Dimensions and Perspectives            Dolly Singh               978-81-8457-607-8
-93   Disability Development in India                                      J.P. Singh                978-81-7391-793-0
+90 Digital Education in India: A Virtual Reality Peeta Bobby Vardhan 978-93-91450-34-2
+91 Digital Equity and Inclusion in Education Bincy O G 978-81-969411-3-0
+92 Disability and Special Needs: Dimensions and Perspectives Dolly Singh 978-81-8457-607-8
+93 Disability Development in India J.P. Singh 978-81-7391-793-0
                                                                                                           301
 ```
 
-
 ```text
-94    Disability: Family and Community                                 Nita Joseph               978-93-89484-85-4
-95    Disability Perspective in Rehabilitation                         Rajesh Kr. Verma          978-81-8457-581-1
-96    Discipline and Curriculum: Doctrines, Paradigms and Approaches   Manpreet Kaur             978-81-8457-733-4
-97    Distance Education: Concepts and Principles                      Madhulika Sharma          978-81-7391-785-X
-98    Distance Education and Open Learning: Planning and Management Madhulika Sharma             978-81-8457-486-9
-99    Diversity in Teacher Education: A Global Perspective             D. Parimala               978-81-8457-277-3
-100   Dyslexia and Other Learning Disabilities: Diagnosis and Treatment Sarala Ranganathan       978-81-8457-610-8
-101   Early Childhood and Elementary Education                         Ismail Thamarasseri       978-81-8457-076-2
-102   Early Childhood Care and Education: Principles and Practices     Abhiram Kulshreshtha      978-81-8457-780-8
-103   Early Childhood Special Education: An Introduction               Suchitra Deshprabhu       978-81-8457-438-8
-104   Educating Children with Learning Disabilities                    Seema Menon K P           978-93-91450-14-4
+94 Disability: Family and Community Nita Joseph 978-93-89484-85-4
+95 Disability Perspective in Rehabilitation Rajesh Kr. Verma 978-81-8457-581-1
+96 Discipline and Curriculum: Doctrines, Paradigms and Approaches Manpreet Kaur 978-81-8457-733-4
+97 Distance Education: Concepts and Principles Madhulika Sharma 978-81-7391-785-X
+98 Distance Education and Open Learning: Planning and Management Madhulika Sharma 978-81-8457-486-9
+99 Diversity in Teacher Education: A Global Perspective D. Parimala 978-81-8457-277-3
+100 Dyslexia and Other Learning Disabilities: Diagnosis and Treatment Sarala Ranganathan 978-81-8457-610-8
+101 Early Childhood and Elementary Education Ismail Thamarasseri 978-81-8457-076-2
+102 Early Childhood Care and Education: Principles and Practices Abhiram Kulshreshtha 978-81-8457-780-8
+103 Early Childhood Special Education: An Introduction Suchitra Deshprabhu 978-81-8457-438-8
+104 Educating Children with Learning Disabilities Seema Menon K P 978-93-91450-14-4
       Educating the Nation: Documents on the Discourse of National
-105                                                                    Sabyasachi Bhattacharya   978-81-7391-584-9
+105 Sabyasachi Bhattacharya 978-81-7391-584-9
       Education in India
-106   Educating Tribals in India                                       B.S. Nagi                 978-81-7391-337-4
-107   Education and Human Development                                  Shashi Prabha Sharma      978-81-7391-761-2
-108   Education and Society: Concepts, Perspectives and Suppositions   Janardan Prasad           978-81-7391-713-2
-109   Education and the Good Life                                      Bertrand Russell          978-81-7391-354-4
-110   Education and the Teacher                                        Janardan Prasad           978-81-7391-751-5
-111   Education for All in India: Myth and Reality                     Arun C. Mehta             978-81-7391-074-X
-112   Education for the 21st Century in Resurgent India                Ajit Mondal               978-81-950416-2-6
-113   Education for the 21st Century in the Backdrop of the NEP 2020   Ajit Mondal               978-81-950416-1-9
-114   Education in Contemporary India                                  Ramesh Prasad Pathak      978-81-951998-9-1
-115   Education in Emerging Indian Society                             B. Ramaswamy              978-81-8457-778-5
-116   Education in Emerging Indian Society and School Administration   Shikha Pokhriyal          978-93-91450-35-9
-117   Education in Human Values for Human Excellence                   Yoginder Verma            978-81-7391-901-1
-118   Education in the Emerging Indian Society                         Ismail Thamarasseri       978-81-8457-042-7
+106 Educating Tribals in India B.S. Nagi 978-81-7391-337-4
+107 Education and Human Development Shashi Prabha Sharma 978-81-7391-761-2
+108 Education and Society: Concepts, Perspectives and Suppositions Janardan Prasad 978-81-7391-713-2
+109 Education and the Good Life Bertrand Russell 978-81-7391-354-4
+110 Education and the Teacher Janardan Prasad 978-81-7391-751-5
+111 Education for All in India: Myth and Reality Arun C. Mehta 978-81-7391-074-X
+112 Education for the 21st Century in Resurgent India Ajit Mondal 978-81-950416-2-6
+113 Education for the 21st Century in the Backdrop of the NEP 2020 Ajit Mondal 978-81-950416-1-9
+114 Education in Contemporary India Ramesh Prasad Pathak 978-81-951998-9-1
+115 Education in Emerging Indian Society B. Ramaswamy 978-81-8457-778-5
+116 Education in Emerging Indian Society and School Administration Shikha Pokhriyal 978-93-91450-35-9
+117 Education in Human Values for Human Excellence Yoginder Verma 978-81-7391-901-1
+118 Education in the Emerging Indian Society Ismail Thamarasseri 978-81-8457-042-7
       Education in the Emerging Indian Societyand School
-119                                                                    Shikha Pokhriyal          978-93-91450-65-6
+119 Shikha Pokhriyal 978-93-91450-65-6
       Administration
 
-120   Education in Third World and India: A Development Perspective    Meenu Agrawal             978-81-8457-023-6
+120 Education in Third World and India: A Development Perspective Meenu Agrawal 978-81-8457-023-6
       Education Management, Curriculum Development and Teaching
-121                                                                    Madhulika Sharma          987-81-8457-456-2
+121 Madhulika Sharma 987-81-8457-456-2
       Techniques
-122   Education of Children with Hearing Impairment                    Suni Mathew               978-81-7391-807-4
-123   Education of Children with Low Vision                            S.R. Mittal               978-81-7391-861-9
-124   Education of Children with Special Needs                         Mubarak Singh             978-81-8457-167-7
+122 Education of Children with Hearing Impairment Suni Mathew 978-81-7391-807-4
+123 Education of Children with Low Vision S.R. Mittal 978-81-7391-861-9
+124 Education of Children with Special Needs Mubarak Singh 978-81-8457-167-7
       Education of Children with Special Needs:Observations and
-125                                                                    Seema Menon KP            978-93-89484-75-5
+125 Seema Menon KP 978-93-89484-75-5
       Studies
-126   Education of Exceptional and Handicapped Children                Maitreya Balsara          978-81-8457-712-9
-127   Education of Exceptional Children: Challenges and Strategies     Prem Prakash              978-81-8457-074-8
-128   Education of Handicapped Children: Problems and Solutions        Janardan Prasad           978-81-7391-153-3
-129   Education of Scheduled Castes in Jammu and Kashmir               Ismail Thamarasseri       978-81-948763-7-3
-130   Education of the Gifted and Talented Children                    B.D. Bhatt                978-81-85475-71-7
+126 Education of Exceptional and Handicapped Children Maitreya Balsara 978-81-8457-712-9
+127 Education of Exceptional Children: Challenges and Strategies Prem Prakash 978-81-8457-074-8
+128 Education of Handicapped Children: Problems and Solutions Janardan Prasad 978-81-7391-153-3
+129 Education of Scheduled Castes in Jammu and Kashmir Ismail Thamarasseri 978-81-948763-7-3
+130 Education of the Gifted and Talented Children B.D. Bhatt 978-81-85475-71-7
       Education of Visually Impaired Children with Additional
-131                                                                    Premavathy Vijayan        978-81-8457-041-0
+131 Premavathy Vijayan 978-81-8457-041-0
       Disabilities
-132   Educational Psychology                                           Shikha Pokhriyal          978-93-91450-59-5
-133   Educational Administration Under Municipal Corporations          P.V. Prasad               978-81-8457-243-8
-134   Educational Counselling Methods, Techniques and Services         K.K. Shrivastava          978-81-8457-457-9
-135   Educational Finance and the Planning Challenge                   Rajender Prasad Singh     978-81-7391-184-3
-136   Educational Guidance: Concepts, Elements and Dimensions          Shashi Prabha Sharma      978-81-8457-454-8
-137   Educational Guidance: Identifying Major Avenues and Arena        K.K. Shrivastava          978-81-8457-467-8
-138   Educational Guidance, Testing and Counselling Techniques         Yogendra K. Sharma        978-81-8457-465-4
-139   Educational Planning and Socio-Economic Equality                 Maitreya Balsara          978-81-7391-127-4
-140   Educational Priorities and Dalit Society                         V. Muralidharan           978-81-7391-182-7
+132 Educational Psychology Shikha Pokhriyal 978-93-91450-59-5
+133 Educational Administration Under Municipal Corporations P.V. Prasad 978-81-8457-243-8
+134 Educational Counselling Methods, Techniques and Services K.K. Shrivastava 978-81-8457-457-9
+135 Educational Finance and the Planning Challenge Rajender Prasad Singh 978-81-7391-184-3
+136 Educational Guidance: Concepts, Elements and Dimensions Shashi Prabha Sharma 978-81-8457-454-8
+137 Educational Guidance: Identifying Major Avenues and Arena K.K. Shrivastava 978-81-8457-467-8
+138 Educational Guidance, Testing and Counselling Techniques Yogendra K. Sharma 978-81-8457-465-4
+139 Educational Planning and Socio-Economic Equality Maitreya Balsara 978-81-7391-127-4
+140 Educational Priorities and Dalit Society V. Muralidharan 978-81-7391-182-7
                                                                                                        302
 ```
 
-
 ```text
-141   Educational Psychology and Child Development                      Suchitra Deshprabhu       978-81-7391-246-7
-142   Educational Psychology: Concepts and Theories                     Ram Pratap Sharma         978-81-8457-468-5
-143   Educational Reform and Planning Challenge                         Snehlata Ranganathan      978-81-7391-161-4
-144   Educational Status of Scheduled Caste: Attainments and Challenges D. Parimala               978-81-8457-693-1
-145   Educational Technology and Management                              Yogendra K. Sharma       978-81-7391-789-2
-146   Educational Technology: Concept and Technique                      B.D. Bhatt               978-81-85475-52-0
+141 Educational Psychology and Child Development Suchitra Deshprabhu 978-81-7391-246-7
+142 Educational Psychology: Concepts and Theories Ram Pratap Sharma 978-81-8457-468-5
+143 Educational Reform and Planning Challenge Snehlata Ranganathan 978-81-7391-161-4
+144 Educational Status of Scheduled Caste: Attainments and Challenges D. Parimala 978-81-8457-693-1
+145 Educational Technology and Management Yogendra K. Sharma 978-81-7391-789-2
+146 Educational Technology: Concept and Technique B.D. Bhatt 978-81-85475-52-0
       E-Learning Teaching Strategies and Teachers' Stress in Post Covid-
-147                                                                      D.K. Kundu               978-81-948763-6-6
+147 D.K. Kundu 978-81-948763-6-6
       19
-148   Elements and Components of Educational Psychology                  S.P. Sharma              978-81-8457-470-8
-149   Elements of Hearing Impairment                                     Kumar Dhiraj Sinha       978-81-8457-760-0
-150   Elements of Physical and Health Education                          B. Ramaswamy             978-81-8457-793-8
-151   Elementary Education: Experiences and Expectations                 S.N. Sharma              978-81-7391-088-X
-152   Elementary Educational Technology and Management                   Shashi Prabha Sharma     978-81-8457-678-8
-153   Elements of Educational Research                                   Yogendra K. Sharma       978-81-8457-261-2
-154   Emerging Trends in Inclusive Education [Revised Edition]           Kaushal Sharma           978-81-8457-853-9
-155   Emerging Trends in Teaching of Chemistry                           T.N. Ratho               978-81-7391-040-5
-156   Emerging Trends in Teaching of Physics                             T.N. Ratho               978-81-7391-041-3
-157   Emotional Intelligence of Visually Impaired                        Amruta Panda             978-81-8457-599-6
-158   English Language Learning                                          Shabreen Sultana Shaik   978-93-89484-56-4
-159   English Language Teaching: Approaches and Techniques               Suman Bhanot             978-81-8457-489-0
-160   Encyclopedia of Education System in Modern India                   B. Ramaswamy             978-81-8457-773-0
+148 Elements and Components of Educational Psychology S.P. Sharma 978-81-8457-470-8
+149 Elements of Hearing Impairment Kumar Dhiraj Sinha 978-81-8457-760-0
+150 Elements of Physical and Health Education B. Ramaswamy 978-81-8457-793-8
+151 Elementary Education: Experiences and Expectations S.N. Sharma 978-81-7391-088-X
+152 Elementary Educational Technology and Management Shashi Prabha Sharma 978-81-8457-678-8
+153 Elements of Educational Research Yogendra K. Sharma 978-81-8457-261-2
+154 Emerging Trends in Inclusive Education [Revised Edition] Kaushal Sharma 978-81-8457-853-9
+155 Emerging Trends in Teaching of Chemistry T.N. Ratho 978-81-7391-040-5
+156 Emerging Trends in Teaching of Physics T.N. Ratho 978-81-7391-041-3
+157 Emotional Intelligence of Visually Impaired Amruta Panda 978-81-8457-599-6
+158 English Language Learning Shabreen Sultana Shaik 978-93-89484-56-4
+159 English Language Teaching: Approaches and Techniques Suman Bhanot 978-81-8457-489-0
+160 Encyclopedia of Education System in Modern India B. Ramaswamy 978-81-8457-773-0
       Encyclopedia of Hearing Impairment, Speech Teaching and
-161                                                                      Anjum Mahdi              978-81-8457-775-4
+161 Anjum Mahdi 978-81-8457-775-4
       Communication
       Encyclopedia of Major Theoretical and Practical Aspect of
-162                                                                      B.D. Bhatt               978-81-8457-765-5
+162 B.D. Bhatt 978-81-8457-765-5
       Education
-163   Encyclopedia of Mental Retardation and Autism                      Anjum Mahdi              978-81-8457-776-1
-164   Encyclopedia of Research Methods and Techniques in Education      B. Ramaswamy              978-81-8457-774-7
+163 Encyclopedia of Mental Retardation and Autism Anjum Mahdi 978-81-8457-776-1
+164 Encyclopedia of Research Methods and Techniques in Education B. Ramaswamy 978-81-8457-774-7
 
       Ensuring Digital Equilibrium in Education: Tools, Techniques and
-165                                                                    Gigi Paul                  978-93-91450-04-5
+165 Gigi Paul 978-93-91450-04-5
       Practices
 
-166   Environmental Education: Principles, Concepts and Management      K.K. Shrivastava          978-81-7391-702-7
-167   Equality and Education: With Special Reference to Women           M.I. Khan                 978-81-85475-96-2
-168   Equity and Education in India: Policy, Issues and Challenges      D. Parimala               978-81-8457-185-1
-169   Essentials of Educational Evaluation                              Ismail Thamarasseri       978-81-8457-384-8
-170   Essentials of Guidance and Counselling: An Indian Perspective     Mohd. Abid Siddiqui       978-81-8457-854-6
+166 Environmental Education: Principles, Concepts and Management K.K. Shrivastava 978-81-7391-702-7
+167 Equality and Education: With Special Reference to Women M.I. Khan 978-81-85475-96-2
+168 Equity and Education in India: Policy, Issues and Challenges D. Parimala 978-81-8457-185-1
+169 Essentials of Educational Evaluation Ismail Thamarasseri 978-81-8457-384-8
+170 Essentials of Guidance and Counselling: An Indian Perspective Mohd. Abid Siddiqui 978-81-8457-854-6
 
       Exploited Children: A Comprehensive Blueprint for Child Labour
-171                                                                     M. Koteswara Rao          978-81-7391-342-0
+171 M. Koteswara Rao 978-81-7391-342-0
       Rehabilitation
-172   Family and Community                                              Shikha Pokhriyal          978-93-91450-51-9
-173   Family, Community and Hearing Impaired Child                      Anjum Mahdi               978-81-8457-762-4
-174   Family, Community and the Hearing Impaired Child                  S. Narayanaswamy          978-81-7391-797-3
-175   Foundations in Sociology of Education                             Yogendra K. Sharma        978-81-7391-369-2
-176   Foundations of Educational Guidance Services and Programmes       Yogendra K. Sharma        978-81-8457-455-5
+172 Family and Community Shikha Pokhriyal 978-93-91450-51-9
+173 Family, Community and Hearing Impaired Child Anjum Mahdi 978-81-8457-762-4
+174 Family, Community and the Hearing Impaired Child S. Narayanaswamy 978-81-7391-797-3
+175 Foundations in Sociology of Education Yogendra K. Sharma 978-81-7391-369-2
+176 Foundations of Educational Guidance Services and Programmes Yogendra K. Sharma 978-81-8457-455-5
       Foundations of Educational Technology, Evaluation and
-177                                                                     Y.K. Sharma               978-81-8457-463-0
+177 Y.K. Sharma 978-81-8457-463-0
       Assessment
-178   Foundations of Inclusive Education                                Ramesh Prasad Pathak      978-81-934480-0-7
-179   Foundations of Science Education                                  Poonam Srivastava         978-81-974682-0-9
+178 Foundations of Inclusive Education Ramesh Prasad Pathak 978-81-934480-0-7
+179 Foundations of Science Education Poonam Srivastava 978-81-974682-0-9
       From Blackboard to the Web: Integrating Technology and
-180                                                                     C. Naseema                978-81-7391-611-X
+180 C. Naseema 978-81-7391-611-X
       Education
-181   Fundamental Aspects of Educational Technology                     Yogendra K. Sharma        978-81-7391-525-3
-182   Fundamentals of Guidance and Counselling                          B. Ramaswamy              978-81-8457-791-4
+181 Fundamental Aspects of Educational Technology Yogendra K. Sharma 978-81-7391-525-3
+182 Fundamentals of Guidance and Counselling B. Ramaswamy 978-81-8457-791-4
       Fundamentals of Hearing, Hearing Impairment and Audiological
-183                                                                     R. Rangasayee             978-81-7391-804-X
+183 R. Rangasayee 978-81-7391-804-X
       Management
-184   Fundamentals of Mental Health Education                           Shashi Prabha Sharma      978-81-7391-716-7
-185   Fundamentals of Speech and Speech Teaching                        Geetha Mukundan           978-81-7391-871-6
-186   Futurology of Education: The Indian Context                       Satya Pal Ruhela (Ed.)    978-81-7391-339-0
+184 Fundamentals of Mental Health Education Shashi Prabha Sharma 978-81-7391-716-7
+185 Fundamentals of Speech and Speech Teaching Geetha Mukundan 978-81-7391-871-6
+186 Futurology of Education: The Indian Context Satya Pal Ruhela (Ed.) 978-81-7391-339-0
                                                                                                         303
 ```
 
-
 ```text
-187   Gender Bias in Girl Child Education                              S.K. Pant               978-81-7391-519-9
-188   Gender Education and Policy Issues in Himachal Pradesh           Kusum Azad              978-93-89484-88-5
-189   Gender Equality and Justice: Myth or Reality                     Ranjana Seth            978-93-89484-90-8
-190   Gender Equality: Various Dimensions                              Yogita Beri             978-93-89484-89-2
-191   Gender Issues and Social Dynamics                                Latika Menon            978-81-7391-168-1
-192   Gender Issues, Media Literacy and Development                    Manasvi Maheshwari      978-81-969411-7-8
-193   Gender, School and Society: Concepts, Issues and Options         Anjum Mahdi             978-81-8457-719-8
-194   Gender, School and Society: Theories and Practices               Anjum Mahdi             978-81-8457-720-4
-195   Giftedness in Action: Theory and Practice                        Krishna Maitra          978-81-7391-380-3
-196   Global Ageing: Care Concerns and Special Perspectives            Jamuna Duvvuru          978-81-8457-571-2
-197   Global Outlook on Education                                      Shobana Nelasco         978-81-8457-125-7
-198   Global Sourcebook on Information Technology                      Ved Prakash Gandhi      978-81-7391-494-X
+187 Gender Bias in Girl Child Education S.K. Pant 978-81-7391-519-9
+188 Gender Education and Policy Issues in Himachal Pradesh Kusum Azad 978-93-89484-88-5
+189 Gender Equality and Justice: Myth or Reality Ranjana Seth 978-93-89484-90-8
+190 Gender Equality: Various Dimensions Yogita Beri 978-93-89484-89-2
+191 Gender Issues and Social Dynamics Latika Menon 978-81-7391-168-1
+192 Gender Issues, Media Literacy and Development Manasvi Maheshwari 978-81-969411-7-8
+193 Gender, School and Society: Concepts, Issues and Options Anjum Mahdi 978-81-8457-719-8
+194 Gender, School and Society: Theories and Practices Anjum Mahdi 978-81-8457-720-4
+195 Giftedness in Action: Theory and Practice Krishna Maitra 978-81-7391-380-3
+196 Global Ageing: Care Concerns and Special Perspectives Jamuna Duvvuru 978-81-8457-571-2
+197 Global Outlook on Education Shobana Nelasco 978-81-8457-125-7
+198 Global Sourcebook on Information Technology Ved Prakash Gandhi 978-81-7391-494-X
 
       Guidebook on Educational Psychology Theory For
-199                                                               Shatrughan Singh             978-81-8457-344-2
+199 Shatrughan Singh 978-81-8457-344-2
       D.Ed.SE–(MR), D.Ed.SE–(VI) D.Ed.SE–(Deaf & Hard of Hearing)
 
-200   Guidelines for Children with Special Educational Needs            Snehlata Ranganathan   978-81-8457-603-0
+200 Guidelines for Children with Special Educational Needs Snehlata Ranganathan 978-81-8457-603-0
       Handbook for Teaching Physical Sciences: Methods and
-201                                                                     M.T.V. Nagaraju        978-81-8457-062-5
+201 M.T.V. Nagaraju 978-81-8457-062-5
       Techniques
-202   Handbook of Digital India: Initiative and Programme               B. Ramaswamy           978-81-8457-700-6
-203   Handbook of Gifted Education: Theories and Practices              Jyoti Sharma           978-93-89484-19-9
-204   Handbook of Intellectual and Developmental Disabilities           Prerna Purohit         978-81-963669-2-6
-205   Handbook of Learning Disability                                   Santhosh Vallikkat     978-81-8457-348-0
-206   Handbook of Reading and Learning Disability                       Suchitra Deshprabhu    978-81-8457-713-6
+202 Handbook of Digital India: Initiative and Programme B. Ramaswamy 978-81-8457-700-6
+203 Handbook of Gifted Education: Theories and Practices Jyoti Sharma 978-93-89484-19-9
+204 Handbook of Intellectual and Developmental Disabilities Prerna Purohit 978-81-963669-2-6
+205 Handbook of Learning Disability Santhosh Vallikkat 978-81-8457-348-0
+206 Handbook of Reading and Learning Disability Suchitra Deshprabhu 978-81-8457-713-6
       Handbook of Rights of Persons with Disabilities Act 2016 (A Brief
-207                                                                     Dolly Singh            978-93-89484-43-4
+207 Dolly Singh 978-93-89484-43-4
       Description of 21 Disabilities)
       Handbook of Special Education and Special Educational Needs
-208                                                                     Dolly Singh            978-81-8457-711-2
+208 Dolly Singh 978-81-8457-711-2
       (SEN)
-209   Handbook of Special and Inclusive Education                       Latika Menon           978-81-8457-710-5
-210   Handbook of Special Education                                     Dolly Singh            978-81-8457-100-4
-211   Handbook of Teaching and Learning                                 Santhosh Vallikkat     978-81-8457-346-6
-212   Handbook of Yoga Education and Training                           S.N. Pandey            978-81-8457-706-8
-213   Hearing Impairment and Audiological Management                    Anjum Mahdi            978-81-8457-758-7
+209 Handbook of Special and Inclusive Education Latika Menon 978-81-8457-710-5
+210 Handbook of Special Education Dolly Singh 978-81-8457-100-4
+211 Handbook of Teaching and Learning Santhosh Vallikkat 978-81-8457-346-6
+212 Handbook of Yoga Education and Training S.N. Pandey 978-81-8457-706-8
+213 Hearing Impairment and Audiological Management Anjum Mahdi 978-81-8457-758-7
       Hearing Impairment and Deafness: Symptoms, Types and
-214                                                                     Maitreya Balsara       978-81-8457-355-8
+214 Maitreya Balsara 978-81-8457-355-8
       Prevention Strategies
-215   Higher Education Beyond 2000: An Omni-Tech Approach               V.D. Madan             978-81-7391-464-8
-216   Higher Education in India: Challenges and Possibilities           D. Parimala            978-81-8457-745-7
-217   Higher Education in South Asia: Challenges and Possibilities      D. Parimala            978-93-89484-39-7
+215 Higher Education Beyond 2000: An Omni-Tech Approach V.D. Madan 978-81-7391-464-8
+216 Higher Education in India: Challenges and Possibilities D. Parimala 978-81-8457-745-7
+217 Higher Education in South Asia: Challenges and Possibilities D. Parimala 978-93-89484-39-7
       Higher Education System of New India: Highlighting PM's
-218                                                                     B. Ramaswamy           978-93-91450-08-3
+218 B. Ramaswamy 978-93-91450-08-3
       Initiatives & Promising Future Possibilities
-219   History and Problems of Education                                 Yogendra K. Sharma     978-81-7391-374-9
-220   History and Problems of Indian Education                          B.K. Nigam             978-81-85475-99-7
+219 History and Problems of Education Yogendra K. Sharma 978-81-7391-374-9
+220 History and Problems of Indian Education B.K. Nigam 978-81-85475-99-7
       History, Development and Contemporary Problems of Indian
-221                                                                     R.P. Pathak            978-81-7391-938-0
+221 R.P. Pathak 978-81-7391-938-0
       Education
-222   How Pupils Learn? Theory, Research and Practice                   P.K. Sudheesh Kumar    978-81-7391-805-8
-223   How to Deal and Teach Children with Special Needs                 P.N. Sharma            978-81-8457-834-8
-224   Human Development and Learning: A Teachers Handbook               Peeta Bobby Vardhan    978-81-948763-0-4
-225   Human Development and Psychology                                  Merry Barua            978-81-7391-868-6
-226   Human Growth and Development                                      Shikha Pokhriyal       978-93-91450-76-2
-227   Human Rights Education: Conceptual and Pedagogical Aspects       C. Naseema              978-81-7391-503-2
+222 How Pupils Learn? Theory, Research and Practice P.K. Sudheesh Kumar 978-81-7391-805-8
+223 How to Deal and Teach Children with Special Needs P.N. Sharma 978-81-8457-834-8
+224 Human Development and Learning: A Teachers Handbook Peeta Bobby Vardhan 978-81-948763-0-4
+225 Human Development and Psychology Merry Barua 978-81-7391-868-6
+226 Human Growth and Development Shikha Pokhriyal 978-93-91450-76-2
+227 Human Rights Education: Conceptual and Pedagogical Aspects C. Naseema 978-81-7391-503-2
 
       Humanizing the Education of Differently Abled Children:
-228                                                                    Seema Menon KP          978-93-89484-82-3
+228 Seema Menon KP 978-93-89484-82-3
       Problems and Prospects
-229   Inclusion and Teacher Training                                   Kaushal Sharma          978-93-93322-20-3
-230   Inclusion for Learning                                           Renu Malaviya           978-81-951998-7-7
-231   Inclusion: Issues and Perspectives                               Krishna Maitra          978-81-8457-030-4
-232   Inclusive and Integrated Approaches to Special Education         Latika Menon            978-81-8457-598-9
-233   Inclusive Education                                              Shikha Pokhriyal        978-93-91450-71-7
-234   Inclusive Education                                              Shikha Pokhriyal        978-93-91450-45-8
+229 Inclusion and Teacher Training Kaushal Sharma 978-93-93322-20-3
+230 Inclusion for Learning Renu Malaviya 978-81-951998-7-7
+231 Inclusion: Issues and Perspectives Krishna Maitra 978-81-8457-030-4
+232 Inclusive and Integrated Approaches to Special Education Latika Menon 978-81-8457-598-9
+233 Inclusive Education Shikha Pokhriyal 978-93-91450-71-7
+234 Inclusive Education Shikha Pokhriyal 978-93-91450-45-8
                                                                                                      304
 ```
 
-
 ```text
-235   Inclusive Education: A Holistic Approach to Diversity and Equity     Renuka A.K.                   978-81-972077-6-1
+235 Inclusive Education: A Holistic Approach to Diversity and Equity Renuka A.K. 978-81-972077-6-1
 
       Inclusive Education: Conceptual Framework, Approaches and
-236                                                                        Yogendra K. Sharma            978-81-8457-550-7
+236 Yogendra K. Sharma 978-81-8457-550-7
       Facilitators
       Inclusive Education: Embracing Diversity and Empowering
-237                                                                        Soumya V.S.                   978-81-972077-2-3
+237 Soumya V.S. 978-81-972077-2-3
       Communities
-238   Inclusive Education for Children with Disabilities                   Maitreya Balsara              978-81-8457-843-0
-239   Inclusive Education for Children with Disabilities                   Shikha Pokhriyal              978-93-91450-66-3
-240   Inclusive Education for Special Children                             Maitreya Balsara              978-81-8457-253-7
-241   Inclusive Education in India: An Overview                            Suchitra Deshprabhu           978-81-8457-608-5
-242   Inclusive Education: Needs, Practices and Prospects                  Bharti Sharma                 978-81-8457-286-5
-243   Inclusive Education: Perspectives, Practices and Progress in India   Arathi K K                    978-81-972077-1-6
-244   Inclusive Education: Planning and Management of Curriculum           Yogendra K. Sharma            978-81-8457-552-1
-245   Inclusive Education: Special Educational Needs (SEN) of Learners Yogendra K. Sharma                978-81-8457-551-4
-246   Independent Living and Sustainable Development of PWIDS              Hemant Singh Keshwal          978-81-8457-872-0
+238 Inclusive Education for Children with Disabilities Maitreya Balsara 978-81-8457-843-0
+239 Inclusive Education for Children with Disabilities Shikha Pokhriyal 978-93-91450-66-3
+240 Inclusive Education for Special Children Maitreya Balsara 978-81-8457-253-7
+241 Inclusive Education in India: An Overview Suchitra Deshprabhu 978-81-8457-608-5
+242 Inclusive Education: Needs, Practices and Prospects Bharti Sharma 978-81-8457-286-5
+243 Inclusive Education: Perspectives, Practices and Progress in India Arathi K K 978-81-972077-1-6
+244 Inclusive Education: Planning and Management of Curriculum Yogendra K. Sharma 978-81-8457-552-1
+245 Inclusive Education: Special Educational Needs (SEN) of Learners Yogendra K. Sharma 978-81-8457-551-4
+246 Independent Living and Sustainable Development of PWIDS Hemant Singh Keshwal 978-81-8457-872-0
       Indian Provisions Regarding Special Children and Disabled
-247                                                                        Latika Menon                  978-81-8457-612-2
+247 Latika Menon 978-81-8457-612-2
       Persons
-248   Indian Women Thinkers in the Contemporary Indian Society             Sujata Saha                   978-93-91450-11-3
-249   Information and Communication Technology in Education                Ismail Thamarasseri           978-81-8457-130-1
-250   Information Communication Technology for Teacher Education           Santhosh Vallikkad            978-81-8457-114-1
+248 Indian Women Thinkers in the Contemporary Indian Society Sujata Saha 978-93-91450-11-3
+249 Information and Communication Technology in Education Ismail Thamarasseri 978-81-8457-130-1
+250 Information Communication Technology for Teacher Education Santhosh Vallikkad 978-81-8457-114-1
 
       Instructional Learning Strategies and Cognitive Entry Behaviour:
-251                                                                        P.K. Sudheesh Kumar           978-81-7391-481-8
+251 P.K. Sudheesh Kumar 978-81-7391-481-8
       An Experimental Analysis
-252   Instructional Methods and Curriculum in Social Studies               K.K. Shrivastava              978-81-8457-475-3
-253   Instructional Technology: Ways to Improve Teaching Methods           Sanjay R. Jha                 978-81-8457-790-7
-254   Integrated and Inclusive Education                                   S.R. Mittal                   978-81-7391-869-4
+252 Instructional Methods and Curriculum in Social Studies K.K. Shrivastava 978-81-8457-475-3
+253 Instructional Technology: Ways to Improve Teaching Methods Sanjay R. Jha 978-81-8457-790-7
+254 Integrated and Inclusive Education S.R. Mittal 978-81-7391-869-4
       Integrated and Inclusive Education: Focus on Children with Low
-255                                                                        B. Ramaswamy                  978-81-8457-794-5
+255 B. Ramaswamy 978-81-8457-794-5
       Vision
 
-256   Intellectual and Developmental Disabilities: A Brief Description     D N Naresh                    978-93-91450-52-6
+256 Intellectual and Developmental Disabilities: A Brief Description D N Naresh 978-93-91450-52-6
       International Conference on Human Resource Development in the
-257                                                                        H.P.S. Ahluwalia              978-81-7391-826-0
+257 H.P.S. Ahluwalia 978-81-7391-826-0
       Area of Disability Rehabilitation
-258   Intervention and Teaching Strategies                                 Shikha Pokhriyal              978-93-91450-77-9
-259   Introduction of Adolescence Education in School Curriculum           B.S. Nagi                     978-81-7391-346-3
+258 Intervention and Teaching Strategies Shikha Pokhriyal 978-93-91450-77-9
+259 Introduction of Adolescence Education in School Curriculum B.S. Nagi 978-81-7391-346-3
       Introduction to Disabilities: According to latest syllabus B.Ed-
-260                                                                        Priyanka Yadav                978-81-972077-8-5
+260 Priyanka Yadav 978-81-972077-8-5
       M.Ed Integrated (SE)
-261   Introduction to Disabilities                                         Shikha Pokhriyal              978-93-91450-37-3
-262   Introduction to Disabilities                                         Shikha Pokhriyal              978-93-91450-60-1
-263   Introduction to Disability and Disorder Management                   Maitreya Balsara              978-81-8457-602-3
-264   Introduction to Disability: Basic Concepts and Issues                B. Ramaswamy                  978-81-8457-427-2
+261 Introduction to Disabilities Shikha Pokhriyal 978-93-91450-37-3
+262 Introduction to Disabilities Shikha Pokhriyal 978-93-91450-60-1
+263 Introduction to Disability and Disorder Management Maitreya Balsara 978-81-8457-602-3
+264 Introduction to Disability: Basic Concepts and Issues B. Ramaswamy 978-81-8457-427-2
                                                                            Madan M. Vasishta & Gayatri
-265   Introduction to Education of Deaf and Hard of Hearing Children                                     978-93-91450-19-9
+265 Introduction to Education of Deaf and Hard of Hearing Children 978-93-91450-19-9
                                                                            N. Ahuja
-266   Introduction to Educational Research                                 Ismail Thamarasseri           978-81-8457-105-9
-267   Introduction to Hearing Impairment                                   R. Rangasayee                 978-81-7391-799-X
-268   Introduction to Locomotor and Multiple Disabilities                  Shikha Pokhriyal              978-93-91450-72-4
-269   Introduction to Multiple and Locomotor Disability                    Sarala Ranganathan            978-81-937070-4-3
-270   Introduction to Neurodevelopmental Disabilities                      Shikha Pokhriyal              978-93-91450-78-6
-271   Introduction to Neuro Developmental Disabilities                     Alka Saxena                   978-93-91450-56-4
-272   Introduction to Rehabilitation Psychology                            Satyanarain Nai               978-81-972077-4-7
-273   Introduction to Sensory Disabilities                                 Shikha Pokhriyal              978-93-91450-73-1
-274   Introduction to Speech and Speech Teaching                           Prabhash Ranjan Dalai         978-81-8457-759-4
-275   Introduction to Therapeutics                                         Kumar Dhiraj Sinha            978-81-8457-749-5
-276   Issues and Concerns in Elementary Education                          Mohit Puri                    978-81-8457-404-3
+266 Introduction to Educational Research Ismail Thamarasseri 978-81-8457-105-9
+267 Introduction to Hearing Impairment R. Rangasayee 978-81-7391-799-X
+268 Introduction to Locomotor and Multiple Disabilities Shikha Pokhriyal 978-93-91450-72-4
+269 Introduction to Multiple and Locomotor Disability Sarala Ranganathan 978-81-937070-4-3
+270 Introduction to Neurodevelopmental Disabilities Shikha Pokhriyal 978-93-91450-78-6
+271 Introduction to Neuro Developmental Disabilities Alka Saxena 978-93-91450-56-4
+272 Introduction to Rehabilitation Psychology Satyanarain Nai 978-81-972077-4-7
+273 Introduction to Sensory Disabilities Shikha Pokhriyal 978-93-91450-73-1
+274 Introduction to Speech and Speech Teaching Prabhash Ranjan Dalai 978-81-8457-759-4
+275 Introduction to Therapeutics Kumar Dhiraj Sinha 978-81-8457-749-5
+276 Issues and Concerns in Elementary Education Mohit Puri 978-81-8457-404-3
       Issues of Information Communication Technology (ICT) in
-277                                                                        Shobana Nelasco               978-81-8457-118-9
+277 Shobana Nelasco 978-81-8457-118-9
       Education
                                                                                                                305
 ```
 
-
 ```text
-278   Jigsaw Process in Education: The Way for Joyful Self Learning    P.K. Sudheesh Kumar           978-81-7391-633-0
+278 Jigsaw Process in Education: The Way for Joyful Self Learning P.K. Sudheesh Kumar 978-81-7391-633-0
 
-279   Knowledge and Curriculum: Processes, Forms and Determinants      Anjum Mahdi                   978-81-8457-732-7
+279 Knowledge and Curriculum: Processes, Forms and Determinants Anjum Mahdi 978-81-8457-732-7
 
-280   Language Across the Curriculum: Approaches, Processes and Skills Priyanka Anjan Rao            978-81-8457-734-1
-281   Language and Communication                                       Asmita Huddar                 978-81-7391-798-1
-282   Language and Communication for Hearing Impairment                Prabhash Ranjan Dalai         978-81-8457-761-7
-283   Learning and Teaching: Theory and Practice                       Priyanka Anjan Rao            978-81-8457-728-0
-284   Learning Disabilities in Children: Issues and Options            Seema Menon K P               978-81-951998-2-2
+280 Language Across the Curriculum: Approaches, Processes and Skills Priyanka Anjan Rao 978-81-8457-734-1
+281 Language and Communication Asmita Huddar 978-81-7391-798-1
+282 Language and Communication for Hearing Impairment Prabhash Ranjan Dalai 978-81-8457-761-7
+283 Learning and Teaching: Theory and Practice Priyanka Anjan Rao 978-81-8457-728-0
+284 Learning Disabilities in Children: Issues and Options Seema Menon K P 978-81-951998-2-2
       Learning Disability: Diagnosis, Prognosis and Intervention for
-285                                                                    Khan Zeenat Muzaffar          978-81-8457-856-0
+285 Khan Zeenat Muzaffar 978-81-8457-856-0
       Inclusion
-286   Learning Disability: Identification and Assessment               B. Ramaswamy                  978-81-8457-433-3
+286 Learning Disability: Identification and Assessment B. Ramaswamy 978-81-8457-433-3
       Learning Resources and Assessment of Learning: Systems and
-287                                                                    Priyanka Anjan Rao            978-81-8457-730-3
+287 Priyanka Anjan Rao 978-81-8457-730-3
       Approaches
-288   Learning Teachers : Diversity, Inclusion & Ethics                Girish Choudhary              978-81-8457-757-0
-289   Learning, Teaching and Assessment                                Shikha Pokhriyal              978-93-91450-79-3
-290   Madrasa Education in India                                       Ramesh Prasad Pathak          978-81-951998-4-6
-291   Madrasa Education in India                                       S.M. Azizuddin Hussain        978-81-7391-741-8
-292   Magic in Education                                               G. Nagaraj                    978-81-8457-292-6
-293   Major Issues in Educational Research Design                      Y.K. Sharma                   978-81-8457-462-3
-294   Major Methods in Educational Research                            Ram Pratap Sharma             978-81-8457-458-6
-295   Major Trends in Inclusive Education: An Overview                 Mohit Puri                    978-81-8457-696-2
-296   Management and Evaluation of Distance Education                  B.K. Nigam                    978-81-7391-145-2
-297   Management of Groups with High Support Needs                     Shikha Pokhriyal              978-93-91450-36-6
-298   Management of Learning Disabilities: Approaches and Methods      Suchitra Deshprabhu           978-81-8457-847-8
+288 Learning Teachers: Diversity, Inclusion & Ethics Girish Choudhary 978-81-8457-757-0
+289 Learning, Teaching and Assessment Shikha Pokhriyal 978-93-91450-79-3
+290 Madrasa Education in India Ramesh Prasad Pathak 978-81-951998-4-6
+291 Madrasa Education in India S.M. Azizuddin Hussain 978-81-7391-741-8
+292 Magic in Education G. Nagaraj 978-81-8457-292-6
+293 Major Issues in Educational Research Design Y.K. Sharma 978-81-8457-462-3
+294 Major Methods in Educational Research Ram Pratap Sharma 978-81-8457-458-6
+295 Major Trends in Inclusive Education: An Overview Mohit Puri 978-81-8457-696-2
+296 Management and Evaluation of Distance Education B.K. Nigam 978-81-7391-145-2
+297 Management of Groups with High Support Needs Shikha Pokhriyal 978-93-91450-36-6
+298 Management of Learning Disabilities: Approaches and Methods Suchitra Deshprabhu 978-81-8457-847-8
       Managing Childhood Problems: Support Strategies and
-299                                                                    G. Narayana Reddy             978-81-7391-533-4
+299 G. Narayana Reddy 978-81-7391-533-4
       Interventions
-300   Measurement in Education and Psychology                          Prem Prakash                  978-81-8457-092-2
-301   Mental Deficiency, Disorders and Delinquency                     Shashi Prabha Sharma          978-81-8457-471-5
-302   Mental Disorder and Mental Health Policy: A Social Perspective   R.K. Upadhyaya                978-81-8457-179-0
-303   Mental Disorders and Mental Health Education                     Sarala Ranganathan            978-81-8457-714-3
-304   Mental Disorders: Types, Effects and Diagnosis                   Y.K. Sharma                   978-81-8457-472-2
-305   Mental Health Education and Psychotherapeutic Treatments         Yogendra K. Sharma            978-81-8457-473-9
-306   Mental Health Repercussions: Today and Beyond                    Shnaoli Chakraborty Acharya   978-93-91450-15-1
-307   Mental Retardation and Associated Problems                       Dolly Singh                   978-81-8457-437-1
+300 Measurement in Education and Psychology Prem Prakash 978-81-8457-092-2
+301 Mental Deficiency, Disorders and Delinquency Shashi Prabha Sharma 978-81-8457-471-5
+302 Mental Disorder and Mental Health Policy: A Social Perspective R.K. Upadhyaya 978-81-8457-179-0
+303 Mental Disorders and Mental Health Education Sarala Ranganathan 978-81-8457-714-3
+304 Mental Disorders: Types, Effects and Diagnosis Y.K. Sharma 978-81-8457-472-2
+305 Mental Health Education and Psychotherapeutic Treatments Yogendra K. Sharma 978-81-8457-473-9
+306 Mental Health Repercussions: Today and Beyond Shnaoli Chakraborty Acharya 978-93-91450-15-1
+307 Mental Retardation and Associated Problems Dolly Singh 978-81-8457-437-1
       Mental Retardation and Science of Kinesiology: Concepts and
-308                                                                    Anjum Mahdi                   978-81-8457-788-4
+308 Anjum Mahdi 978-81-8457-788-4
       Cures
-309   Mental Retardation: Causes, Symptoms and Prevention              Abhiram Kulshreshtha          978-81-8457-796-9
-310   Mental Retardation, Kinesiology and First Aid                    A.T. Thressia Kutty           978-81-7391-795-7
+309 Mental Retardation: Causes, Symptoms and Prevention Abhiram Kulshreshtha 978-81-8457-796-9
+310 Mental Retardation, Kinesiology and First Aid A.T. Thressia Kutty 978-81-7391-795-7
       Mentally Retarded and Intellectually Disabled: Diagnosis and
-311                                                                    V. Muralidharan               978-81-8457-619-1
+311 V. Muralidharan 978-81-8457-619-1
       Treatment
-312   Methodology and Techniques of Educational Research               Yogendra K. Sharma            978-81-8457-264-3
-313   Methodology and Techniques of Social Research                    Jaspal Singh                  978-81-7391-402-8
-314   Methodology of Educational Research                              Ramesh Prasad Pathak          978-81-934480-1-4
-315   Methods of Teaching and Evaluation in Social Studies             Ram Pratap Sharma             978-81-8457-476-0
+312 Methodology and Techniques of Educational Research Yogendra K. Sharma 978-81-8457-264-3
+313 Methodology and Techniques of Social Research Jaspal Singh 978-81-7391-402-8
+314 Methodology of Educational Research Ramesh Prasad Pathak 978-81-934480-1-4
+315 Methods of Teaching and Evaluation in Social Studies Ram Pratap Sharma 978-81-8457-476-0
       Methods of Teaching Children with Intellectual and
-316                                                                    Anjum Mahdi                   978-93-91450-28-1
+316 Anjum Mahdi 978-93-91450-28-1
       Developmental Disabilities
-317   Methods of Teaching in Elementary School                         Shikha Pokhriyal              978-93-91450-81-6
-318   Micro Teaching: Features, Procedures and Benefits                B. Ramaswamy                  978-81-8457-795-2
-319   Modern Concept of Technical Education                            S.N. Sharma                   978-81-7391-084-7
-320   Modern Indian Education: Planning and Development                B.D. Bhatt                    978-81-7391-090-1
-321   Modern Indian Education: Policies, Progress and Problems         C.P.S. Chauhan                978-81-7391-616-0
-322   Modern Issues in Education                                       Mohit Chakrabarti             978-81-7391-377-3
-323   Modern Media and Educational Practice                            Janardan Prasad               978-81-7391-311-0
-324   Modern Methods of Teaching: Concept and Techniques               B.D. Bhatt                    978-81-7391-092-8
+317 Methods of Teaching in Elementary School Shikha Pokhriyal 978-93-91450-81-6
+318 Micro Teaching: Features, Procedures and Benefits B. Ramaswamy 978-81-8457-795-2
+319 Modern Concept of Technical Education S.N. Sharma 978-81-7391-084-7
+320 Modern Indian Education: Planning and Development B.D. Bhatt 978-81-7391-090-1
+321 Modern Indian Education: Policies, Progress and Problems C.P.S. Chauhan 978-81-7391-616-0
+322 Modern Issues in Education Mohit Chakrabarti 978-81-7391-377-3
+323 Modern Media and Educational Practice Janardan Prasad 978-81-7391-311-0
+324 Modern Methods of Teaching: Concept and Techniques B.D. Bhatt 978-81-7391-092-8
                                                                                                            306
 ```
 
-
 ```text
-325   Modern Trends in Educational Psychology                            Suman Bhanot          978-81-8457-469-2
-326   Moral and Value Education: Principles and Practices                S.P. Sharma           978-81-8457-478-4
-327   Multiple Disability: A Practical Approach                          Priyadarshi Mishra    978-93-86556-40-0
-328   Navigating Education in the Digital Age: Insights and Innovation   Binitha P Chacko      978-81-969411-8-5
-329   New Dimensions in Child Education and Learning Processes           Dolly Singh           978-81-7391-292-0
-330   New Education Policy and Development Challenge                     Maitreya Balsara      978-81-7391-126-6
-331   New Frontiers in Education                                         Mohit Chakrabarti     978-81-8457-034-2
-332   Panorama of Indian Education                                       Janardan Prasad       978-81-8457-052-6
-333   Pedagogy of Clinical Psychology                                    Satyanarain Nai       978-81-974682-3-0
-334   Pedagogy of Peace and Value Education                              D.N. Naresh           978-81-969411-5-4
-335   Pedagogy of Social Science                                         Madhulika Sharma      978-81-939988-7-8
-336   Perspectives of Teaching and Learning                              R.P. Pathak           978-81-8457-846-1
-337   Phases of Educational Research: Models and Reports                 S.P. Sharma           978-81-8457-461-6
-338   Philosophical and Sociological Foundations of Education            S.N. Sharma           978-81-7391-086-3
-339   Philosophical and Sociological Foundations of Education            R.P. Pathak           978-81-8457-144-8
-340   Philosophical Foundations of Education                             K.K. Shrivastava      978-81-7391-539-3
-341   Philosophising Education                                           R.S. Pandey           978-81-85475-72-5
-342   Planning and Management of Special and Inclusive Education         B. Ramaswamy          978-81-8457-443-2
-343   Population Awareness and the Impact of Educational Interventions A.K. Bahuguna           978-81-7391-583-0
-344   Population Education: Concepts, Principles and Approaches          Yogendra K. Sharma    978-81-7391-723-X
-345   Population Education: Elements, Dimensions and Policy Planning     K.K. Shrivastava      978-81-8457-487-6
-346   Population Education in India: Problems and Prospects              Ram Pratap Sharma     978-81-8457-488-3
-347   PRAJNA : A Compendium in Disability Rehabilitation                 Priyadarshi Mishra    978-93-89484-17-5
-348   Practical Aspects in Teaching of Science                           Janardan Prasad       978-81-7391-308-0
-349   Principles and Practices of Teacher Education                      Janardan Prasad       978-81-7391-912-7
-350   Principles of Curriculum Construction                              B.D. Bhatt            978-81-85475-53-9
-351   Principles of Curriculum Reconstruction                            Maitreya Balsara      978-81-7391-310-2
-352   Principles of Educational and Vocational Guidance                  Yogendra K. Sharma    978-81-7391-710-8
-353   Principles of Guidance and Counselling                             K.K. Shrivastava      978-81-7391-538-5
+325 Modern Trends in Educational Psychology Suman Bhanot 978-81-8457-469-2
+326 Moral and Value Education: Principles and Practices S.P. Sharma 978-81-8457-478-4
+327 Multiple Disability: A Practical Approach Priyadarshi Mishra 978-93-86556-40-0
+328 Navigating Education in the Digital Age: Insights and Innovation Binitha P Chacko 978-81-969411-8-5
+329 New Dimensions in Child Education and Learning Processes Dolly Singh 978-81-7391-292-0
+330 New Education Policy and Development Challenge Maitreya Balsara 978-81-7391-126-6
+331 New Frontiers in Education Mohit Chakrabarti 978-81-8457-034-2
+332 Panorama of Indian Education Janardan Prasad 978-81-8457-052-6
+333 Pedagogy of Clinical Psychology Satyanarain Nai 978-81-974682-3-0
+334 Pedagogy of Peace and Value Education D.N. Naresh 978-81-969411-5-4
+335 Pedagogy of Social Science Madhulika Sharma 978-81-939988-7-8
+336 Perspectives of Teaching and Learning R.P. Pathak 978-81-8457-846-1
+337 Phases of Educational Research: Models and Reports S.P. Sharma 978-81-8457-461-6
+338 Philosophical and Sociological Foundations of Education S.N. Sharma 978-81-7391-086-3
+339 Philosophical and Sociological Foundations of Education R.P. Pathak 978-81-8457-144-8
+340 Philosophical Foundations of Education K.K. Shrivastava 978-81-7391-539-3
+341 Philosophising Education R.S. Pandey 978-81-85475-72-5
+342 Planning and Management of Special and Inclusive Education B. Ramaswamy 978-81-8457-443-2
+343 Population Awareness and the Impact of Educational Interventions A.K. Bahuguna 978-81-7391-583-0
+344 Population Education: Concepts, Principles and Approaches Yogendra K. Sharma 978-81-7391-723-X
+345 Population Education: Elements, Dimensions and Policy Planning K.K. Shrivastava 978-81-8457-487-6
+346 Population Education in India: Problems and Prospects Ram Pratap Sharma 978-81-8457-488-3
+347 PRAJNA: A Compendium in Disability Rehabilitation Priyadarshi Mishra 978-93-89484-17-5
+348 Practical Aspects in Teaching of Science Janardan Prasad 978-81-7391-308-0
+349 Principles and Practices of Teacher Education Janardan Prasad 978-81-7391-912-7
+350 Principles of Curriculum Construction B.D. Bhatt 978-81-85475-53-9
+351 Principles of Curriculum Reconstruction Maitreya Balsara 978-81-7391-310-2
+352 Principles of Educational and Vocational Guidance Yogendra K. Sharma 978-81-7391-710-8
+353 Principles of Guidance and Counselling K.K. Shrivastava 978-81-7391-538-5
       Principles of Management in Employment of Persons with Mental
-354                                                                      A.T. Thressia Kutty   978-81-7391-860-0
+354 A.T. Thressia Kutty 978-81-7391-860-0
       Retardation
-355   Principles of Vocational Training                                  A.T. Thressia Kutty   978-81-7391-792-2
-356   Problems of Tribal Education in India: Issues and Prospects        Midatala Rani         978-81-8457-120-2
-357   Promoting Creativity Through Art Education                         Susmita Lakhyani      978-81-939988-8-5
+355 Principles of Vocational Training A.T. Thressia Kutty 978-81-7391-792-2
+356 Problems of Tribal Education in India: Issues and Prospects Midatala Rani 978-81-8457-120-2
+357 Promoting Creativity Through Art Education Susmita Lakhyani 978-81-939988-8-5
       Psychological and Sociological Perspectives in Diversity and
-358                                                                      Sandeep Kumar         978-81-8457-841-6
+358 Sandeep Kumar 978-81-8457-841-6
       Inclusion: An Anthology for Researchers and Practitioners
-359   Psychological Foundations of Education                             Madhulika Sharma      978-81-8457-680-1
-360   Psychological Foundations of Education                             Ismail Thamarasseri   978-81-8457-061-8
-361   Psychological Foundations of Education                             Prem Prakash          978-81-7391-978-7
-362   Psychological Perspective on Education                             B. Ramaswamy          978-81-8457-784-6
-363   Psychological Philosophy of Education                              Yogendra K. Sharma    978-81-7391-760-4
-364   Psychology Applied to Vocational Training                          A.T. Thressia Kutty   978-81-7391-791-4
-365   Psychology of Interpersonal Understanding in Children              Rani Dhawan           978-81-7391-614-4
-366   Psycho-Social and Family Issues                                    Shikha Pokhriyal      978-93-91450-74-8
+359 Psychological Foundations of Education Madhulika Sharma 978-81-8457-680-1
+360 Psychological Foundations of Education Ismail Thamarasseri 978-81-8457-061-8
+361 Psychological Foundations of Education Prem Prakash 978-81-7391-978-7
+362 Psychological Perspective on Education B. Ramaswamy 978-81-8457-784-6
+363 Psychological Philosophy of Education Yogendra K. Sharma 978-81-7391-760-4
+364 Psychology Applied to Vocational Training A.T. Thressia Kutty 978-81-7391-791-4
+365 Psychology of Interpersonal Understanding in Children Rani Dhawan 978-81-7391-614-4
+366 Psycho-Social and Family Issues Shikha Pokhriyal 978-93-91450-74-8
       Psychosocial Perspectives in Education: Issues, Concerns and
-367                                                                      Sandeep Kumar         978-81-8457-840-9
+367 Sandeep Kumar 978-81-8457-840-9
       Possibilities
-368   Rabindranath Tagore: A Miscellany                                  Mohit Chakrabarti     978-81-7391-531-8
+368 Rabindranath Tagore: A Miscellany Mohit Chakrabarti 978-81-7391-531-8
       (Re)capturing the Conversation: A Book about Hearing Loss and
-369                                                                      Berth Danermark       978-81-8457-584-2
+369 Berth Danermark 978-81-8457-584-2
       Communication
-370   Reforming Disabilities in Special Education                        K. Rema Devi          978-93-89484-95-3
-371   Reframing the Learning                                             Kaushal Sharma        978-93-89484-37-3
-372   Research Methodology Across Disciplines                            Renu Malaviya         978-81-974682-7-8
-373   Research Methodology in Education                                  B. Ramaswamy          978-81-8457-770-9
-374   Research Methods in Education                                      B. Ramaswamy          978-81-8457-771-6
-
+370 Reforming Disabilities in Special Education K. Rema Devi 978-93-89484-95-3
+371 Reframing the Learning Kaushal Sharma 978-93-89484-37-3
+372 Research Methodology Across Disciplines Renu Malaviya 978-81-974682-7-8
+373 Research Methodology in Education B. Ramaswamy 978-81-8457-770-9
+374 Research Methods in Education B. Ramaswamy 978-81-8457-771-6
 
                                                                                                      307
 ```
 
-
 ```text
       Research Methods in Social Sciences: A Manual for Designing
-375                                                                     S.P. Singh               978-81-7391-483-4
+375 S.P. Singh 978-81-7391-483-4
       Questionnaires
-376   Right to Education: Implementation and Enforcement                Sanjay R. Jha            978-81-8457-782-2
-377   Role of Radio in Primary Education                                K. John Babu             978-81-8457-216-2
-378   Role of Teachers in Changing Context: Policy and Practice         D. Parimala              978-81-8457-374-9
-379   School Education and Socio-Economic Development                   Janardan Prasad          978-81-7391-790-6
+376 Right to Education: Implementation and Enforcement Sanjay R. Jha 978-81-8457-782-2
+377 Role of Radio in Primary Education K. John Babu 978-81-8457-216-2
+378 Role of Teachers in Changing Context: Policy and Practice D. Parimala 978-81-8457-374-9
+379 School Education and Socio-Economic Development Janardan Prasad 978-81-7391-790-6
       School Education in Bihar: Understanding of Discipline and
-380                                                                     Shobha Lal               978-93-91450-86-1
+380 Shobha Lal 978-93-91450-86-1
       Curriculum
       Science and Technology in Employment of Persons with Mental
-381                                                                     A.T. Thressia Kutty      978-81-7391-858-9
+381 A.T. Thressia Kutty 978-81-7391-858-9
       Retardation
-382   Sexual Integrity and Awareness                                    A. Thomas William        978-81-8457-285-8
+382 Sexual Integrity and Awareness A. Thomas William 978-81-8457-285-8
       Skill Development in India: An Overview of Initiatives and
-383                                                                     Abhishek Kumar           978-81-8457-567-5
+383 Abhishek Kumar 978-81-8457-567-5
       Schemes
-384   Social Theory and Educational Systems                             B.K. Nigam               978-81-7391-000-6
-385   Sociological Foundations of Education                             Hemlata Talesra          978-81-7391-451-6
-386   Sociological Foundations of Education                             Ajit Mondal              978-93-951998-9-1
-387   Sociological Philosophy of Education                              Yogendra K. Sharma       978-81-7391-528-8
-388   Sociological Research: Approaches, Techniques and Applications    Suchitra Deshprabhu      978-81-7391-331-5
-389   Sociology of Education                                            B.D. Bhatt               978-81-85475-68-7
-390   Sociology of Organisation: Strategy for Removing Poverty          Jaspal Singh             978-81-7391-837-6
-391   Sociology of Teaching and Curriculum                              V.K. Kaushik             978-81-7391-309-9
-392   Sourcebook of Educational Philosophy and Research                 Mohit Puri               978-81-8457-658-0
+384 Social Theory and Educational Systems B.K. Nigam 978-81-7391-000-6
+385 Sociological Foundations of Education Hemlata Talesra 978-81-7391-451-6
+386 Sociological Foundations of Education Ajit Mondal 978-93-951998-9-1
+387 Sociological Philosophy of Education Yogendra K. Sharma 978-81-7391-528-8
+388 Sociological Research: Approaches, Techniques and Applications Suchitra Deshprabhu 978-81-7391-331-5
+389 Sociology of Education B.D. Bhatt 978-81-85475-68-7
+390 Sociology of Organisation: Strategy for Removing Poverty Jaspal Singh 978-81-7391-837-6
+391 Sociology of Teaching and Curriculum V.K. Kaushik 978-81-7391-309-9
+392 Sourcebook of Educational Philosophy and Research Mohit Puri 978-81-8457-658-0
       Sourcebook of National Education Policy 2020: A Comprehensive
-393                                                                     B. Ramaswamy             978-93-89484-74-8
+393 B. Ramaswamy 978-93-89484-74-8
       Overview
-394   Sourcebook on Skill Development and Management                    B. Ramaswamy             978-81-8457-698-6
+394 Sourcebook on Skill Development and Management B. Ramaswamy 978-81-8457-698-6
       Special and Inclusive School Education: Development and
-395                                                                     Rajinder Kaur            978-81-8457-447-0
+395 Rajinder Kaur 978-81-8457-447-0
       Promotion
-396   Special Education: A Practical Approach for Teachers              James E. Ysseldyke       978-81-7391-285-8
-397   Special Education in Early Childhood: Trends and Approaches       Shivani Dharmarajan      978-81-8457-609-2
+396 Special Education: A Practical Approach for Teachers James E. Ysseldyke 978-81-7391-285-8
+397 Special Education in Early Childhood: Trends and Approaches Shivani Dharmarajan 978-81-8457-609-2
 
       Special Education Management for Persons with Disabilities and
-398                                                                     Shivani Dharmarajan      978-81-8457-614-6
+398 Shivani Dharmarajan 978-81-8457-614-6
       Disorders
       Special Educational Needs (SEN): Strategies, Guidelines and
-399                                                                     Dolly Singh              978-81-8457-240-7
+399 Dolly Singh 978-81-8457-240-7
       Initiatives
-400   Special Needs Education: Elements, Dimensions and Trends          Suchitra Deshprabhu      978-81-8457-214-8
-401   Sports Nutrition: The Scientific Facts                            Vaijayanthi V. Kanabur   978-81-7391-969-5
-402   Statistics and its Application in Social Science Research         S.K. Pant                978-93-89484-86-1
-403   Statistics in Educational Research                                R.P. Pathak              978-81-7391-968-8
-404   Status and Problems of Children with Disabilities                 M.P. Boraian             978-81-8457-340-4
-405   Status of Disability in India: Analysis and Protection Measures   Latika Menon             978-81-8457-868-3
-406   Summit of the Mind (All India Cross-Disability Convention)        H.P.S. Ahluwalia         978-81-7391-634-9
-407   Swami Vivekananda: Education of Love                              Mohit Chakrabarti        978-81-7391-822-8
-408   Swami Vivekananda: Philosophy of Goodness                         Mohit Chakrabarti        978-81-8457-541-5
-409   Swami Vivekananda: Vibrant Humanist                               Mohit Chakrabarti        978-81-7391-420-6
-410   Teacher Education: Modern Trends                                  Mohit Chakrabarti        978-81-7391-258-0
-411   Teacher Education: Principles, Theories and Practices             Shashi Prabha Sharma     978-81-7391-540-7
-412   Teacher Training: A Reflective Perspective                        Amarjit Singh            978-81-7391-372-2
-413   Teaching Aids in Mathematics                                      Roohi Fatima             978-81-8457-026-7
-414   Teaching Approaches and Strategies                                Shikha Pokhriyal         978-93-91450-29-8
-415   Teaching Approaches and Strategies                                D.N. Naresh              978-93-91450-12-0
-416   Teaching English: Applications and Lesson Plans                   S.P. Sharma              978-81-8457-490-6
-417   Teaching Learning and Evaluation in Higher Education              Sanjeev Kumar            978-81-8457-864-5
-418   Teaching Learning and the Virtual World                           Amrita Katyayni          978-93-91450-02-1
-419   Teaching Learning Material and Aids for Special Children          Anjum Mahdi              978-81-8457-787-7
+400 Special Needs Education: Elements, Dimensions and Trends Suchitra Deshprabhu 978-81-8457-214-8
+401 Sports Nutrition: The Scientific Facts Vaijayanthi V. Kanabur 978-81-7391-969-5
+402 Statistics and its Application in Social Science Research S.K. Pant 978-93-89484-86-1
+403 Statistics in Educational Research R.P. Pathak 978-81-7391-968-8
+404 Status and Problems of Children with Disabilities M.P. Boraian 978-81-8457-340-4
+405 Status of Disability in India: Analysis and Protection Measures Latika Menon 978-81-8457-868-3
+406 Summit of the Mind (All India Cross-Disability Convention) H.P.S. Ahluwalia 978-81-7391-634-9
+407 Swami Vivekananda: Education of Love Mohit Chakrabarti 978-81-7391-822-8
+408 Swami Vivekananda: Philosophy of Goodness Mohit Chakrabarti 978-81-8457-541-5
+409 Swami Vivekananda: Vibrant Humanist Mohit Chakrabarti 978-81-7391-420-6
+410 Teacher Education: Modern Trends Mohit Chakrabarti 978-81-7391-258-0
+411 Teacher Education: Principles, Theories and Practices Shashi Prabha Sharma 978-81-7391-540-7
+412 Teacher Training: A Reflective Perspective Amarjit Singh 978-81-7391-372-2
+413 Teaching Aids in Mathematics Roohi Fatima 978-81-8457-026-7
+414 Teaching Approaches and Strategies Shikha Pokhriyal 978-93-91450-29-8
+415 Teaching Approaches and Strategies D.N. Naresh 978-93-91450-12-0
+416 Teaching English: Applications and Lesson Plans S.P. Sharma 978-81-8457-490-6
+417 Teaching Learning and Evaluation in Higher Education Sanjeev Kumar 978-81-8457-864-5
+418 Teaching Learning and the Virtual World Amrita Katyayni 978-93-91450-02-1
+419 Teaching Learning Material and Aids for Special Children Anjum Mahdi 978-81-8457-787-7
       Teaching of Commerce: Principles, Theories, Methods and
-420                                                                     Yogendra K. Sharma       978-81-8457-255-1
+420 Yogendra K. Sharma 978-81-8457-255-1
       Techniques
                                                                                                        308
 ```
 
-
 ```text
-421   Teaching of Functional Academics                                   Merry Barua            978-81-7391-980-0
-422   Teaching of History: The Paedo-Centric Approach                    S.P. Pathak            978-81-7391-608-X
-423   Teaching of Physical Science: Methods and Techniques               Y.K. Sharma            978-81-7391-606-3
-424   Teaching of Social Science for the 21st Century                    Ismail Thamarasseri    978-81-8457-397-8
-425   Teaching Skills: An Innovative Approach in Teaching Skills         Khan Zeenat Muzaffar   978-81-8457-832-4
-426   Teaching of Social Studies: Principles, Approaches and Practices   Shashi Prabha Sharma   978-81-8457-260-5
-427   Teaching Pre-Vocational, Social and Recreational Skills            A.T. Thressia Kutty    978-81-7391-991-6
-428   Teaching Social Studies: Concepts and Applications                 Madhulika Sharma       978-81-8457-474-6
-429   Teaching Strategies and Material Development                       P. Jayachandran        978-81-7391-984-8
-430   Techniques of Educational Research, Data Collection and Analysis S.P. Sharma              978-81-8457-460-9
-431   Technology and Disability                                          Shikha Pokhriyal       978-93-91450-80-9
-432   Technology for Inclusion of Persons with Disabilities              Hemlata                978-81-8457-557-6
-433   Technology for the Blind: Concept and Context                      J.P. Singh             978-81-7391-576-8
-434   Textbook of Educational Philosophy                                 Ram Nath Sharma        978-81-7391-356-0
-435   Textbook of Educational Psychology                                 Yogendra K. Sharma     978-81-7391-696-9
-436   The Doctrines of the Great Educators                               Robert R. Rusk         978-81-7391-355-2
-437   The Doctrines of the Great Indian Educators                        Yogendra K. Sharma     978-81-7391-505-9
+421 Teaching of Functional Academics Merry Barua 978-81-7391-980-0
+422 Teaching of History: The Paedo-Centric Approach S.P. Pathak 978-81-7391-608-X
+423 Teaching of Physical Science: Methods and Techniques Y.K. Sharma 978-81-7391-606-3
+424 Teaching of Social Science for the 21st Century Ismail Thamarasseri 978-81-8457-397-8
+425 Teaching Skills: An Innovative Approach in Teaching Skills Khan Zeenat Muzaffar 978-81-8457-832-4
+426 Teaching of Social Studies: Principles, Approaches and Practices Shashi Prabha Sharma 978-81-8457-260-5
+427 Teaching Pre-Vocational, Social and Recreational Skills A.T. Thressia Kutty 978-81-7391-991-6
+428 Teaching Social Studies: Concepts and Applications Madhulika Sharma 978-81-8457-474-6
+429 Teaching Strategies and Material Development P. Jayachandran 978-81-7391-984-8
+430 Techniques of Educational Research, Data Collection and Analysis S.P. Sharma 978-81-8457-460-9
+431 Technology and Disability Shikha Pokhriyal 978-93-91450-80-9
+432 Technology for Inclusion of Persons with Disabilities Hemlata 978-81-8457-557-6
+433 Technology for the Blind: Concept and Context J.P. Singh 978-81-7391-576-8
+434 Textbook of Educational Philosophy Ram Nath Sharma 978-81-7391-356-0
+435 Textbook of Educational Psychology Yogendra K. Sharma 978-81-7391-696-9
+436 The Doctrines of the Great Educators Robert R. Rusk 978-81-7391-355-2
+437 The Doctrines of the Great Indian Educators Yogendra K. Sharma 978-81-7391-505-9
       The Doctrines of the Great Western Educators: From Plato to
-438                                                                      Yogendra K. Sharma     978-81-7391-504-0
+438 Yogendra K. Sharma 978-81-7391-504-0
       Bertrand Russell
-439   The Educational Thinkers of East and West                          Ramesh Prasad Pathak   978-81-934480-2-1
-440   The Management of Teaching Skills                                  Ramesh Prasad Pathak   978-81-972077-0-9
-441   Theoretical and Practical Aspects of Personality Development       Prem Prakash           978-81-8457-301-5
-442   Therapeutics                                                       Shikha Pokhriyal       978-93-91450-44-1
-443   Therapeutics                                                       Merry Barua            978-81-8457-182-0
-444   Therapeutics and Interventions in A S D-I                          Shikha Pokhriyal       978-93-91450-61-8
-445   Therapeutics and Interventions in A S D-II                         Shikha Pokhriyal       978-93-91450-67-0
-446   Thoughts on Education                                              S. Sabu                978-81-8457-183-7
-447   Tools and Techniques of Clinical Psychology                        Maitreya Balsara       978-81-8457-613-9
-448   Tourism Education: Principles, Theories and Practices              S.P. Sharma            978-81-7391-656-X
-449   Towards Better Practices in Distance Education                     M.V. Lakshmi Reddy     978-81-7391-445-1
-450   Trends and Development in Social Science Education                 Ismail Thamarasseri    978-81-8457-396-1
-451   Trends and Issues in Indian Education                              Ismail Thamarasseri    978-93-89484-52-6
-452   Understanding Disability: An Interdisciplinary Approach            Radhey Shyam           978-81-969411-6-1
+439 The Educational Thinkers of East and West Ramesh Prasad Pathak 978-81-934480-2-1
+440 The Management of Teaching Skills Ramesh Prasad Pathak 978-81-972077-0-9
+441 Theoretical and Practical Aspects of Personality Development Prem Prakash 978-81-8457-301-5
+442 Therapeutics Shikha Pokhriyal 978-93-91450-44-1
+443 Therapeutics Merry Barua 978-81-8457-182-0
+444 Therapeutics and Interventions in A S D-I Shikha Pokhriyal 978-93-91450-61-8
+445 Therapeutics and Interventions in A S D-II Shikha Pokhriyal 978-93-91450-67-0
+446 Thoughts on Education S. Sabu 978-81-8457-183-7
+447 Tools and Techniques of Clinical Psychology Maitreya Balsara 978-81-8457-613-9
+448 Tourism Education: Principles, Theories and Practices S.P. Sharma 978-81-7391-656-X
+449 Towards Better Practices in Distance Education M.V. Lakshmi Reddy 978-81-7391-445-1
+450 Trends and Development in Social Science Education Ismail Thamarasseri 978-81-8457-396-1
+451 Trends and Issues in Indian Education Ismail Thamarasseri 978-93-89484-52-6
+452 Understanding Disability: An Interdisciplinary Approach Radhey Shyam 978-81-969411-6-1
       Understanding the Learners: Psychological and Educational
-453                                                                      Abhiram Kulshreshtha   978-81-8457-731-0
+453 Abhiram Kulshreshtha 978-81-8457-731-0
       Aspects
-454   Universalization in Education in India                             Arun Khurana           978-81-8457-792-1
+454 Universalization in Education in India Arun Khurana 978-81-8457-792-1
       Utilization and Maintenance of Teaching-Learning Materials
-455                                                                      P. Jayachandran        978-81-7391-983-1
+455 P. Jayachandran 978-81-7391-983-1
       (TLM)
-456   Value Education: Changing Perspectives                             Mohit Chakrabarti      978-81-7391-191-6
-457   Value Education and Professional Ethics                            Ram Pratap Sharma      978-81-8457-267-4
-458   Vision of Raja Rammohun Roy                                        Reeta Bagchi           978-81-7391-658-6
+456 Value Education: Changing Perspectives Mohit Chakrabarti 978-81-7391-191-6
+457 Value Education and Professional Ethics Ram Pratap Sharma 978-81-8457-267-4
+458 Vision of Raja Rammohun Roy Reeta Bagchi 978-81-7391-658-6
       Visual Impairment and Blindness: Global and National
-459                                                                      Snehlata Ranganathan   978-81-8457-350-3
+459 Snehlata Ranganathan 978-81-8457-350-3
       Perspectives
-460   Visual Impairment: Our Concerns                                    Sudeep Kumar Dubey     978-93-91450-07-6
-461   Visually Impaired Children with Additional Disabilities            Anjum Mahdi            978-81-8457-755-6
-462   Visually Impaired Learners at the Elementary Level                 Sohini Ghosh           978-93-89484-79-3
-463   Vocational Educational Guidance and Carrier Counselling            Madhulika Sharma       978-81-8457-466-1
-464   Women Achievers in Science                                         Ahrar Husain           978-81-8457-207-0
+460 Visual Impairment: Our Concerns Sudeep Kumar Dubey 978-93-91450-07-6
+461 Visually Impaired Children with Additional Disabilities Anjum Mahdi 978-81-8457-755-6
+462 Visually Impaired Learners at the Elementary Level Sohini Ghosh 978-93-89484-79-3
+463 Vocational Educational Guidance and Carrier Counselling Madhulika Sharma 978-81-8457-466-1
+464 Women Achievers in Science Ahrar Husain 978-81-8457-207-0
       Women and Education: A Journey towards their Development
-465                                                                      Andrey Shastri         978-93-89484-77-9
+465 Andrey Shastri 978-93-89484-77-9
       (1880-1947)
-466   Women Education and Development: A New Perspective                 Janardan Prasad        978-81-7391-089-8
-467   Women Education and Gender Justice                                 Janardan Prasad        978-81-7391-873-2
-468   Women Education and Social Development                             Meenu Agrawal          978-81-8457-652-8
-469   Women's Education and Social Development                           B.D. Bhatt             978-81-85475-54-7
-
+466 Women Education and Development: A New Perspective Janardan Prasad 978-81-7391-089-8
+467 Women Education and Gender Justice Janardan Prasad 978-81-7391-873-2
+468 Women Education and Social Development Meenu Agrawal 978-81-8457-652-8
+469 Women's Education and Social Development B.D. Bhatt 978-81-85475-54-7
 
                                                                                                       309
 ```
 
-
 ```text
       World’s Greatest Educational Thinkers, Philosophers and
-470                                                                        Santhosh Vallikkat            978-81-8457-352-7
+470 Santhosh Vallikkat 978-81-8457-352-7
       Educationists
-471   Yoga Education: An Indian Perspective                                B. Ramaswamy                  978-81-8457-783-9
-472   Yoga Education and Spiritual Journalism                              Ajay Bhardwaj                 978-81-8457-869-0
-473   Educational Research                                                 Khan, Mohd. Sharif.           8170243734
-474   Advanced Educational Psychology                                      Chauhan , S S.                978-8125919070
-475   Educational psychology                                               Pruthi R K .                  8171417671
-476   Advanced educational psychology                                      Tara Chand & Ravi Prakash     8173911983
-477   Education in the Emerging Indian Society                             Thamarasseri , Ismail.        978-8184570427
-478   Textbook of Educational Psychology                                   Sharma, Yogendra K.           978-8173916960
-479   Shiksha manuvidyan                                                   Mathur , S S                  8174571035
-480   School effectiveness                                                 Pandya, Shefali R,            978-8131310021
+471 Yoga Education: An Indian Perspective B. Ramaswamy 978-81-8457-783-9
+472 Yoga Education and Spiritual Journalism Ajay Bhardwaj 978-81-8457-869-0
+473 Educational Research Khan, Mohd. Sharif. 8170243734
+474 Advanced Educational Psychology Chauhan, S S. 978-8125919070
+475 Educational psychology Pruthi R K. 8171417671
+476 Advanced educational psychology Tara Chand & Ravi Prakash 8173911983
+477 Education in the Emerging Indian Society Thamarasseri, Ismail. 978-8184570427
+478 Textbook of Educational Psychology Sharma, Yogendra K. 978-8173916960
+479 Shiksha manuvidyan Mathur, S S 8174571035
+480 School effectiveness Pandya, Shefali R, 978-8131310021
       Teacher Education: Its Concept, Knowledge Base and Reflective
-481                                                                        Garg, Indu.                   978-9331323774
+481 Garg, Indu. 978-9331323774
       Practices
-482   Advanced Educational Psychology.                                     Mangal, S. K.                 978-8120320383
-483   Educational research                                                 Mishra R C                    978-8176488594
+482 Advanced Educational Psychology. Mangal, S. K. 978-8120320383
+483 Educational research Mishra R C 978-8176488594
                                                                            Verma Gajendra K & Mallick
-484   Researching education : perspectives and techniques                                                978-0750705318
-                                                                           Kanka .
-485   Psychological Foundations of Education                               Sharma, Madhulika.            978-8184576801
-486   Advanced Educational Psychology                                      Tara Chand. & Ravi Prakash.   978-8173911989
+484 Researching education: perspectives and techniques 978-0750705318
+                                                                           Kanka.
+485 Psychological Foundations of Education Sharma, Madhulika. 978-8184576801
+486 Advanced Educational Psychology Tara Chand. & Ravi Prakash. 978-8173911989
 
       Curriculum and Teaching Strategies for Children with Intellectual
-487                                                                        Ravinder Saini                978-8197468254
+487 Ravinder Saini 978-8197468254
       Disability (Curriculum Designing,Development and Adaptation)
-488   Deaf Culture, History, Identity and Sign Language                    Sandeep Sharma                978-9348491053
-489   Deaf, Deafness and Communication Options                             Sandeep Sharma                978-9348491183
-490   Early Childhood Care and Education                                   Priyanka Yadav                978-8197907456
-491   Educational Management Principles, Practices and Perspectives        Priyanka Yadav                978-8197907425
-492   Educational Outlook on Indian Knowledge System (IKS)                 Renu Malaviya                 978-9348491886
-493   History of Education and Culture                                     Parimal Sarkar                978-8197468247
-494   Human Growth and Development                                         Priyanka Yadav                978-8197907487
+488 Deaf Culture, History, Identity and Sign Language Sandeep Sharma 978-9348491053
+489 Deaf, Deafness and Communication Options Sandeep Sharma 978-9348491183
+490 Early Childhood Care and Education Priyanka Yadav 978-8197907456
+491 Educational Management Principles, Practices and Perspectives Priyanka Yadav 978-8197907425
+492 Educational Outlook on Indian Knowledge System (IKS) Renu Malaviya 978-9348491886
+493 History of Education and Culture Parimal Sarkar 978-8197468247
+494 Human Growth and Development Priyanka Yadav 978-8197907487
       Identification, Assessment and Needs of Children with Intellectual
-495                                                                        Abhra Mukhopadhyay            978-8197907463
+495 Abhra Mukhopadhyay 978-8197907463
       Disability
       Inclusive Education: Addressing Learning Disabilities with
-496                                                                        Mary Diana Paul.C             978-8197468223
+496 Mary Diana Paul.C 978-8197468223
       Effective Strategies and Assistive Technologies
-497   Indian Sign Language Linguistics                                     Sandeep Sharma                978-8197907418
-498   Innovations in Inclusive Education                                   Big Antony                    978-8197468261
-499   Innovative Pedagogies in the National Education Policy NEP 2020 Neha Sharma                        978-8197907494
-500   Introduction to Education of Students with Disabilities              Priyanka Yadav                978-9348491626
-501   Life Skills Across Life Spanin Special Education                     Priyanka Yadav                978-9348491619
-502   Methodology and Techniques of Social Research                        Jaspal Singh                  978-8173914028
-503   Psychological Sociological Foundations of Education                  S. N. Sharma                  978-8173910863
-504   Sign language Interpreting Principles Practices and Ethics           Sandeep Sharma                978-8197907449
-505   Statistics in Educational Research                                   R.P. Pathak                   978-8173919688
-506   Teaching Sign Language to Special Children                           Satyanarain Nai               978-8197468292
+497 Indian Sign Language Linguistics Sandeep Sharma 978-8197907418
+498 Innovations in Inclusive Education Big Antony 978-8197468261
+499 Innovative Pedagogies in the National Education Policy NEP 2020 Neha Sharma 978-8197907494
+500 Introduction to Education of Students with Disabilities Priyanka Yadav 978-9348491626
+501 Life Skills Across Life Spanin Special Education Priyanka Yadav 978-9348491619
+502 Methodology and Techniques of Social Research Jaspal Singh 978-8173914028
+503 Psychological Sociological Foundations of Education S. N. Sharma 978-8173910863
+504 Sign language Interpreting Principles Practices and Ethics Sandeep Sharma 978-8197907449
+505 Statistics in Educational Research R.P. Pathak 978-8173919688
+506 Teaching Sign Language to Special Children Satyanarain Nai 978-8197468292
       Therapeutics and Assistive Devices for Persons with Intellectual
-507                                                                        Vinod Kumar                   978-9348491800
+507 Vinod Kumar 978-9348491800
       Disability
-508   श्रवण बधितो के लिए भाषा और सम्प्रेषण                                 राकेश कुमार                   978-9393322609
-509   श्रवण बाधित बच्चो की लशक्षा                                          कल्पना पाण्डेय                978-9393322920
-510   दिवयाांगता का पररचय                                                  प्ररयांका यािव                978-9393322456
-511   लशक्षा और प्रवशेष लशक्षा में प्रवकास                                 अविेश यािव                    978-9393322937
-512   लशक्षा में नाटक और किा                                               रवीण कुमार जाट                978-9393322746
-513   लशक्षा लसधिाांत                                                      रमेश रसाि पाठक                978-8184575477
-514   लशक्षा में अनसु ि
-                      ां ान एवां साांख्ययकी                                आर. पी. पाठक                  978-8184573930
-
-
+508 श्रवण बधितो के लिए भाषा और सम्प्रेषण राकेश कुमार 978-9393322609
+509 श्रवण बाधित बच्चो की लशक्षा कल्पना पाण्डेय 978-9393322920
+510 दिवयाांगता का पररचय प्ररयांका यािव 978-9393322456
+511 लशक्षा और प्रवशेष लशक्षा में प्रवकास अविेश यािव 978-9393322937
+512 लशक्षा में नाटक और किा रवीण कुमार जाट 978-9393322746
+513 लशक्षा लसधिाांत रमेश रसाि पाठक 978-8184575477
+514 लशक्षा में अनसु ि
+                      ां ान एवां साांख्ययकी आर. पी. पाठक 978-8184573930
 
                                                                                                                310
 ```
 
-
 # Part 4: Intellectual Disability (ID)
 
-
 ## ID · C1 - Identification of Disability and Assessment of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 120–123*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 120–123*
 
 Identification of Disability and Assessment of Needs
 
-Course code: C1 (ID)   Credits: 02   Hours: 60
+Course code: C1 (ID) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -7537,7 +7321,6 @@ disability.
 certification, assessment for programming.
 - 2.2 Areas and of Assessment - Medical, Psychological, Educational, Behavioural &
 Ecological
-
 
 - 2.3 Methods of Assessment – e.g. Observation, Interview and Rating Scale
 
@@ -7586,7 +7369,6 @@ Implications of assessment outcomes for Community living
 
 - 5.1 Significance of psychosocial needs and its assessment in family
 
-
 - 5.2 Assessment of parental needs and its implication in planning Individualised
 programmes
 - 5.3 Assessment of siblings and extended family members and its implication in
@@ -7623,7 +7405,7 @@ on disability/. New Delhi: Jaypee Brothers Medical publishers.
 Profiling Individual Differences. New York: Routledge
 - Jayachandran, P & Vimala, V (1990) Madras developmental Programming
 systems, Madras: Vijay Human Services.
-- Kaufman, A.S and Kaufman, N.L (Eds) . (2016). Essentials of Intellectual
+- Kaufman, A.S and Kaufman, N.L (Eds). (2016). Essentials of Intellectual
 Disability Assessment and Identification, Boston: Wiley.
 - King-Sears, H.E. (1994). Curriculum Based Assessment in Special Education
 Singular publishing Group, San Diego.
@@ -7633,7 +7415,6 @@ from www.niepid.nic.in/list.php
 - Myreddi, V., & Narayan, J. (2004). FACP – PMR, NIMH, Secunderabad.
 - Narayan, J. (2003) Grade Level Assessment Device for Children with Learning
 Problems in Regular Schools, NIMH, Secunderabad
-
 
 - Narayan, J., Myreddi, V. Rao, S. (2002). Functional Assessment checklist for
 programming, NIMH: Secunderabad
@@ -7660,13 +7441,12 @@ htm
 https://ezaccess.libraries.psu.edu/login?url=https://ebookcentral.proquest.com/lib/
 pensu/detail.action?docID=7088548
 
-
 ## ID · C2 - Curriculum Designing, Adaptation and Evaluation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 124–127*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 124–127*
 
 Curriculum Designing, Adaptation and Evaluation
 
-Course code: C2 (ID)   Credits: 02   Hours 60
+Course code: C2 (ID) Credits: 02 Hours 60
 
 #### Introduction
 
@@ -7709,7 +7489,6 @@ Personal, Cognitive and Communication areas
 - 2.4 Sensitization of family, involvement in foundational and preparatory stages
 - 2.5 Implication for Intervention at ECCE and Preparatory stages, transition,
 documentation, record maintenance and report writing
-
 
 #### Unit 3: Curriculum at Middle and Secondary stages of schooling
 
@@ -7763,7 +7542,6 @@ Preparation of assessment plan and multidimensional holistic reporting
 - Develop a plan for Horizontal transition: special/alternative learning centres to regular
 schooling and vice versa (options may be given to select learning settings).
 
-
 - Incorporate Movement/Dance/Yoga/Sports skills/Arts and Crafts activity (options may
 be given to select activities), conduct in special/inclusive setting and submit report of
 your observations.
@@ -7808,7 +7586,6 @@ Educational Research and Training, New Delhi.
 - https://ncert.nic.in/pdf/publication/otherpublications/tilops101.pdf
 - NCERT (2019). Learning Outcomes at the Secondary Stage. National Council of
 
-
 Educational Research and Training, New Delhi.
 - https://ncert.nic.in/pdf/publication/otherpublications/learning_outcomes.pdf
 - NCERT (2022). National Curriculum Framework for Foundational Stage 2022.
@@ -7830,13 +7607,12 @@ m e n t a l l y retarded children A manual for teachers. NIMH, Secunderabad.
 - Subba Rao, T.A. (1992). Manual on Developing Communication Skills in
 Mentally Retarded Persons, NIMH, Secunderabad.
 
-
 ## ID · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 128–131*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 128–131*
 
 Intervention and Teaching Strategies
 
-Course Code: C3 (ID)   Credits: 2   Hours: 60
+Course Code: C3 (ID) Credits: 2 Hours: 60
 
 #### Introduction:
 
@@ -7881,13 +7657,12 @@ associated conditions
 - 2.4 IFSP – Planning and writing
 - 2.5 Application of IEP for Inclusion
 
-
 #### Unit 3: Teaching Strategies and TLM
 
 - 3.1 Stages of Learning
 - 3.2 Principles of Teaching
 - 3.3 Multi-sensory Approaches –e.g. Montessori Method, Fernald
-VAKT Method , Orton - Gillingham Method
+VAKT Method, Orton - Gillingham Method
 - 3.4. Teaching Strategies & methods– Task Analysis, Chaining, Shaping,
 Modelling,
 Prompting, Fading and Reinforcement, Role Play, Play Way
@@ -7929,7 +7704,6 @@ where students’ participation may be encouraged.
 - Prepare an adapted lesson on any school subject for a student with special needs
 attending class VII in a regular school.
 - Assess and develop a behaviour management plan to be used by parents at home for
-
 
 reducing any one problem behaviour of a student with ID.
 - Prepare three teaching learning materials for teaching language (receptive and /or
@@ -7976,7 +7750,6 @@ study.pdf
 - https://niepid.nic.in/87%20Teaching%20&%20Trg%20Material%20on%20Physiothera
 py%201%20of%202.PDF
 
-
 - Training in communication skills for persons with Intellectual
 Disability: https://niepid.nic.in/Training%20in%20communication%20Skills.pdf
 - https://www.verywellfamily.com/essential-parts-of-an-individual-education-program-
@@ -7987,13 +7760,12 @@ problems-of-children-with-mental-retardation
 - https://www.rasmussen.edu/degrees/education/blog/early-childhood-intervention/
 - https://rehabcouncil.nic.in/sites/default/files/pratham_book.pdf
 
-
 ## ID · C4 - Information & Communication Technology (ICT) and Assistive Technology
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 132–134*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 132–134*
 
 Information & Communication Technology (ICT) and Assistive Technology
 
-Course code: C4 (ID)   Credits:02   Hours: 60
+Course code: C4 (ID) Credits:02 Hours: 60
 
 #### Introduction
 
@@ -8015,7 +7787,7 @@ in the teaching-learning process;
 - Describe the use and application of educational software and assistive devices for
 learners with intellectual disability.
 
-#### Unit 1 : Educational Technology
+#### Unit 1: Educational Technology
 
 - 1.1. Educational technology – definition, meaning, scope and current trends.
 - 1.2. Use of technology and multi media in teaching learning environment
@@ -8039,7 +7811,6 @@ Implementation of lessons, report writing and Evaluation
 - 2.5. Technology in inclusive education
 
 #### Unit 3: Technology-Supported Learning Situations
-
 
 - 3.1. Preparation of Learning Schemes and Planning Interactive Use of Audio-
 Visual Programme
@@ -8093,7 +7864,6 @@ technology for behavioral interventions for persons with severe/profound multipl
 disabilities: A selective overview. European Journal of Behavior Analysis. 12. 7-26.
 - Mangal, K. (1990). Fundamentals of Educational technology. Prakash Brothers, New Delhi.
 
-
 - Mehra, V (2004): Educational Technology, New Delhi: SS Publishers.
 - Mukhopadhaya, M. (2005). Education Technology Knowledge Assessment., New Delhi.:
 Shipra Publications
@@ -8120,12 +7890,11 @@ https://study.com/academy/lesson/assistive-technology-for-intellectual-disabilit
 https://www.emerald.com/insight/content/doi/10.1108/S0270-401320230000037004/full/html
 https://dsel.education.gov.in/sites/default/files/2021-06/CWSN_E-Content_guidelines.pdf
 
-
 ## ID · C5 - Psycho-social and Family Aspects
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 135–137*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 135–137*
 
 Psycho-social and Family Aspects
-Course code: C5 (ID)   Credits:02   Hours: 60
+Course code: C5 (ID) Credits:02 Hours: 60
 
 #### Introduction
 
@@ -8147,7 +7916,7 @@ children with ID and their families.
 - Ensure family involvement in educational programs
 - Explain the role of special educators in empowering families.
 
-#### Unit 1 : Psychological aspects
+#### Unit 1: Psychological aspects
 
 - 1.1. Psychological aspects – definition, meaning and concept.
 - 1.2. Myths and misconception related to intellectual disability.
@@ -8175,7 +7944,6 @@ and neglect and its impact
 - 3.4. Social attitude – neighbourhood, parents of other children, friendship, support,
 Societal responses, myths and misconceptions
 - 3.5. Role of special educators in supporting the families
-
 
 #### Unit 4: Empowering Families
 
@@ -8227,7 +7995,6 @@ Society: Indian Journal of Gerontology, 17 (3 &amp; 4)
 - Manogna.S.R, Susan.B.K & Kumar. R. J (2022). Sexuality Education Needs Assessment
 Checklist. NIEPID, Secunderabad. Retrieved from www.niepid.nic.in/list.php
 
-
 - Manogna.S.R, Susan.B.K & Kumar. R. J (2022). Sexuality Education - a Pictorial guide for
 teaching adolescents and adults with intellectual disabilities. NIEPID, Secunderabad.
 Retrieved from www.niepid.nic.in/list.php
@@ -8251,78 +8018,76 @@ Web Resources:-
 - www.predictiveindex.com
 - www.zapddznz.org
 
-
 ## ID · E1 - Disability and Inclusion
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 218–218*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 218–218*
 
 ```text
                             DISABILITY AND INCLUSION
 
-Course Code E1 (ID)                                 Credits: 02                     Hours: 60
+Course Code E1 (ID) Credits: 02 Hours: 60
 Course content: 1. Visits to organisations working in the area of disabilities (e.g. Special
 Schools, Therapy centres, Rehabilitation organisations, and Inclusive Schools).
 2. Class room observation
 
-        Disability Educational       Hrs (60) Tasks for the               Description
-                   Setting                    Student- teachers
+        Disability Educational Hrs (60) Tasks for the Description
+                   Setting Student- teachers
           Focus
-       ID          Special school    40 hrs       Observation of          Minimum 10
-                   of PwID                       groups from early        school Periods.
-                                                 intervention,            Write a report and
-                                                 /preparatory level to    submit.
+       ID Special school 40 hrs Observation of Minimum 10
+                   of PwID groups from early school Periods.
+                                                 intervention, Write a report and
+                                                 /preparatory level to submit.
                                                  secondary/prevocati
                                                  onal levels.
-       HI, VI,      Minimum 3        15 hrs      Classroom Observation    Minimum 30
-       CP, ASD , Special schools                 and Report               school Periods
+       HI, VI, Minimum 3 15 hrs Classroom Observation Minimum 30
+       CP, ASD, Special schools and Report school Periods
                                      (5 Hrs
        Multiple for HI, VI,
                                      each in
        Disabilities CP, Autism
                                      each
-       and          or Multiple                                        10 school Periods
+       and or Multiple 10 school Periods
                                      disabilit
-       resource     Disabilities                                       in each Special
+       resource Disabilities in each Special
                                      y)
-       units of     and resource                                       school.
-       SLD          units of SLD                                       Submit report
-       Any          Inclusive        5 hrs       Classroom Observation Minimum 10
-       Disability   School                       and Report            school Periods
-                    available in the                                   Submit report.
+       units of and resource school.
+       SLD units of SLD Submit report
+       Any Inclusive 5 hrs Classroom Observation Minimum 10
+       Disability School and Report school Periods
+                    available in the Submit report.
                     neighbourhood
 
 Note:
    - Schedule for practical for E-1 shall be included in the time table.
-   -     Observations as mentioned are essential. However, if schools for other
+   - Observations as mentioned are essential. However, if schools for other
          disabilities are not available in the nearby area, the same may be conducted as
          observation at Inclusive school/ education, therapy centres or services being
          provided in the Resource room/ Home based education or vice versa with other
          disability.
 ```
 
-
 ## ID · E2 - Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 219–220*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 219–220*
 
 ```text
                           DISABILITY SPECIALISATION
 
-Course Code: E 2                               Credits: 05                    Hours: 150
+Course Code: E 2 Credits: 05 Hours: 150
 Course Content: Individualised Educational Programme (IEP).
 
-      Sl.         Tasks for the     Disability Educational Hrs Description
-      No.            Student-         Focus         Setting (150)
+      Sl. Tasks for the Disability Educational Hrs Description
+      No. Student- Focus Setting (150)
                      teachers
-        1    Individualised Family Developm Early               30 Assess and Develop
-             Support Plan (IFSP)    ental delay intervention       IFSP for a child with
-                                                centre/ similar    developmental delay
+        1 Individualised Family Developm Early 30 Assess and Develop
+             Support Plan (IFSP) ental delay intervention IFSP for a child with
+                                                centre/ similar developmental delay
                                                 units
                                                                    under 3 years.
                                                                    Implement at least 10
                                                                    sessions as per the
                                                                    programme and report.
-        2,   IEP in special school/ ID          Special         55 Assess two students
-             home based                         school, home       with intellectual
-                                                based              disability functioning
+        2, IEP in special school/ ID Special 55 Assess two students
+             home based school, home with intellectual
+                                                based disability functioning
                                                                    at different levels and
                                                                    attending different
                                                                    classes in a special
@@ -8332,8 +8097,8 @@ Course Content: Individualised Educational Programme (IEP).
                                                                    an IEP and implement
                                                                    at least 10 lessons
                                                                    each.
-        3    IEP in inclusive class ID          Inclusive       55 Assess two students
-             room                               schools            with intellectual
+        3 IEP in inclusive class ID Inclusive 55 Assess two students
+             room schools with intellectual
                                                                    disability functioning
                                                                    at different levels and
                                                                    attending different
@@ -8348,34 +8113,31 @@ Course Content: Individualised Educational Programme (IEP).
                                                                    collaboration with the
 ```
 
-
 ```text
                                                                      class teacher
 
-
-         4       Observation of           ID       Institute/ 10 hrs Submit report.
-                support services                    Clinic
+         4 Observation of ID Institute/ 10 hrs Submit report.
+                support services Clinic
  Note: Schedule for practical for E-2 shall be included in the time table. Skill for micro
 teaching shall be selected with reference to Major Disability.
 ```
 
-
 ## ID · E3 - Lesson Planning, Development of TLM and Teaching
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 221–221*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 221–221*
 
 ```text
                 Lesson Planning, Development of TLM and Teaching
 
-E3 (ID) Group Teaching                         Credits: 3                         Hours: 90
+E3 (ID) Group Teaching Credits: 3 Hours: 90
 
 Course content: 1. Lesson planning and development of teaching learning material
              2. Group teaching in special schools
 
-      Sl.         Tasks for the    Disability Educational Hrs          Description
-      No.           Student-        Focus       Setting (90)
+      Sl. Tasks for the Disability Educational Hrs Description
+      No. Student- Focus Setting (90)
                     teachers
-      1.       Lesson Planning and    ID        Special   40           The student teacher has
-                    Teaching                    School                 to develop 10 lessons
+      1. Lesson Planning and ID Special 40 The student teacher has
+                    Teaching School to develop 10 lessons
                                                                        that includes at least 2
                                                                        lessons for each level
                                                                        /class ranging from
@@ -8386,14 +8148,14 @@ Course content: 1. Lesson planning and development of teaching learning material
                                                                        lessons should include
                                                                        cocurricular activities,
                                                                        relevant TLM and also
-                                                                       use of technology .
-           2    a. Lesson planning        ID        Resource    40 hrs 10 lessons with
-                 and execution on                    Room/             suitable adaptation and
-               different levels for all             Inclusive          modifications, suitable
-                      subjects                       school            TLM and use the
+                                                                       use of technology.
+           2 a. Lesson planning ID Resource 40 hrs 10 lessons with
+                 and execution on Room/ suitable adaptation and
+               different levels for all Inclusive modifications, suitable
+                      subjects school TLM and use the
                                                                        principle of UDL.
-        3      School Sensitisation       ID         Regular    10 hrs Submit report
-                on Disabilities for                  School
+        3 School Sensitisation ID Regular 10 hrs Submit report
+                on Disabilities for School
                 regular staff, Peer
                 group and Parents
 
@@ -8402,38 +8164,36 @@ of all the lessons taught and the relevant TLM must be made available to the ext
 during the final practical examination.
 ```
 
-
 ## ID · E4 - Subject Teaching in Regular Schools
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 222–222*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 222–222*
 
 ```text
                         Subject Teaching in Regular Schools
-Course Code E4 (ID)                                Credits 6                     Hours 180
+Course Code E4 (ID) Credits 6 Hours 180
 
 Course Content:1. Micro teaching
             2. Teaching subjects in regular schools/inclusive schools.
 
-
-      Sl.       Tasks for the    Disability Educational Hrs              Description
-      No.          Student-         Focus     Setting (180)
+      Sl. Tasks for the Disability Educational Hrs Description
+      No. Student- Focus Setting (180)
                    teachers
-        1 a. Micro teaching & General – Institute /       20             5 lessons
-           simulated teaching on student   Respective                    (Demonstration of
-           selected skills       teachers college                        Micro teaching Skills
-         2 Macro Teaching        General General/inclu    80             15 lessons
+        1 a. Micro teaching & General – Institute / 20 5 lessons
+           simulated teaching on student Respective (Demonstration of
+           selected skills teachers college Micro teaching Skills
+         2 Macro Teaching General General/inclu 80 15 lessons
            A. Lesson planning /inclusive sive
-           and Teaching for                                              Use technology at
-           subjects selected                                             least in 5 lessons, and
-               a. Languages                                              suitable TLM
-               b. Non Languages                                          In inclusive class room
+           and Teaching for Use technology at
+           subjects selected least in 5 lessons, and
+               a. Languages suitable TLM
+               b. Non Languages In inclusive class room
                                                                          make suitable
                                                                          accommodations, and
                                                                          use Universal design
                                                                          for learning (UDL)
-            B. Lesson planning   General/ General /              80      15 lessons
-            and Teaching with    inclusive inclusive                     Use technology at least
-            focus on adaptation,                                         in 5 lessons, and
-            evaluation                                                   suitable TLM
+            B. Lesson planning General/ General / 80 15 lessons
+            and Teaching with inclusive inclusive Use technology at least
+            focus on adaptation, in 5 lessons, and
+            evaluation suitable TLM
                a. Languages
                                                                          In inclusive class room
                                                                          make suitable
@@ -8444,7 +8204,6 @@ Course Content:1. Micro teaching
 
                                                                          .
 
-
 Note:
  1. Each lesson must be approved by the supervisor before executing the lessons For final
 practical examination, all the records and TLMs must be submitted to the external examiner.
@@ -8452,15 +8211,14 @@ practical examination, all the records and TLMs must be submitted to the externa
 trainee placed in that school should be submitted in the format given by the college.
 ```
 
-
 ## ID · F1 - Supportive Skill Training - Assistive Technology, Other Accessibility Measures
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 258–258*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 258–258*
 
 ```text
     Supportive Skill Training - Assistive Technology, Other Accessibility
                                  Measures
 
-Course Code: F1 (ID)                 Credits: 4                            Hours: 120
+Course Code: F1 (ID) Credits: 4 Hours: 120
 
 All the practical work in the area E and the internship in Area F require to have the assistive
 technology and accessibility measures incorporated suitably. Each learner is expected to
@@ -8481,14 +8239,13 @@ and certified by the respective course coordinator/tutor and submitted during th
 practical examination.
 ```
 
-
 ## ID · F2 - Internship in Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 259–259*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 259–259*
 
 ```text
                        Internship In Disability Specialisation
 
-Course Code: F2 (ID)                          Credits: 10                   Hours: 300
+Course Code: F2 (ID) Credits: 10 Hours: 300
 
 Internship involves placement of the B.Ed student trainee/learner in a special school for
 students with intellectual disability period of six weeks During the placement the learner is
@@ -8513,14 +8270,13 @@ endorsed by the school authority along with the certification of completion of i
       seek the involvement of the student trainee.
 ```
 
-
 ## ID · F3 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 260–260*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 260–260*
 
 ```text
                             Internship at Inclusive School
 
-Course code: F3 (ID)                        Credits: 6                    Hours: 180
+Course code: F3 (ID) Credits: 6 Hours: 180
 
 The internship should be guided by faculty supervisor. The internship will be for 4 weeks.
 The learner is expected to be present in the placement premises on the working days during
@@ -8547,13 +8303,12 @@ of internship.
       seek the involvement of the student trainee.
 ```
 
-
 ## ID · F4 - Internship in Other Disability Special School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 261–261*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 261–261*
 
 ```text
                   Internship in Other Disability Special School
-Course Code: F4 (ID)                         Credits: 4                     Hours: 120
+Course Code: F4 (ID) Credits: 4 Hours: 120
 
 The internship will be guided by the course supervisor, lasting for two weeks. The learner is
 expected to be present in the placement premises on the working days during the internship.
@@ -8571,14 +8326,13 @@ after getting the certificate and endorsement of the school authority.
    4. Organise at least one parent training programme, one cultural programme, social
       event or sports event in school in consultation with the principal and respective class
       teacher with inclusion in focus.
-   5. Use technology effectively for all the activities during internship. .
+   5. Use technology effectively for all the activities during internship..
    6. Any other academic/ cultural activity in the school for which the school authorities
       seek the involvement of the student trainee.
 ```
 
-
 ## ID · Appendix - Suggestive Reading (ID) 2024
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 280–301*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 280–301*
 
 Suggestive Reading for B.Ed. Special Education (ID) 2024
 
@@ -8615,30 +8369,29 @@ Delhi Doaba House.
 - Biswas. A. (1992) Education in India, Arya Book Depot New Delhi
 - Biswas. A., & Aggarwal, J.C. (1992) Education in India, Arya Book Depot New
 Delhi.
-- Chakravarty,    S.   (1987) Development Planning:       The Indian Experience,     Oxford
+- Chakravarty, S. (1987) Development Planning: The Indian Experience, Oxford
 University press, New Delhi.
 - Chandra, B. (1997) Nationalism and Colonialism, Orient Longman: Hyderabad.
 - Choudhary. K.C., & Sachdeva, L. (1995). Total literacy by 2000: New Delhi: IAE
 Association.
 - Convention on the Rights of the Child Adopted and opened for signature, ratification
 and accession by General Assembly resolution 44/25 of 20 November 1989 entry
-into   force   2   September   1990,   in   accordance   with   article 49,
+into force 2 September 1990, in accordance with article 49,
 https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/crc.pdf
 - Dimitriadi, S. (2014) Diversity, special needs and inclusion in early year education.
 SAGE India.
 - DoEPwD (2016) The Rights of Persons with Disabilities Act, Ministry of Social Justice
-and Empowerment, Govt. of   India, New   Delhi.
+and Empowerment, Govt. of India, New Delhi.
 https://www.iitg.ac.in/eo/sites/default/files/RPwDAct2016.pdf
 - DoSEL (2020). National Education Policy-2020, Department of School Education
 and Literacy, Ministry of Human Resource Development (now Ministry of
 Education), New Delhi.
-- DoSEL (2023) National Curriculum Framework for School Education 2023. ,
+- DoSEL (2023) National Curriculum Framework for School Education 2023.,
 Department of School Education and Literacy, Ministry of Education), New Delhi.
 https://www.education.gov.in/sites/upload_files/mhrd/files/ncf_2023.pdf
 - DoSEL (2023) National Guidelines and Implementation Framework on Equitable and
 278
 Inclusive Education, Department of School Education and Literacy, Ministry of
-
 
 Education, New Delhi.
 - DoSEL (2009) The Right of Children to Free and Compulsory Education Act, 2009.
@@ -8668,11 +8421,11 @@ Krishnamurti Foundation India
 - Mehra D. D. (2009) Education in Emerging Indian Education, Indian
 Education. Ludhiyana: Tondan Publications, Books Market.
 - MHRD (1968) National Policy on Education, 1968. Ministry of Human
-Resource Development (now   Ministry   of   Education), New   Delhi.
+Resource Development (now Ministry of Education), New Delhi.
 https://www.education.gov.in/sites/upload_files/mhrd/files/document-
 reports/NPE- 1968.pdf
 - MHRD (1986) National Policy on Education 1986, Ministry of Human Resource
-Development   (now   Ministry   of   Education),   New   Delhi.
+Development (now Ministry of Education), New Delhi.
 https://ncert.nic.in/pdf/nep/npe86.pdf
 - MSJE (2006) National Policy for Persons with Disabilities 2006, Ministry of Social
 Justice and Empowerment, Government of India, New Delhi.
@@ -8698,14 +8451,13 @@ Sage Publications.
 279
 - Suresh, D. (1998) Curriculum and Child Development, Agra: Bhargava.
 
-
-- Taneja. V.R.    (1998) Educational     Thoughts     and   Practice, Delhi      University
+- Taneja. V.R. (1998) Educational Thoughts and Practice, Delhi University
 Publications.
 - Thakur, A. S., and Berwal, S. (2007) Education in Emerging Indian Society, New
 Delhi: National Publishing House.
 - Tilak J.B.G (2018) Education and development in India: critical issues in public
 policy and development. Springer Singapore.
-- UNESCO (2004) Education          for   All:   The   Quality    Imperative.   EFA   Global
+- UNESCO (2004) Education for All: The Quality Imperative. EFA Global
 Monitoring Report, Paris
 - UNESCO (2009) Report on Education for sustainable development.
 - Vaidyanathan, A. (1995) The Indian Economy: Crisis, Response and Prospects.
@@ -8742,8 +8494,7 @@ A-4 PEDAGOGY OF TEACHING PHYSICAL–SCIENCE
 Publishing House.
 
 - National Academies of Sciences, Engineering, and Medicine. (2023) Science
-and engineering in preschool through elementary grades: The brilliance of   280
-
+and engineering in preschool through elementary grades: The brilliance of 280
 
 children and the strengths of educators. National Academies Press.
 
@@ -8780,7 +8531,7 @@ House.
 
 - Dhand, H. (2009) Techniques of teaching. APH Publishing.
 
-- Duplass, J. A. (2009). Teaching elementary social studies. New Delhi:           Atlantic
+- Duplass, J. A. (2009). Teaching elementary social studies. New Delhi: Atlantic
 Publishers.
 - Kochhar, S.K. (1985), Methods and Techniques-for teaching History, Sterling Publishers
 Pvt. Ltd, New Delhi.
@@ -8792,8 +8543,7 @@ Delhi.
 - Misra, Salil and Ranjan, Ashish (2012)Teaching of Social Sciences:History,Context and
 Challenges in VandanaSaxena (ed.),Nurturing the Expert Within, Pearson, New Delhi
 - Pathak, S.P. (2005), Teaching of History- The Paedo Centric Approach, Kanishka
-Publishers, New Delhi.   281
-
+Publishers, New Delhi. 281
 
 - Sharma, R.A. (2008). Technological foundation of education. Meerut: R.Lall Books
 Depot.
@@ -8806,7 +8556,7 @@ A-4 PEDAGOGY OF TEACHING BIO-SCIENCE
 
 - Abd-El-Khalick, F. (2023) Nature of science in science education: Toward a
 coherent framework for synergistic research and development. Springer.
-- Gupta, V. K. (1995) Teaching          and   learning   of   science   and   technology.
+- Gupta, V. K. (1995) Teaching and learning of science and technology.
 Vikas Publishing House.
 - Joshi, S. R. (2005) Teaching of science. APH Publishing.
 - Mani, M. N. G. (1992) Techniques of teaching blind children. Sterling Publishers.
@@ -8835,14 +8585,12 @@ Press.
 - Singh, V. K. (2014). Teaching science and mathematics to all children at the
 secondary level. NCERT.
 - Tripathi, S. (2004). Teaching of physical science. Dominant Publications.
-- UNESCO. (1966). Source book for science teaching. Author.                                 282
-
+- UNESCO. (1966). Source book for science teaching. Author. 282
 
 - Vaidya, N. (2003). Science teaching in schools. Deep & Deep Publishers.
 - Vanaja, M. (2006). Teaching of physical science. Neelkamal Publications.
 
 283
-
 
 A-5 PEDAGOGY OF TEACHING ENGLISH
 
@@ -8899,14 +8647,13 @@ Education
 
 Web Resources:
 284
-- National     Center   for   Education   Statistics.   (2023).   English   language
-
+- National Center for Education Statistics. (2023). English language
 
 learners. https://nces.ed.gov/programs/coe/indicator/cgc
 - NCERT. (2014-2023). Various educational resources. https://www.ncert.nic.in
 - TESOL International Association. (2023). Resources for English language
 teaching. https://www.tesol.org/
-- UNESCO.         (2022).    Global    education      monitoring      report.
+- UNESCO. (2022). Global education monitoring report.
 https://en.unesco.org/gem- report/
 
 B – 1 INTRODUCTION TO DISABILITIES
@@ -8961,7 +8708,6 @@ School. In Sapra,R. Child development: Issues and Concerns for the Well Being of
 Child. New Delhi, Vishabharti Publications 2006 ( ISBN: 81-890000-91-8)
 - Manna, M. S., Balusamy, B., Sharma, M., & Samuel, P. (2023). Blended 285
 learning and MOOCs-A new generation education system. Taylor & Francis
-
 
 Group.
 - Mangal, S. K., & Mangal, S. (2019). Creating an inclusive school. PHI Learning.
@@ -9020,8 +8766,7 @@ _Intelligence_with_Special_Education
 Right-to- Education-Children-Disabilities-ENG.pdf
 - https://www2.ed.gov/documents/ai-report/ai-report.pdf
 
-LIFE SKILLS ACROSS LIFE SPAN   286
-
+LIFE SKILLS ACROSS LIFE SPAN 286
 
 #### Suggested Readings:
 
@@ -9082,39 +8827,38 @@ NIMH.
 - Sense International India. (2017). Handbook on deafblindness. Ahmedabad, India.
 287
 
-
 #### Web-Based Resources:
 
 - Center for Deafblindness. (n.d.). Guidelines on best practices for persons
-living   with   deafblindness.
+living with deafblindness.
 https://www.cbm.org/fileadmin/user_upload/Publications/Guidelines_on_best_
 pra ctice_for_persons_living_with_deafblindness_EN.pdf
 - Department of School Education and Literacy. (n.d.). Standard operating
-procedures   for   WASH.
+procedures for WASH.
 https://dsel.education.gov.in/sites/default/files/update/SOP_WASH.pdf
 - Institute of Education Sciences. (2017). Foundational reading
 practices.
 https://ies.ed.gov/ncee/wwc/Docs/practiceGuide/wwc_foundationalreading
 _04071 7.pdf
-- NIEPID.                   (n.d.).              Learning
+- NIEPID. (n.d.). Learning
 disabilities. https://niepid.nic.in/LEARNING%20DISABILITIES.pdf
-- NIEPMD.               (n.d.).           Book          on
+- NIEPMD. (n.d.). Book on
 deafblindness.
 https://niepmd.tn.nic.in/documents/Book_on_Deafblindness_040820.pdf
-- UNICEF           India.        (n.d.).      Making       schools
+- UNICEF India. (n.d.). Making schools
 accessible. https://www.unicef.org/india/media/1191/file/Making-Schools-
 Accessible.pdf
 - U.S. American Psychological Association. (n.d.). Disability resources and
-assessment.   https://www.apa.org/pi/disability/resources/assessment-
+assessment. https://www.apa.org/pi/disability/resources/assessment-
 disabilities
 
 GUIDANCE AND COUNSELING
 
 #### Suggested Readings:
 
-- IGNOU.      (n.d.).    Counselling    and    guidance   study    material.
+- IGNOU. (n.d.). Counselling and guidance study material.
 https://egyankosh.ac.in/bitstream/123456789/46291/1/BESE-132B4E.pdf
-- Mehrotra, N. (2016). A resource book on disability studies in                     India.
+- Mehrotra, N. (2016). A resource book on disability studies in India.
 https://www.jnu.ac.in/Faculty/nilika/A%20READER%20ON%20DISABILI
 TY%20STUDIES%20IN%20INDIA.pdf
 - Naik, P. S. (2013). Counselling skills for educationists. Soujanya Books.
@@ -9125,9 +8869,9 @@ Books, New Delhi.
 - Nayak, A. K. (1997). Guidance and counselling. APH Publishing.
 - Rao, V. K., & Reddy, R. S. (2003). Academic environment: Advice, counsel and
 activities. Soujanya Books.
-- Shah, A. (2008).      Basics   in   guidance    and     counselling.     Global    Vision
+- Shah, A. (2008). Basics in guidance and counselling. Global Vision
 Publishing House.
-- Sharma, V. K. (2022). Administration           and    training   of    educational   and
+- Sharma, V. K. (2022). Administration and training of educational and
 vocational guidance. Soujanya Books.
 
 EARLY CHILDHOOD CARE AND EDUCATION
@@ -9139,7 +8883,6 @@ Kanishka Publishers, Distributors.
 
 - National Council of Educational Research and Training. (2022). National
 curricular framework for foundational stage. NCERT, DOSEL, Ministry of 288
-
 
 Education.
 
@@ -9200,8 +8943,7 @@ https://doi.org/10.36106/ijsr
 - Gobinda, C. P. (2010). Dalits with disabilities: The neglected dimension of social
 exclusion. Working Paper Series, Indian Institute of Dalit Studies.
 - Hans, A. (2015). Disability, gender and the trajectories of power. Sage Publications.
-Meekosha,   289
-
+Meekosha, 289
 
 - H. (2004). Gender and disability. Sage Encyclopedia of Disability.
 
@@ -9262,8 +9004,7 @@ IDENTIFICATION OF DISABILITY AND ASSESSMENT OF NEEDS (ID)
 - Bhatia, M. S. (2019). Essentials of psychiatry and behavioral science (4th ed.).
 CBS Publishers.
 - Chavan, B. S., Ahmad, W., & Gupta, R. K. (Eds.). (2022). Comprehensive
-textbook on disability. Jaypee Brothers Medical Publishers.   290
-
+textbook on disability. Jaypee Brothers Medical Publishers. 290
 
 - Jayachandran, P., & Vimala, V. (1990). Madras developmental programming
 systems. Vijay Human Services.
@@ -9285,36 +9026,35 @@ for Indian children with mental retardation (BASIC MR). NIMH.
 - Sharma, R. N., & Sharma, R. K. (2019). Special education: Assessment and
 teaching strategies. Atlantic Publishers.
 
-- Singh, N. N. (Ed.). (2021). Handbook of evidence-based                practices   in
+- Singh, N. N. (Ed.). (2021). Handbook of evidence-based practices in
 intellectual and developmental disabilities. Springer.
 - Srinivasulu, G., & Mugesh, T. (2020). Comprehensive assessment tool for
 adults with intellectual disabilities. NIEPID. https://www.niepid.nic.in/list.php
 
 Online Resources:
-- Indian             Psychiatric    Society.          (n.d.).      Child psychiatry
-disorders   assessment   and management:
-Clinical   practice guidelines   on   intellectual disability.
+- Indian Psychiatric Society. (n.d.). Child psychiatry
+disorders assessment and management:
+Clinical practice guidelines on intellectual disability.
 https://indianpsychiatricsociety.org/child-psychiatry-disorders-assessment-
 and- management-clinical-practice-guidelines-on-intellectual-disability/
 - Special Education Notes. (n.d.). Assessment tools used in India.
 https://specialeducationnotes.co.in/Assessment%20tools%20used%20in%20India.
 htm
-- Indian             Psychiatric    Society.          (n.d.).      Child
-psychiatry   disorders assessment   and management:
-Clinical   practice guidelines   on   intellectual disability.
+- Indian Psychiatric Society. (n.d.). Child
+psychiatry disorders assessment and management:
+Clinical practice guidelines on intellectual disability.
 https://indianpsychiatricsociety.org/child-psychiatry-disorders-assessment-
 and- management-clinical-practice-guidelines-on-intellectual-disability/
 - Special Education Notes. (n.d.). Assessment tools used in India.
 https://specialeducationnotes.co.in/Assessment%20tools%20used%20in%20India.
 - World Health Organization. (2022). International classification of functioning,
-disability   and   health   (ICF).
+disability and health (ICF).
 https://www.who.int/standards/classifications/international- classification-
 of-functioning-disability-and-health
 - Directorate of Education, Delhi. (2022, May 2). Special education assessment tools.
 https://www.edudel.nic.in/upload/upload_2021_22/289_300_dt_020520 22.pdf
 
-CURRICULUM DESIGNING, ADAPTATION AND EVALUATION (ID)   291
-
+CURRICULUM DESIGNING, ADAPTATION AND EVALUATION (ID) 291
 
 #### Suggested Readings:
 
@@ -9333,7 +9073,7 @@ Government of India.
 - Ministry of Education (MoE). (2021). Guidelines for the Development of e-
 Content for Children with Disabilities. Government of India.
 
-- Ministry of Human Resource Development.            (2020).   National   Education
+- Ministry of Human Resource Development. (2020). National Education
 Policy 2020. Government of India.
 
 - Myreddi, V., & Narayan, J. (1998). Functional Academics for students with
@@ -9345,7 +9085,7 @@ the Mentally Handicapped.
 - Narayan, J. (2003). Educating children with learning problems in regular
 schools. National Institute for the Mentally Handicapped.
 
-- National Council of Educational Research           and   Training   (NCERT).   (2017).
+- National Council of Educational Research and Training (NCERT). (2017).
 
 #### Learning Outcomes at the Elementary Stage.
 
@@ -9379,8 +9119,7 @@ INTERVENTION AND TEACHING STRATEGIES (ID)
 
 #### Suggested Readings:
 
-- Jayachandran, P. (2001). Teaching yogasanas for persons with mental                   292
-
+- Jayachandran, P. (2001). Teaching yogasanas for persons with mental 292
 
 retardation. Vijay Human Services.
 
@@ -9398,8 +9137,8 @@ NIMH.
 
 - Panda, K. C. (1997). Education of exceptional children. Vikas.
 
-- Pandit,     A.,    & Grover, U.    (2001).     Self                instructional
-modules on occupational therapy/physiotherapy, BED   (MR) SPE. Bhoj
+- Pandit, A., & Grover, U. (2001). Self instructional
+modules on occupational therapy/physiotherapy, BED (MR) SPE. Bhoj
 University.
 
 - Peshwaria, R., & Venkatesan, S. (1992). Behavioural retarded children: A
@@ -9414,19 +9153,19 @@ teachers. NIMH.
 Online Resources:
 - National Institute for the Empowerment of Persons with Intellectual
 Disabilities. (n.d.). Teaching & training material on physiotherapy. Retrieved
-October   22,   2024,   from
+October 22, 2024, from
 https://niepid.nic.in/87%20Teaching%20&%20Trg%20Material%20on%20Physiot
 herapy%201%20of%202.PDF
 
 - National Institute for the Empowerment of Persons with Intellectual
 Disabilities. (n.d.). Training in communication skills for persons with
-intellectual disability. Retrieved October   22,
-2024,   from
+intellectual disability. Retrieved October 22,
+2024, from
 https://niepid.nic.in/Training%20in%20communication%20Skills.pdf
 
 - National Institute for the Empowerment of Persons with Intellectual
-Disabilities. (n.d.). Early   intervention. Retrieved   October 22,
-2024,   from
+Disabilities. (n.d.). Early intervention. Retrieved October 22,
+2024, from
 https://www.niepid.nic.in/Early%20Intervention.pdf
 - Rehabilitation Council of India. (n.d.). Pratham book. Retrieved October 22,
 2024, from https://rehabcouncil.nic.in/sites/default/files/pratham_book.pdf.
@@ -9440,11 +9179,10 @@ IBH Publishing Co.
 - Kumar, K. L. (1996). Educational technology. New Age Publications.
 
 - Mangal, K. (1990). Fundamentals of educational technology.
-Prakash Brothers. Mehra, V. (2004). Educational technology. SS   293
-
+Prakash Brothers. Mehra, V. (2004). Educational technology. SS 293
 
 Publishers.
-- Mehra, Vandana (2004) Educational Technology, New Delhi : S S Publishers.
+- Mehra, Vandana (2004) Educational Technology, New Delhi: S S Publishers.
 
 - Mohanty, J. (1992). Educational technology. Deep and Deep Publications.
 
@@ -9457,7 +9195,7 @@ educational technology. Sterling Publishers Private Limited.
 - Satyapal, R. (1991). Educational technology, a systematic text book. Associated
 Publishers.
 
-- Shah, D. B. (1991). Educational             technology    for   developing   teaching
+- Shah, D. B. (1991). Educational technology for developing teaching
 competency. Gavendra Prakashan.
 
 - Takewale, R. G. (1995). Technologies for educational network: Presidential
@@ -9471,50 +9209,49 @@ Online Resources:
 - Assistive Technology Industry Association URL: http://ataporg.org/index.asp
 - Beach Center on Disability URL: http://www.beachcenter.org/
 - Coleman Institute URL: http://www.colemaninstitute.org
-- Coursera               AI             in           Education
+- Coursera AI in Education
 Specializations. https://www.coursera.org/specializations/ai-in-education
-- Department          of       School        Education        and       Literacy    URL:
+- Department of School Education and Literacy URL:
 https://dsel.education.gov.in/sites/default/files/2021-06/CWSN_E-
 Content_guidelines.pdf Focus: Guidelines for content and technology for
 children with special needs
 - EdSurge AI in Education Guide. https://www.edsurge.com/ai-in-education
 - EdX AI in Education Courses. https://www.edx.org/learn/artificial-intelligence
-- Emerald                Insight             Research               Article         URL:
+- Emerald Insight Research Article URL:
 https://www.emerald.com/insight/content/doi/10.1108/S0270-
 401320230000037004/full/html Focus: Academic research on assistive
 technologies
-- European       Commission.          (2022).     AI       in     Education
+- European Commission. (2022). AI in Education
 Initiatives. https://education.ec.europa.eu/ai-in-education
 - Exceptional Learning India URL: www.xceptionalleaningindia.com
 - Google AI Education Resources. https://ai.google/education
 - IBM AI Education Platform. https://www.ibm.com/education/ai
-- Intel                        AI                      for                     Educators.
+- Intel AI for Educators.
 https://www.intel.com/content/www/us/en/education/ai- for-educators
 - International AI in Education Conference. https://aied.org
 - International AI in Education Society. https://www.iaied.org
 - International Society for Technology in Education (ISTE). (2023). AI
 Literacy Resources. https://www.iste.org/ai-literacy
-- Journal          of          Artificial        Intelligence         in
+- Journal of Artificial Intelligence in
 Education. https://www.springer.com/journal/40593
-- Microsoft       AI        Teacher        Resources.
+- Microsoft AI Teacher Resources.
 https://www.microsoft.com/en- us/education/training-and-resources/ai-for-
 educators
 - MIT AI Literacy Project. https://ai-literacy.mit.edu
-- NCBI                        Research                      Article                 URL: 294
-
+- NCBI Research Article URL: 294
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5319964/
 - OECD. (2021). AI in Education. https://www.oecd.org/education/future-
 of- education-and-skills/ai-in-education
 - PLUK Assistive Technology Resources URL: http://www.pluk.org/AT1.html
 - Stanford AI in Education Center. https://hai.stanford.edu/education
-- Study.com           Assistive            Technology        Lesson     URL:
+- Study.com Assistive Technology Lesson URL:
 https://study.com/academy/lesson/assistive-technology-for-intellectual-
 disabilities.html
 - The Arc URL: https://thearc.org/our-initiatives/technology/
-- UNESCO.         (2023).       Artificial      Intelligence    in
+- UNESCO. (2023). Artificial Intelligence in
 Education. https://en.unesco.org/themes/ict-education/ai
-- World      Economic     Forum.       (2022).    AI      in Education
+- World Economic Forum. (2022). AI in Education
 Report. https://www.weforum.org/reports/ai-in-education
 
 PSYCHOSOCIAL AND FAMILY ASPECTS (ID)
@@ -9528,14 +9265,14 @@ newly diagnosed specific learning disability. Journal of Postgraduate Medicine,
 55(2), 97–103. https://doi.org/10.4103/0022-3859.52846
 
 - Manogna, S. R., Susan, B. K., & Kumar, R. J. (2022). Sexuality education needs
-assessment   checklist.   NIEPID.   Retrieved   from
+assessment checklist. NIEPID. Retrieved from
 http://www.niepid.nic.in/list.php
 - Manogna, S. R., Susan, B. K., & Kumar, R. J. (2022). Sexuality education: A
 pictorial guide for teaching adolescents and adults with intellectual disabilities.
 NIEPID. Retrieved from http://www.niepid.nic.in/list.php
 - Manogna, S. R., Susan, B. K., & Kumar, R. J. (2022). Sexuality education for
 adolescents and adults with intellectual disabilities: An instructional guide for
-parents, teachers, and   caregivers.   NIEPID.   Retrieved   from
+parents, teachers, and caregivers. NIEPID. Retrieved from
 http://www.niepid.nic.in/list.php
 
 - Peshawaria, R., Menon, D. K., Ganguly, R., Roy, S., Pillay, R. P. R. S., &
@@ -9543,12 +9280,12 @@ Gupta, A. (1995). Understanding Indian families having persons with mental
 retardation. NIMH Research Bulletin, 7(1), 1–14.
 
 - Srinivasulu, G., & Mugesh, T. (2020). Comprehensive assessment tool for
-adults   with   intellectual   disabilities. NIEPID. Retrieved   from
+adults with intellectual disabilities. NIEPID. Retrieved from
 http://www.niepid.nic.in/list.php
 
 - Taub, D. J. (2006). Understanding the concerns of parents of students with
 disabilities: Challenges and roles for school counselors. Professional School
-Counseling,   10(1),   52–57.
+Counseling, 10(1), 52–57.
 https://doi.org/10.5330/prsc.10.1.rr36447112x83743
 
 - Turnbull, A. P., Turnbull, H. R., Erwin, E. J., & Soodak, L. C. (2006). Families,
@@ -9560,8 +9297,7 @@ Online Resources:
 - Common misconceptions about mental health. (n.d.). Retrieved from 295
 https://www.lmbs.org/commonmisconception
 
-
-- Psychosocial issues: Overview.         (n.d.).  OSH    Wiki.   Retrieved   from
+- Psychosocial issues: Overview. (n.d.). OSH Wiki. Retrieved from
 https://oshwiki.eu/wiki/psychosocial_issues
 - World Health Organization. (n.d.). Community-based rehabilitation (CBR).
 Retrieved from https://www.who.int/publications/cbr
@@ -9578,16 +9314,16 @@ Stenhouse Publishers.
 - Heller, R. (1998). Communicate clearly. DK Publishing.
 - Pandit, B., Suryawanshi, D. K., & Prakash, M. (2007). Communicative language
 teaching in English. Nityanutan Prakashan.
-- Soundarapandian, M.           (2000). Literacy campaign in India.      Discovery Publishing
+- Soundarapandian, M. (2000). Literacy campaign in India. Discovery Publishing
 House: New Delhi.
 
 Online Resources:
 - ASER Centre. (n.d.). Retrieved from http://www.asercentre.org
 - Landmark Outreach. (n.d.). Challenges in reading development stages.
-Retrieved   from   https://www.landmarkoutreach.org/wp-
+Retrieved from https://www.landmarkoutreach.org/wp-
 content/uploads/Challs-Stages-of- Reading-Development.pdf
 - Learner.org. (n.d.). Reading and writing development. Retrieved
-from   https://www.learner.org/wp-
+from https://www.learner.org/wp-
 content/uploads/2019/06/RWD.DLU1_.ChallsStages.pdf
 
 DRAMA AND ART IN EDUCATION
@@ -9616,11 +9352,10 @@ Thakur Publication Private Limited.
 
 - Koul, L. (1996). Methodology of educational research. Vikas Publishing House.
 
-- Kothari, C. R. (2004). Research           methodology    methods     &   techniques.
+- Kothari, C. R. (2004). Research methodology methods & techniques.
 New Age International (P) Limited.
 296
 - Mohanty, P. K., & Patel, S. K. (2019). Basic statistics (2nd ed.). Scientific Publishers.
-
 
 - Nancy et al. (1999). Basic research methods and statistics: An integrated
 approach.
@@ -9638,13 +9373,13 @@ New Age International (P) Limited.
 
 Online References:
 - South Campus, University of Kashmir. (n.d.). Research methodology unit
-1,   part   1.
+1, part 1.
 https://southcampus.uok.edu.in/Files/Link/DownloadLink/RM%20U1%2
 0P1.pdf
-- Statistics by     Jim.    (n.d.).   Descriptive and    inferential
-statistics.   https://statisticsbyjim.com/basics/descriptive-inferential-
+- Statistics by Jim. (n.d.). Descriptive and inferential
+statistics. https://statisticsbyjim.com/basics/descriptive-inferential-
 statistics/
-- Unknown.         (n.d.).      The        research    process.
+- Unknown. (n.d.). The research process.
 iEduNote. https://www.iedunote.com/research-process
 
 EMPLOYABILITY SKILLS
@@ -9680,8 +9415,7 @@ Online Learning Platforms
 
 Professional Development Portals
 1. https://www.teacherhub.com/
-2. https://www.teachinghow2s.com/   297
-
+2. https://www.teachinghow2s.com/ 297
 
 3. https://www.readwritethink.org/
 4. https://www.classroom.google.com/
@@ -9743,8 +9477,7 @@ Indian Philosophy, 30, 597-640.
 of science in India. Indian National Science Academy.
 
 - Chavan, B. S., Ahmad, W., & Gupta, R. K. (Eds.). (2021). Comprehensive
-textbook on disability. Jaypee Brothers Medical Publishers.   298
-
+textbook on disability. Jaypee Brothers Medical Publishers. 298
 
 - Datta, B. B., & Singh, A. N. (1962). History of Hindu mathematics: A source
 book. Asia Publishing House.
@@ -9801,18 +9534,16 @@ Online References:
 - Digital Library of India: http://www.dli.ernet.in/
 - Project Madurai (Sangam Literature): https://www.projectmadurai.org/
 - Indian Knowledge Systems (IKS) Division: https://iks.iitgn.ac.in/
-- Indira        Gandhi          National        Centre        for     the            Arts
+- Indira Gandhi National Centre for the Arts
 299
-
 
 # Part 5: Multiple Disabilities (MD)
 
-
 ## MD · C1 - Identification of Disability & Assessment of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 139–142*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 139–142*
 
 Identification of Disability & Assessment of Needs (Disability Specialization)
-Course code:   C1 (MD)   Credits: 02   Hours: 60
+Course code: C1 (MD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -9837,74 +9568,73 @@ Disabilities and deafblindness.
 
 #### Unit 1: Introduction to Multiple Disabilities
 
-- 1.1      Basic Anatomy- Skeletal, Muscular, Nervous System
-- 1.2      Concept of Impairment, Disability and Handicap, ICF
-- 1.3       Locomotor Impairment- Hansens' disease, arthritis, kyphosis, scoliosis and rickets
-- 1.4      Neurological impairment- encephalitis, meningitis, head injury, Motor Neuron
+- 1.1 Basic Anatomy- Skeletal, Muscular, Nervous System
+- 1.2 Concept of Impairment, Disability and Handicap, ICF
+- 1.3 Locomotor Impairment- Hansens' disease, arthritis, kyphosis, scoliosis and rickets
+- 1.4 Neurological impairment- encephalitis, meningitis, head injury, Motor Neuron
 Disease, Mucopoly sacchridosis, Inborn Errors of Metabolism (IEM), Chromosomal
 abnormality
-- 1.5      Deafblindness and additional conditions with special reference to syndromes like
+- 1.5 Deafblindness and additional conditions with special reference to syndromes like
 Congenital Rubella Syndrome, Usher Syndrome and CHARGE syndrome, dwarfism,
 and combinations of conditions like ASD associated with physical disabilities and
 highlighting the primary characteristics, challenges associated with each type
 
 #### Unit 2: Identification and Assessment of Persons with Multiple Disabilities
 
-- 2.1.     Introduction to Psychological, educational, behavioral and functional assessments
-- 2.2.     Functional assessment for programming and teaching. Norm Referenced Tests
+- 2.1. Introduction to Psychological, educational, behavioral and functional assessments
+- 2.2. Functional assessment for programming and teaching. Norm Referenced Tests
 (NRT), Criterion Referenced Tests (CRT), Curriculum based assessment and
 Developmental Checklists for assessment and programming of children with
 Multiple Disabilities (Portage Guide, Upanayan, Carolina curriculum for special
 needs, Callier Azuza, MDPS, FACP, Basic MR, DST, VSMS, Bhatia, BKT, CPM,
 SFB), Functional behaviour assessments (FBA), Assessment of basic language and
 learning skills)
-- 2.3.     Interpretation of assessment results with reference to school, home, and community
+- 2.3. Interpretation of assessment results with reference to school, home, and community
 settings
 
-
-- 2.4.   Multi-disciplinary approach to assessment. Involvement of various disciplines nature
+- 2.4. Multi-disciplinary approach to assessment. Involvement of various disciplines nature
 of coordination of multi-disciplinary team referral agencies and linkages, networking
 for identification of Persons with Multiple disabilities and deafblindness
-- 2.5.   Role of multi-purpose rehabilitation workers, professionals, and special educators in
+- 2.5. Role of multi-purpose rehabilitation workers, professionals, and special educators in
 identification of persons with multiple disabilities and deafblindness
 
 Unit: 3: Physical and functional Assessment
 
-- 3.1.   Sensory assessment of vision, tactile, vestibular and techniques of sensory
+- 3.1. Sensory assessment of vision, tactile, vestibular and techniques of sensory
 Stimulation & integration including Sensory Profiling
-- 3.2.   Motor assessment of fine and gross motor skills. Physiotherapy, Occupational
+- 3.2. Motor assessment of fine and gross motor skills. Physiotherapy, Occupational
 Therapy- their implication and adaptation for classroom management
-- 3.3.   Assessment of orientation and mobility skills, Positioning, Lifting, Carrying,
+- 3.3. Assessment of orientation and mobility skills, Positioning, Lifting, Carrying,
 Transfer of persons. Developmental Assessment- Gross, Motor and Functional
 Measurement Scale (GMFM)
-- 3.4.   Assessment and management of daily living skills in feeding dressing & undressing,
+- 3.4. Assessment and management of daily living skills in feeding dressing & undressing,
 toileting, bathing & grooming, Menstrual Hygiene and mealtime activities, Medical
 assessments, including vision, hearing, mobility, and health evaluations, are crucial
 to understanding an individual's overall health status and needs)
-- 3.5.   Role of ICT in assessment and use of Assistive devices in assessment and
+- 3.5. Role of ICT in assessment and use of Assistive devices in assessment and
 assessments for augmentative and alternative assessments to help identify the most
 suitable communication aids or strategies, considering factors like sensory abilities
 and motor skills.
 
 Unit: 4: Developmental and Behavioral Aspects in Relation to Multiple Disabilities
 
-- 4.1.   Developmental stages- Physical, social, cognitive, language and communication and
+- 4.1. Developmental stages- Physical, social, cognitive, language and communication and
 emotional
-- 4.2.   Developmental delays and their implications in the life cycle
-- 4.3.   Adaptive deficits- self-help areas, emotional, social, cognate and language areas
-- 4.4.   Maladaptive behaviors- functional analysis
-- 4.5.   Ethical issues in management strategies of maladaptive behavior in-home and
+- 4.2. Developmental delays and their implications in the life cycle
+- 4.3. Adaptive deficits- self-help areas, emotional, social, cognate and language areas
+- 4.4. Maladaptive behaviors- functional analysis
+- 4.5. Ethical issues in management strategies of maladaptive behavior in-home and
 Classroom settings and Community Settings
 
 #### Unit 5: Hearing, Speech, Language and Communication Aspects.
 
-- 5.1    Speech, Language and Communication definition and assessment
-- 5.2    Structure and functions of speech mechanism
-- 5.3    Receptive and expressive language for persons with Multiple disabilities and with
+- 5.1 Speech, Language and Communication definition and assessment
+- 5.2 Structure and functions of speech mechanism
+- 5.3 Receptive and expressive language for persons with Multiple disabilities and with
 specific reference to Tactile Sign Language with deafblind
-- 5.4    Hearing and Speech disorders- Classroom management. Home training and role of
+- 5.4 Hearing and Speech disorders- Classroom management. Home training and role of
 Parents
-- 5.5.   An introduction to augmentative and alternate communication (Pragmatic /
+- 5.5. An introduction to augmentative and alternate communication (Pragmatic /
 functional communication in classroom and home activities to enhance
 communicative skills of children with Multiple Disabilities)
 
@@ -9913,7 +9643,6 @@ communicative skills of children with Multiple Disabilities)
 #### Course work/Practical/Field Engagement
 
 #### Recommended readings
-
 
 - Aggarwal, K. (2002). Handbook for parents of children with Disabilities. Planning
 Commission. Govt. of India.
@@ -9966,12 +9695,11 @@ Palsy, IICP, Kolkata
 - Banerjee, R.; Kundu, M. & Banerjee, A. (1995)., Feeding: for the child with
 - Cerebral Palsy, IICP, Calcutta
 
-
 - Banerjee, R.; Kundu, M. & Sarkar, P. B. (1995). Dressing: for the child with Cerebral
 Palsy, IICP, Calcutta
 - Banerjee, R.; Kundu, M. & Ganguly, I. (1995). Toileting: for the child with
 Cerebral Palsy, IICP, Calcutta
-- Bose, S. (1996). Screening for Hearing Loss , IICP. Calcutta
+- Bose, S. (1996). Screening for Hearing Loss, IICP. Calcutta
 - Programme Checklist for persons with multiple disabilities a guide for special educators
 (NIEPMD publications, available in www.niepmd.tn.nic.in /publication.php)
 
@@ -9987,12 +9715,11 @@ abilities.pdf
 6. https://www.apa.org/pi/disability/resources/assessment-disabilities
 7. https://www.thoughtco.com/assessing-students-with-special-needs-3110248
 
-
 ## MD · C2 - Curriculum Development, Adaptation and Evaluation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 143–145*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 143–145*
 
 Curriculum Development, Adaptation and Evaluation
-Course code: C2 (MD)   Credits: 02   Hours: 60
+Course code: C2 (MD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -10021,49 +9748,48 @@ disabilities.
 
 #### Unit 1: Curriculum and Its’ Designing
 
-- 1.1.    Curriculum-Concept, Types and Models
-- 1.2.    Approaches and Steps for Curriculum designing
-- 1.3.    Curricular needs of children with MD in scholastic areas.
-- 1.4.    Curricular needs of children with MD in non-scholastic areas
-- 1.5.    Curricular framework for 21st Century. (Individualized Educational
+- 1.1. Curriculum-Concept, Types and Models
+- 1.2. Approaches and Steps for Curriculum designing
+- 1.3. Curricular needs of children with MD in scholastic areas.
+- 1.4. Curricular needs of children with MD in non-scholastic areas
+- 1.5. Curricular framework for 21st Century. (Individualized Educational
 Programme(IEP), Individualized Family support Plan (IFSP), Individualized
 transition Plan(ITP), Individualized Vocational Education Plan (IVEP), Lesson Plan,
 Group teaching.
 
 #### Unit 2: Developing Literacy Skills: Reading
 
-- 2.1.    Pre-requisites for reading and emergent reading skills
-- 2.2.    Assessment of reading skills at different levels
-- 2.3.    Approaches and Strategies to develop reading skills and independent reading
-- 2.4.    Types and Models of developing reading skills
-- 2.5.    Challenges and Remedial strategies
+- 2.1. Pre-requisites for reading and emergent reading skills
+- 2.2. Assessment of reading skills at different levels
+- 2.3. Approaches and Strategies to develop reading skills and independent reading
+- 2.4. Types and Models of developing reading skills
+- 2.5. Challenges and Remedial strategies
 
 #### Unit 3: Developing Literacy Skills: Writing
 
-- 3.1.    Pre-requisites for writing and emergent writing skills
-- 3.2.    Assessment of written language at different levels
+- 3.1. Pre-requisites for writing and emergent writing skills
+- 3.2. Assessment of written language at different levels
 
-
-- 3.3.   Components and types of writing
-- 3.4.   Steps and Strategies in Developing Writing
-- 3.5.   Challenges and Remedial Strategies
+- 3.3. Components and types of writing
+- 3.4. Steps and Strategies in Developing Writing
+- 3.5. Challenges and Remedial Strategies
 
 #### Unit 4: Curricular Adaptation
 
-- 4.1.   Curricular Adaptation- Meaning and Principles
-- 4.2.   Need Assessment and decision making for Adaptation
-- 4.3.   Adapting Curriculum- Content, Teaching-learning Material, and Instruction
-- 4.4.   Types of Adaptation and Process
-- 4.5.   Adaptation and Accommodations in Student’s Evaluation and Examinations
+- 4.1. Curricular Adaptation- Meaning and Principles
+- 4.2. Need Assessment and decision making for Adaptation
+- 4.3. Adapting Curriculum- Content, Teaching-learning Material, and Instruction
+- 4.4. Types of Adaptation and Process
+- 4.5. Adaptation and Accommodations in Student’s Evaluation and Examinations
 
 #### Unit 5: Curricular Evaluation
 
-- 5.1.   Concept, Need for Curricular Evaluation
-- 5.2.   Factors associated with Curricular Evaluation (Learner, Content, Instructor and
+- 5.1. Concept, Need for Curricular Evaluation
+- 5.2. Factors associated with Curricular Evaluation (Learner, Content, Instructor and
 Resources)
-- 5.3.   Areas of Curricular Evaluation: Context, Input, Process and Product
-- 5.4.   Methods and Tools for Curricular Evaluation
-- 5.5.   Challenges in Curricular Evaluation
+- 5.3. Areas of Curricular Evaluation: Context, Input, Process and Product
+- 5.4. Methods and Tools for Curricular Evaluation
+- 5.5. Challenges in Curricular Evaluation
 
 #### Transaction: Lecture-cum-Demonstration, Group assignments, Discussion, Assignments and Tests
 
@@ -10098,7 +9824,6 @@ Education of Students with Deafblindness. Ahmedabad India
 - Posner, G.J., & Rudnitsky, A.N. (2005). Course Design: A Guide to curriculum
 - Development for Teachers. Pearson, London.
 
-
 - Banerjee, R.; Banerjee, A.; Hamblin, T.; Dutt, V. & Sur, J. (1999). Curriculum
 Guidelines for Students with Multiple Disabilities: Physical and Neurological, IICP,
 Calcutta
@@ -10117,13 +9842,12 @@ eries_VII/Series_VII_Part_1-What_are_curriculum_adaptations.pdf
 partnerships/children-with-multiple-disabilities/
 - www.niepmd.tn.nic.in
 
-
 ## MD · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 146–148*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 146–148*
 
 Intervention and Teaching Strategies
 
-Course code:   C3 (MD)   Credits: 02   Hours: 60
+Course code: C3 (MD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -10145,51 +9869,50 @@ impairment.
 
 #### Unit 1: Early Intervention
 
-- 1.1    Concepts, principles of early intervention and importance of brain plasticity
-- 1.2    Teaching self help skills, feeding and oro-motor skills
-- 1.3    Multimodal approaches to facilitate development of Language, communication and
+- 1.1 Concepts, principles of early intervention and importance of brain plasticity
+- 1.2 Teaching self help skills, feeding and oro-motor skills
+- 1.3 Multimodal approaches to facilitate development of Language, communication and
 speech, Cognition, social emotional skills, learning to play.
-- 1.4    Teaching Pre-requisite skills for reading, writing, arithmetic and other related skills.
-- 1.5    Individualized Family Support Plan (IFSP)
+- 1.4 Teaching Pre-requisite skills for reading, writing, arithmetic and other related skills.
+- 1.5 Individualized Family Support Plan (IFSP)
 
 #### Unit 2: Therapeutic Intervention Strategies
 
-- 2.1   Applied Behaviour analysis (ABA)
-- 2.2   NDT, SIT, Hydrotherapy and Occupational Therapy
-- 2.3   AAC - Total Communication
-- 2.4   Sports and Games (Special Olympics, Paralympics& Abilympics)
-- 2.5   Visual and Performance arts (dance, music, drama and yoga theatre art),
+- 2.1 Applied Behaviour analysis (ABA)
+- 2.2 NDT, SIT, Hydrotherapy and Occupational Therapy
+- 2.3 AAC - Total Communication
+- 2.4 Sports and Games (Special Olympics, Paralympics& Abilympics)
+- 2.5 Visual and Performance arts (dance, music, drama and yoga theatre art),
 Animal assisted therapy, social skills training, and recreational activities
 
 #### Unit 3: Teaching Methods, Techniques and Strategies
 
-- 3.1    Stages of learning: Acquisition, Maintenance, Fluency and Generalization
-- 3.2    Principles of teaching: Concrete-abstract, Known to unknown, Simple to complex
+- 3.1 Stages of learning: Acquisition, Maintenance, Fluency and Generalization
+- 3.2 Principles of teaching: Concrete-abstract, Known to unknown, Simple to complex
 and Whole to part
-- 3.3    Teaching Strategies, Task analysis, Prompting, Fading, Chaining, Shaping and
+- 3.3 Teaching Strategies, Task analysis, Prompting, Fading, Chaining, Shaping and
 Modelling
-- 3.4    Teaching approaches: Multisensory, Montessori, Project method, Play-Way
-- 3.5    Reinforcement: Types, Schedule and Principles, Differential Reinforcements Token
+- 3.4 Teaching approaches: Multisensory, Montessori, Project method, Play-Way
+- 3.5 Reinforcement: Types, Schedule and Principles, Differential Reinforcements Token
 Economy System
 
 #### Unit 4: Universal Design in Learning
 
-- 4.1    PECS
-- 4.2    Discrete Trail Training
+- 4.1 PECS
+- 4.2 Discrete Trail Training
 
-
-- 4.3      Themes, Mind mapping, Calendar system, Probing Teaching Strategies and
+- 4.3 Themes, Mind mapping, Calendar system, Probing Teaching Strategies and
 Techniques
-- 4.4      TEACCH, VBA & AT, Floor time and Miller method.
-- 4.5      Class room behaviour management and differentiated instruction strategies
+- 4.4 TEACCH, VBA & AT, Floor time and Miller method.
+- 4.5 Class room behaviour management and differentiated instruction strategies
 
 #### Unit 5: Teaching Methods, Approaches and Strategies for Sensory Impairment
 
-- 5.1    Hand under hand, Hand over hand
-- 5.2    Teaching Sign Language and Tactile Sign Language
-- 5.3    Teaching Braille
-- 5.4    Teaching Computers
-- 5.5    O&M
+- 5.1 Hand under hand, Hand over hand
+- 5.2 Teaching Sign Language and Tactile Sign Language
+- 5.3 Teaching Braille
+- 5.4 Teaching Computers
+- 5.5 O&M
 
 #### Transaction: Lecture-cum-Demonstration, Group assignments, Discussion, Assignments and Tests
 
@@ -10230,7 +9953,6 @@ University of Newfoundland, Newfoundland.
 and Severely Handicapped Individuals. PRO-ED, Austin.
 - Banerjee, R. (1996), Behaviour Management, IICP, Kolkata
 
-
 - Warrick, A. & Kaul, S. (2002). Everyone is Talking: Making Communication Displays,
 IICP, Kolkata
 - Reading Kit by Dr Reena Sen, IICP
@@ -10249,12 +9971,11 @@ Chapter-9-Special_Education_Eligibility.pdf
 multiple-disabilities/
 - https://ceedar.education.ufl.edu/wp-content/uploads/2014/09/IC-3_FINAL_03-03-15.pdf
 
-
 ## MD · C4 - ICT & Assistive Technology
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 149–151*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 149–151*
 
 ICT & Assistive Technology
-Course code: C4 (MD)   Credits: 02   Hours: 60
+Course code: C4 (MD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -10272,59 +9993,58 @@ assistive /independent living.
 
 #### Unit 1: Introduction to Assistive Technology (AT)
 
-- 1.1    Concept, Definition and the Importance of AT
-- 1.2    History of Assistive Technology
-- 1.3    Lifecycle approaches of using Assistive Technology
-- 1.4    Levels of Assistive Technology and the difference between Assistive Technology
+- 1.1 Concept, Definition and the Importance of AT
+- 1.2 History of Assistive Technology
+- 1.3 Lifecycle approaches of using Assistive Technology
+- 1.4 Levels of Assistive Technology and the difference between Assistive Technology
 and Adaptive Technology
-- 1.5    Universal design for learning
+- 1.5 Universal design for learning
 
 #### Unit 2: Assistive Technology for Communication, Academic Learning and Assistive Living
 
-- 2.1     Problems exhibited by the students with disabilities in communication, learning and
+- 2.1 Problems exhibited by the students with disabilities in communication, learning and
 in independent living
-- 2.2     Technology that supports language and communication
-- 2.3     Technology tools that strengthens academic learning
-- 2.4     Technology that supports assistive /independent living and livelihood skills
-- 2.5     Technology that supports home management, Issues of procuring & using assistive
+- 2.2 Technology that supports language and communication
+- 2.3 Technology tools that strengthens academic learning
+- 2.4 Technology that supports assistive /independent living and livelihood skills
+- 2.5 Technology that supports home management, Issues of procuring & using assistive
 technology in rural / urban settings
 
 #### Unit 3: Assistive Technology to Support Universal Design for Learning (UDL)
 
-- 3.1     UDL: Concept, Meaning Definitions and Aim, emerging AT Trends and
+- 3.1 UDL: Concept, Meaning Definitions and Aim, emerging AT Trends and
 Innovations,
-- 3.2     Case Studies and Best Practices in UDL
-- 3.3     UDL: principles, goals and applications in the class room
-- 3.4     UDL: application on curriculum and material preparations
-- 3.5     Assistive Technology (AT) as a UDL Component, Customization, integration and
+- 3.2 Case Studies and Best Practices in UDL
+- 3.3 UDL: principles, goals and applications in the class room
+- 3.4 UDL: application on curriculum and material preparations
+- 3.5 Assistive Technology (AT) as a UDL Component, Customization, integration and
 Personalization with AT, AT Solutions for Multiple Disabilities within UDL
 
 #### Unit 4: Assistive Technology to Enhance Social Skills, Orientation and Mobility
 
-- 4.1      Concept, Meaning and Definitions of Social Communication, Orientation and
+- 4.1 Concept, Meaning and Definitions of Social Communication, Orientation and
 Mobility
-- 4.2      Prerequisites, Importance, Functions, Types and/or Modes of Communications
-- 4.3      Assistive Listening Devices, Assistive Mobility Devises, Use of Social Media , Use
+- 4.2 Prerequisites, Importance, Functions, Types and/or Modes of Communications
+- 4.3 Assistive Listening Devices, Assistive Mobility Devises, Use of Social Media, Use
 of Browser
-- 4.4      Technology in Sports, Dance, Drama and Music
+- 4.4 Technology in Sports, Dance, Drama and Music
 
-
-- 4.5      AAC, O&M (maintenance of Listening aids, Visual aids, Mobility cane, use of
+- 4.5 AAC, O&M (maintenance of Listening aids, Visual aids, Mobility cane, use of
 Wheelchair, Motorized wheelchair, Crutches, Calipers, Artificial limbs, Tri-cycles,
 Cars and Other mobility equipment)
 
 #### Unit 5: Access to Computer
 
-- 5.1    Orientation to Computers, parts of computers, programmes in computer,
+- 5.1 Orientation to Computers, parts of computers, programmes in computer,
 Orientation to use of tablets and mobile phones.
-- 5.2    Development and dissemination of Audio materials and resources, Application of
-computer in teaching (digital instructions, CAI) , Introduction to AI
-- 5.3    Application of technology in the classroom (smart board, Portable reading devices,
+- 5.2 Development and dissemination of Audio materials and resources, Application of
+computer in teaching (digital instructions, CAI), Introduction to AI
+- 5.3 Application of technology in the classroom (smart board, Portable reading devices,
 Magnifiers, CCTV voice output devices)
-- 5.4    Alternate input devises (Sensors, Joy sticks, Switches, Mouse, Key board, Head
+- 5.4 Alternate input devises (Sensors, Joy sticks, Switches, Mouse, Key board, Head
 pointers, Touch screen, Eye gazer, Optical recognition software, Tactile diagrams,
 Digital Accessible Information Systems (DAISY)
-- 5.5    Alternate out put options (Screen magnification, Screen reader, Refreshable Braille
+- 5.5 Alternate out put options (Screen magnification, Screen reader, Refreshable Braille
 display, Braille embosser, Mobile screen reader tools)
 
 #### Transaction: Lecture-cum-Demonstration, Group assignments, Discussion, Assignments and Tests
@@ -10362,7 +10082,6 @@ Technology. Sterling Publishers Pvt. Ltd., New Delhi.
 - Thomas, W.K. (1999). Assistive Technology Essential Human Factors. Allyn &
 Baccon, Boston
 
-
 - Lancioni GE, Sigafoos J, O Reilly MF, Singh NN (2012) Assistive Technology:
 Interventions for Individuals with Severe/Profound and Multiple Disabilities. New York:
 Springer.
@@ -10386,13 +10105,12 @@ through-disabilitytech/?gad_source=1&gclid=Cj0KCQiA4NWrBhD-
 ARIsAFCKwWvy_7fH-cf4xnRquX4YLVG4l9acNlhmrViEwIZ4PGqosr9-
 ABf9jDMaArbtEALw_wcB
 
-
 ## MD · C5 - Psychosocial and Family Issues
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 152–154*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 152–154*
 
 Psychosocial and Family Issues
 
-Course code: C5 (MD)   Credits: 02   Hours: 60
+Course code: C5 (MD) Credits: 02 Hours: 60
 
 #### Introduction:
 
@@ -10436,7 +10154,6 @@ their families.
 - 3.3 Local Level Committee/ Group Homes/ Respite Care
 - 3.4 Parent guidance and counseling service
 - 3.5 Parents association/ Support group- Objectives and Mission
-
 
 #### Unit 4: Community Resource Mobilization
 
@@ -10485,7 +10202,6 @@ Mcgraw Hill, New Delhi
 - Jeychandran, P., & Vimala, V. (1992). MDPS, Vijay Human Services, Chennai.
 - Jha, M.M. (2002). School without walls: Inclusive Education for All.
 
-
 Heinemann, Oxford.
 - Kebel, D. (1997). The management of Anxiety, B 1 Churchill Livingstone, New
 Delhi.
@@ -10510,7 +10226,7 @@ Human Rights Commission, New Delhi.
 - Sense International India (2017). Handbook on Deafblindness. Ahmedabad India
 - Tomilson, S. (1982). A Sociology of Special Education. Routleadge and Kegan
 Paul. London.
-- Turnbull, A.P. and Turnbull, H.R.           (1986). Families, professionals and
+- Turnbull, A.P. and Turnbull, H.R. (1986). Families, professionals and
 exceptionality: A special Partnership. Ohio: Mrerill, Columbus.
 - Turnbull, A.P., & Schulz, J.B.(1979). Mainstreaming handicapped students: A
 guide for the classroom teacher. Allyn and Bacon, Inc. Boston.
@@ -10524,79 +10240,75 @@ Edition (ICD-10). W.H.O., Geneva.
 - https://files.eric.ed.gov/fulltext/EJ847482.pdf
 - https://www.aimspress.com/article/doi/10.3934/medsci.2019.2.158?viewType=HTML
 
-
 ## MD · E1 - Disability & Inclusion
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 224–224*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 224–224*
 
 ```text
                                    Disability & Inclusion
 
-Course Code E 1 (MD)                                Credits: 02                     Hours: 60
-
+Course Code E 1 (MD) Credits: 02 Hours: 60
 
 Course content: 1. Visits to organisations working in the area of disabilities (e.g.
 Special Schools, Therapy centres, Rehabilitation organisations, and Inclusive Schools).
 2. Class room observation
 
-       Disability Educational        Hrs (60) Tasks for the               Description
-                  Setting                     Student- teachers
+       Disability Educational Hrs (60) Tasks for the Description
+                  Setting Student- teachers
         Focus
-       MD         Special school     40 hrs       Observation of          Minimum 10
-                  of PwMD                        groups from early        school Periods.
-                                                 intervention,            Write a report and
-                                                 /preparatory level to    submit.
+       MD Special school 40 hrs Observation of Minimum 10
+                  of PwMD groups from early school Periods.
+                                                 intervention, Write a report and
+                                                 /preparatory level to submit.
                                                  secondary/prevocati
                                                  onal levels.
-       HI, VI,   Minimum 3           15 hrs      Classroom Observation    Minimum 30
-       CP, ASD , Special schools                 and Report               school Periods
+       HI, VI, Minimum 3 15 hrs Classroom Observation Minimum 30
+       CP, ASD, Special schools and Report school Periods
                                      (5 Hrs
-       ID and    for HI, VI,
+       ID and for HI, VI,
                                      each in
-       resource  CP, Autism
+       resource CP, Autism
                                      each
-       units of  or ID and                                             10 school Periods
+       units of or ID and 10 school Periods
                                      disabilit
-       SLD       resource                                              in each Special
+       SLD resource in each Special
                                      y)
-                 units of SLD                                          school.
+                 units of SLD school.
                                                                        Submit report
-       Any          Inclusive        5 hrs       Classroom Observation Minimum 10
-       Disability   School                       and Report            school Periods
-                    available in the                                   Submit report.
+       Any Inclusive 5 hrs Classroom Observation Minimum 10
+       Disability School and Report school Periods
+                    available in the Submit report.
                     neighbourhood
 
 Note:
    - Schedule for practical for E-1 shall be included in the time table (ten working days
       may be allocated).
-   -     Observations as mentioned are essential. However, if schools for other
+   - Observations as mentioned are essential. However, if schools for other
          disabilities are not available in the nearby area, the same may be conducted as
          observation at Inclusive school/ education, therapy centres or services being
          provided in the Resource room/ Home based education or vice versa with other
          disability.
 ```
 
-
 ## MD · E2 - Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 225–225*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 225–225*
 
 ```text
                             DISABILITY SPECIALISATION
 
-
-Course Code: E 2 (MD)                          Credits: 05                      Hours: 150
+Course Code: E 2 (MD) Credits: 05 Hours: 150
 Course Content: Individualised Educational Programme (IEP).
 
-Sl. Tasks for the Student- Disability Educational Hrs            Description
-No.        teachers           Focus        Setting    (150)
- 1 Individualised Family Development Early              30         Assess and Develop IFSP
-    Support Plan (IFSP)   al delay    intervention                 for a child with severe
-                                      centre/ similar              developmental delay under
+Sl. Tasks for the Student- Disability Educational Hrs Description
+No. teachers Focus Setting (150)
+ 1 Individualised Family Development Early 30 Assess and Develop IFSP
+    Support Plan (IFSP) al delay intervention for a child with severe
+                                      centre/ similar developmental delay under
                                       units
                                                                    3 years. Implement at least
                                                                    10 sessions as per the
                                                                    programme and report.
-2, IEP in special school/   ID            Special school, 55 Assess two students with
-   home based                             home based               multiple disability
+2, IEP in special school/ ID Special school, 55 Assess two students with
+   home based home based multiple disability
                                                                    functioning at different
                                                                    levels and attending
                                                                    different classes in a
@@ -10605,8 +10317,8 @@ No.        teachers           Focus        Setting    (150)
                                                                    education. Develop an IEP
                                                                    and implement at least 10
                                                                    lessons each.
- 3 IEP in inclusive class   ID            Inclusive           55 Assess two students with
-   room                                   schools                  multiple disability
+ 3 IEP in inclusive class ID Inclusive 55 Assess two students with
+   room schools multiple disability
                                                                    functioning at different
                                                                    levels and attending
                                                                    different classes in an
@@ -10618,32 +10330,30 @@ No.        teachers           Focus        Setting    (150)
                                                                    inclusive class in
                                                                    collaboration with the class
                                                                    teacher
-   4 Observation of support        ID     Institute/ Clinic 10 hrs Submit report.
+   4 Observation of support ID Institute/ Clinic 10 hrs Submit report.
             services
  Note: Schedule for practical for E-2 shall be included in the time table (minimum eleven
 working days may be allocated). Skill for micro teaching shall be selected with reference
 to Major Disability.
 ```
 
-
 ## MD · E3 - Lesson Planning, Development of TLM and Teaching
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 226–226*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 226–226*
 
 ```text
                 Lesson Planning, Development of TLM and Teaching
 
-
-E3 (MD) Group Teaching                             Credits: 3
+E3 (MD) Group Teaching Credits: 3
      Hours: 90
 
 Course content: 1. Lesson planning and development of teaching learning material
 2. Group teaching in special schools
 
-      Sl.         Tasks for the    Disability Educational Hrs          Description
-      No.           Student-        Focus       Setting (90)
+      Sl. Tasks for the Disability Educational Hrs Description
+      No. Student- Focus Setting (90)
                     teachers
-      1.       Lesson Planning and    MD        Special   40           The student teacher has
-                    Teaching                    School                 to develop 10 lessons
+      1. Lesson Planning and MD Special 40 The student teacher has
+                    Teaching School to develop 10 lessons
                                                                        that includes at least 2
                                                                        lessons for each level
                                                                        /class ranging from
@@ -10654,14 +10364,14 @@ Course content: 1. Lesson planning and development of teaching learning material
                                                                        lessons should include
                                                                        cocurricular activities,
                                                                        relevant TLM and also
-                                                                       use of technology .
-           2    a. Lesson planning        MD      Resource      40 hrs 10 lessons with
-                 and execution on                  Room/               suitable adaptation and
-               different levels for all           Inclusive            modifications, suitable
-                      subjects                     school              TLM and use the
+                                                                       use of technology.
+           2 a. Lesson planning MD Resource 40 hrs 10 lessons with
+                 and execution on Room/ suitable adaptation and
+               different levels for all Inclusive modifications, suitable
+                      subjects school TLM and use the
                                                                        principle of UDL.
-        3      School Sensitisation       MD      Regular       10 hrs Submit report
-                on Disabilities for               School
+        3 School Sensitisation MD Regular 10 hrs Submit report
+                on Disabilities for School
                 regular staff, Peer
                 group and Parents
 
@@ -10670,38 +10380,36 @@ of all the lessons taught and the relevant TLM must be made available to the ext
 during the final practical examination.
 ```
 
-
 ## MD · E4 - Subject Teaching in Regular Schools
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 227–227*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 227–227*
 
 ```text
                         Subject Teaching in Regular Schools
-Course Code E4 (MD))                        Credits 6                           Hours 180
+Course Code E4 (MD)) Credits 6 Hours 180
 
 Course Content:1. Micro teaching
             2. teaching subjects in regular schools/inclusive schools.
 
-
-      Sl.       Tasks for the     Disability Educational Hrs Description
-      No.          Student-          Focus      Setting (180)
+      Sl. Tasks for the Disability Educational Hrs Description
+      No. Student- Focus Setting (180)
                    teachers
-        1 a. Micro teaching & General – Institute /       20 5 lessons
-           simulated teaching on  student   Respective        (Demonstration of
-           selected skills        teachers  college           Micro teaching Skills
-         2 Macro Teaching         General General /       80 15 lessons
-           A. Lesson planning               inclusive
-           and Teaching for                                   Use technology at
-           subjects selected                                  least in 5 lessons, and
-               c. Languages                                   suitable TLM
-               d. Non Languages                               In inclusive class room
+        1 a. Micro teaching & General – Institute / 20 5 lessons
+           simulated teaching on student Respective (Demonstration of
+           selected skills teachers college Micro teaching Skills
+         2 Macro Teaching General General / 80 15 lessons
+           A. Lesson planning inclusive
+           and Teaching for Use technology at
+           subjects selected least in 5 lessons, and
+               c. Languages suitable TLM
+               d. Non Languages In inclusive class room
                                                               make suitable
                                                               accommodations, and
                                                               use Universal design
                                                               for learning (UDL)
-           B. Lesson planning     General General /       80 15 lessons
-           and Teaching                     inclusive         Use technology at least
-           focussing on                                       in 5 lessons, and
-           adaptation, evaluation                             suitable TLM
+           B. Lesson planning General General / 80 15 lessons
+           and Teaching inclusive Use technology at least
+           focussing on in 5 lessons, and
+           adaptation, evaluation suitable TLM
                c. Languages
                                                               In inclusive class room
                                                               make suitable
@@ -10712,22 +10420,20 @@ Course Content:1. Micro teaching
 
                                                                      .
 
-
 Note: 1. Each lesson must be approved by the supervisor before executing the lessons For final
 practical examination, all the records and TLMs must be submitted to the external examiner.
 2. Certificate from School Head/In charge regarding the performance of the student
 trainee placed should be submitted in the format given by the college.
 ```
 
-
 ## MD · F1 - Supportive Skill Training- Assistive Technology, Other Accessibility Measures
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 263–263*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 263–263*
 
 ```text
     Supportive Skill Training- Assistive Technology, Other Accessibility
                                  Measures
 
-Course Code: F1 (MD)                         Credits: 4                    Hours: 120
+Course Code: F1 (MD) Credits: 4 Hours: 120
 
 All the practical work in the area E and the internship in Area F require to have the assistive
 technology and accessibility measures incorporated suitably. Each learner is expected to
@@ -10747,15 +10453,13 @@ involved technology may also be included and certified by the respective course
 coordinator/tutor and submitted during the final practical examination.
 ```
 
-
 ## MD · F2 - Internship in Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 264–264*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 264–264*
 
 ```text
                    INTERNSHIP IN DISABILITY SPECIALISATION
 
-
-Course Code: F2 (MD)                           Credits: 10                  Hours: 300
+Course Code: F2 (MD) Credits: 10 Hours: 300
 
 Internship involves placement of the B.Ed student trainee/learner in a special school for
 students with multiple disability period of six weeks During the placement the learner is
@@ -10765,7 +10469,7 @@ The student trainee/ learner is expected to carry out the following activities a
 endorsed by the school authority along with the certification of completion of internship.
 
    1. Assessment of students using formal and informal tools and identify the specific
-      learning problems (atleast one in each level/class) and write a comprehensive report .
+      learning problems (atleast one in each level/class) and write a comprehensive report.
    2. Develop an appropriate individualised educational plan (IEP) (current level, annual
       goals, short term objectives, methods and material and evaluation) and implement
       using appropriate method and material/TLM ( atleast 7 sessions for each child each
@@ -10780,15 +10484,13 @@ endorsed by the school authority along with the certification of completion of i
       seek the involvement of the student trainee.
 ```
 
-
 ## MD · F3 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 265–265*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 265–265*
 
 ```text
                         INTERNSHIP AT INCLUSIVE SCHOOL
 
-
-Course code: F3 (MD)                        Credits: 6                    Hours: 180
+Course code: F3 (MD) Credits: 6 Hours: 180
 
 The internship should be guided by faculty supervisor. The internship will be for 4 weeks.
 The learner is expected to be present in the placement premises on the working days during
@@ -10806,22 +10508,21 @@ of internship.
       (atleast 5 lessons for each student to be taught in inclusive class with all other
       students.
    3. In addition, plan and co teach/team teach with the class teacher in different inclusive
-      classes in at least three different subjects . (in each class co teach five lessons.)
+      classes in at least three different subjects. (in each class co teach five lessons.)
    4. Organise at least one parent training programme, one cultural programme, social
       event or sports event in school in consultation with the principal and respective class
       teacher with inclusion in focus.
-   5. Use technology effectively for all the activities during internship. .
+   5. Use technology effectively for all the activities during internship..
    6. Any other academic/ cultural activity in the school for which the school authorities
       seek the involvement of the student trainee.
 ```
 
-
 ## MD · F4 - Internship in Other Disability Special School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 266–266*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 266–266*
 
 ```text
                   Internship in Other Disability Special School
-Course code: F4 (MD)                         Credits: 4                     Hours: 120
+Course code: F4 (MD) Credits: 4 Hours: 120
 
 The internship will be guided by the course supervisor, lasting for two weeks. The learner is
 expected to be present in the placement premises on the working days during the internship.
@@ -10839,14 +10540,13 @@ after getting the certificate and endorsement of the school authority.
    4. Organise at least one parent training programme, one cultural programme, social
       event or sports event in school in consultation with the principal and respective class
       teacher with inclusion in focus.
-   5. Use technology effectively for all the activities during internship. .
+   5. Use technology effectively for all the activities during internship..
    6. Any other academic/ cultural activity in the school for which the school authorities
       seek the involvement of the student trainee.
 ```
 
-
 ## MD · Appendix - Suggestive Reading, Indian Authors (MD)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 313–314*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 313–314*
 
 Suggestive Reading (Indian Authors) -B.Ed.-MD
 List of Books.
@@ -10869,9 +10569,9 @@ India. Taylor & Francis.
 11. Kalyanpur, M. (2021). Development, education and learning disability in India. Springer Nature.
 12. Kaushik, B. (2024). Equitable and inclusive school education: Ideation to implementation. Taylor
 & Francis.
-13. Kazmi, S. S.,   &   Ali, M.   (2021). Textbook   of   special   education.   PROGRESSIVE
+13. Kazmi, S. S., & Ali, M. (2021). Textbook of special education. PROGRESSIVE
 PUBLICATIONS.
-14. Kazmi, S. S.,   &   Ali, M.   (2021). Textbook   of   special   education.   PROGRESSIVE
+14. Kazmi, S. S., & Ali, M. (2021). Textbook of special education. PROGRESSIVE
 PUBLICATIONS.
 15. Kumar, R., & Refaei, B. (2021). Equity and inclusion in higher education: Strategies for teaching.
 16. Kumar, R., & Refaei, B. (2021). Equity and inclusion in higher education: Strategies for teaching.
@@ -10887,7 +10587,6 @@ policy 2020: An overview. AG PUBLISHING HOUSE (AGPH Books).
 24. Sarangapani, P. M., & Pappu, R. (2021). Handbook of education systems in South Asia. Springer.
 25. Senjam, S. S. (2020). An introduction to assistive technology.
 311
-
 
 26. Shanthi, R. (2024). Developing writing skills for children with hearing impairment. Neelkamal
 Publications Pvt. Ltd.
@@ -10919,16 +10618,14 @@ children/Module%205%20Cerebral%20Palsy.pdf/at_download/file
 
 312
 
-
 # Part 6: Specific Learning Disability (SLD)
 
-
 ## SLD · C1 - Assessment and Identification of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 156–158*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 156–158*
 
 ASSESSMENT AND IDENTIFICATION OF NEEDS
 
-Course Code: C1 (SLD)   Credits: 02   Hours: 60
+Course Code: C1 (SLD) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -10974,7 +10671,6 @@ Characteristics and educational implications of
 tests (TMTs), curriculum based tests, curriculum based assessments, curriculum based
 measurements, portfolios, checklists, rating scales, anecdotal records, observation schedules
 
-
 - 3.4 Standardised / Formal tools – Screening tools (BCSLD, DALI, PRASHAST), IQ assessment
 (WISC, SPM, CPM), Diagnostic (DTLD, DTRD, Aston Index, NIMHANS SLD Index),
 Achievement (GLAD, WRAT)
@@ -11018,12 +10714,11 @@ Learning Disabilities, NIMHANS, Bangalore.
 Sage, New Delhi.
 - Lee. S H., Harris Karen R., & Graham, S. (2003). Handbook of Learning Disabilities. The
 Guilford Press, New York.
-- Lerner, J. W. , & Beverely.j (2014). Learning Disabilities and Related Disabilities:
+- Lerner, J. W., & Beverely.j (2014). Learning Disabilities and Related Disabilities:
 Strategies for Success, New York: Cengage Learning
 - Nakra, O. (2023). Children and Learning Difficulties. Allied Publishers.
 - Raj, F. (2010). Breaking Through – A hand book for parents and teachers of children with
 specific learning disabilities. Vifa Pub, Secunderabad.
-
 
 - Reddy L. G., Ramaa, R., & Kusuma, A. (2000).Learning Disabilities: A practical Guide to
 Practitioners. Discovery Publishers, New Delhi.
@@ -11037,13 +10732,12 @@ https://www.accessibletextbooksforall.org/stories/creating-learn-my-way-epub-and
 
 https://www.twinkl.co.in/
 
-
 ## SLD · C2 - Curriculum Designing, Adaptation and Evaluation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 159–161*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 159–161*
 
 CURRICULUM DESIGNING, ADAPTATION AND EVALUATION
 
-Course Code: C2 (SLD)   Credit: 02   Hours: 60
+Course Code: C2 (SLD) Credit: 02 Hours: 60
 
 #### Introduction
 
@@ -11069,51 +10763,50 @@ After completing the course, the learners will be able to
 
 #### Unit 1: Curriculum Designing
 
-- 1.1    Curriculum: Meaning and elements; difference between curriculum and syllabus
-- 1.2    Types of curricula - Core, collateral, support, hidden, subject centered, learner centered,
+- 1.1 Curriculum: Meaning and elements; difference between curriculum and syllabus
+- 1.2 Types of curricula - Core, collateral, support, hidden, subject centered, learner centered,
 learning centered
-- 1.3    Curriculum design: Concept and definition
-- 1.4    Principles of curriculum design
-- 1.5    Principles of an inclusive curriculum design
+- 1.3 Curriculum design: Concept and definition
+- 1.4 Principles of curriculum design
+- 1.5 Principles of an inclusive curriculum design
 
 #### Unit 2: Curriculum Hierarchies
 
-- 2.1    Reading (English and any regional language)
-- 2.2    Writing
-- 2.3    Mathematics
-- 2.4    Science
-- 2.5    Social studies
+- 2.1 Reading (English and any regional language)
+- 2.2 Writing
+- 2.3 Mathematics
+- 2.4 Science
+- 2.5 Social studies
 
 #### Unit 3: Instructional designing and planning
 
-- 3.1    Instructional design: Meaning and steps (ADDIE Model, and Dick and Carey Model)
-- 3.2    Instructional planning: meaning and steps
-- 3.3    Instructional planning: pyramid plan, unit plan, and lesson plan design
-- 3.4    Taxonomies of learning – Cognitive (Bloom’s and Anderson’s), Psychomotor & Affective
-- 3.5    Instructional models – Direct instruction, Explicit direct instruction, Gradual release of
+- 3.1 Instructional design: Meaning and steps (ADDIE Model, and Dick and Carey Model)
+- 3.2 Instructional planning: meaning and steps
+- 3.3 Instructional planning: pyramid plan, unit plan, and lesson plan design
+- 3.4 Taxonomies of learning – Cognitive (Bloom’s and Anderson’s), Psychomotor & Affective
+- 3.5 Instructional models – Direct instruction, Explicit direct instruction, Gradual release of
 responsibility, 5E instructional model
-
 
 #### Unit 4: Adaptation, Modification, Accommodation
 
-- 4.1    Definition and concept of adaptation, modification, accommodation; implications for
+- 4.1 Definition and concept of adaptation, modification, accommodation; implications for
 students with SLD
-- 4.2    Environmental adaptations – nature and types; Curriculum adaptations - Principles and steps
+- 4.2 Environmental adaptations – nature and types; Curriculum adaptations - Principles and steps
 of adaptation
-- 4.3    Differentiated instruction – Meaning, process, and strategies
-- 4.4    Individualised Education Programme/Plan - Need, scope, and process of development
-- 4.5    Examination Provisions - CBSE, ICSE, IB, IGCSE, NIOS and various state boards.
+- 4.3 Differentiated instruction – Meaning, process, and strategies
+- 4.4 Individualised Education Programme/Plan - Need, scope, and process of development
+- 4.5 Examination Provisions - CBSE, ICSE, IB, IGCSE, NIOS and various state boards.
 
 #### Unit 5: Evaluation
 
-- 5.1    Evaluation- Concept and scope (curriculum evaluation and student evaluation)
-- 5.2    Curriculum evaluation types (formative, summative, diagnostic) and their purpose
-- 5.3    Factors in curriculum evaluation
-- 5.4    Tools for
+- 5.1 Evaluation- Concept and scope (curriculum evaluation and student evaluation)
+- 5.2 Curriculum evaluation types (formative, summative, diagnostic) and their purpose
+- 5.3 Factors in curriculum evaluation
+- 5.4 Tools for
 - 5.4.1 Programme evaluation
 - 5.4.2 Process evaluation
 - 5.4.3 Student evaluation
-- 5.5    Evaluation of IEP as a curriculum – factors and key considerations
+- 5.5 Evaluation of IEP as a curriculum – factors and key considerations
 
 #### Transaction
 
@@ -11144,7 +10837,6 @@ problems and/or dysgraphia
 - Effective Differentiated Instruction. Pearson, London.
 - Karten, T. J. (2010). Inclusion strategies that work! Research-Based Methods for the
 
-
 - classroom. Corwin, California.
 - William, N. B. (2007). Differentiating Instruction for Students With Learning
 - Disabilities: Best Teaching Practices for General and Special Educators. Corwin,
@@ -11157,13 +10849,12 @@ www.Idonline.org/Id_indepth/writing/dysgraphia/
 https://www.bdadyslexia.org.uk/
 www.Idonline.org/Id_indepth/writing/dysgraphia
 
-
 ## SLD · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 162–164*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 162–164*
 
 Intervention and Teaching Strategies
 
-Course Code: C3 (SLD)   Credit: 02   Hours: 60
+Course Code: C3 (SLD) Credit: 02 Hours: 60
 
 #### Introduction
 
@@ -11209,7 +10900,6 @@ After completing the course, the learners will be able to
 - 3.3 Strategies for developing handwriting, spelling and written expression
 - 3.4 Strategies for Reading and writing across the curriculum
 - 3.5 Strategies for differentiation and inclusion in the classroom
-
 
 #### Unit 4: Interventions for Mathematics
 
@@ -11261,7 +10951,6 @@ strategies
 standards. Corwin Press, CA.
 - Lee. S H., Harris K, R., & Graham, S. (2003). Handbook of Learning Disabilities.
 
-
 - The Guilford Press, New York.
 - Lerner, J. W. (2011). Learning Disabilities. Houghton Mifflin Brookes, Boston.
 - Martin, L, C. (2009). Strategies for Teaching Students with Learning Disabilities:
@@ -11286,13 +10975,12 @@ standards. Corwin Press, CA.
 - https://www.accessibletextbooksforall.org/accessible-epub-guide
 - https://www.cricksoft.com/uk/clicker
 
-
 ## SLD · C4 - ICT & Assistive Technology
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 165–167*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 165–167*
 
 ICT & Assistive Technology
 
-Course Code: C4 (SLD)   Credit: 02   Hours: 60
+Course Code: C4 (SLD) Credit: 02 Hours: 60
 
 #### Introduction
 
@@ -11314,7 +11002,7 @@ classrooms
 #### Unit 1: Concept of Technology
 
 - 1.1 Meaning, need and significance of technology in education of children with SLD
-- 1.2 ICT : Meaning and scope
+- 1.2 ICT: Meaning and scope
 - 1.3 Assistive technology (AT): Meaning and scope
 - 1.4 Role & use of AT for children with SLD
 - 1.5 Technology integration vs technology use in the curriculum
@@ -11337,12 +11025,11 @@ boards, Multimedia Presentations, screen magnifiers
 - 3.5 Consideration for selection of tools – no tech, low tech, high tech, low cost,
 high cost
 
-
 #### Unit 4: Technology for Classroom Engagement
 
 - 4.1 Classroom engagement – Meaning and components
-- 4.2 Reading, Writing & Mathematics - Talking books, recorder, optical character recognition ,
-speech recognition systems, alternative writing surfaces , pencil grips , podcast, proof reading
+- 4.2 Reading, Writing & Mathematics - Talking books, recorder, optical character recognition,
+speech recognition systems, alternative writing surfaces, pencil grips, podcast, proof reading
 software, talking calculators, electronic math worksheets, fluidity software
 - 4.3 Organising - Sticky notes, highlighter pens, or highlighter tape, graphic organisers, digital
 organisers
@@ -11386,8 +11073,7 @@ London.
 - Newby, T.J. (2010). Educational Technology for Teaching and Learning (4th Edition).
 Pearson, London.
 
-
-Senjam , S. S.(Ed. ) (2021). An Introduction to Assistive Technology. United Kingdom: Nova
+Senjam, S. S.(Ed. ) (2021). An Introduction to Assistive Technology. United Kingdom: Nova
 Science Publishers.
 - West. T.G. (2009). In the Mind's Eye: Creative Visual Thinkers, Gifted Dyslexics, and
 the Rise of Visual Technologies. Prometheus Books, New York.
@@ -11398,13 +11084,12 @@ https://www.aicte-india.org/sites/default/files/AT/Assistive%20technology%20for%
 https://www.ldao.ca/introduction-to-ldsadhd/what-helps/assistive-technology/
 https://exceptionalchildren.org/blog/sett-framework-and-evaluating-assistive-technology-remotely
 
-
 ## SLD · C5 - Psycho-Social and Family Issues
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 168–169*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 168–169*
 
 Psycho-Social and Family Issues
 
-Course Code: C5 (SLD)   Credits: 02   Hours: 60
+Course Code: C5 (SLD) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -11452,7 +11137,6 @@ Module 3: Adolescents with SLD
 - 4.1 Contemporary behavioural intervention approaches
 - 4.2 Cognitive behavioural approaches
 
-
 - 4.3 Parent training approaches
 - 4.4 Social Emotional Learning (SEL) approach
 - 4.5 Schoolwide systems approach
@@ -11496,137 +11180,130 @@ https://www.verywellfamily.com/how-learning-disabilities-can-affect-behavior-216
 https://www.ldatschool.ca/social-skills-training/
 https://journals.sagepub.com/doi/10.2307/1593630
 
-
 ## SLD · E1 - Disability and Inclusion
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 229–229*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 229–229*
 
 ```text
                             DISABILITY AND INCLUSION
-Course Code: E1 (SLD)                              Credits: 02                      Hours: 60
+Course Code: E1 (SLD) Credits: 02 Hours: 60
 1. Visits organisations working in the area of disabilities (e.g. Special Schools,
 Therapy centres, Rehabilitation organisations, and Inclusive Schools). Write a report
 on one organisation of each type (special school, rehabilitation organisation, inclusive
 school, therapy centre) and submit it for evaluation.
 2. Classroom observation
 
-       Disability Educational            Hrs.       Tasks for the             Description
-        Focus Setting                    (45)         learners
-        SLD         Centres/         30          Observation of the       Minimum 30
-                    inclusive                   students with SLD in      school periods.
-                    schools/                    the class, the            Write a report and
-                    alternative                 classroom                 submit.
-                    schools for                 organisation, student
-                    students with               – teacher interaction,
-                    learning                    teaching methods
-                    challenges                  used by the teacher.
+       Disability Educational Hrs. Tasks for the Description
+        Focus Setting (45) learners
+        SLD Centres/ 30 Observation of the Minimum 30
+                    inclusive students with SLD in school periods.
+                    schools/ the class, the Write a report and
+                    alternative classroom submit.
+                    schools for organisation, student
+                    students with – teacher interaction,
+                    learning teaching methods
+                    challenges used by the teacher.
                                                 Observations must
                                                 be conducted across
                                                 grades and in
                                                 different subject
                                                 periods.
-       HI, VI,      Special schools 10          Classroom Observation Minimum 15
-       CP, ASD , for HI, VI,                    and Report            school Periods.
+       HI, VI, Special schools 10 Classroom Observation Minimum 15
+       CP, ASD, for HI, VI, and Report school Periods.
                                     (2 Hrs
-       ID, and      CP, ASD,                                          3 school Periods
+       ID, and CP, ASD, 3 school Periods
                                     each in
-       Multiple ID and                                                in each Special
+       Multiple ID and in each Special
                                     each
-       Disabilities Multiple                                          school.
+       Disabilities Multiple school.
                                     disabilit
-                    Disabilities                                       Write a report
+                    Disabilities Write a report
                                     y)
                                                                       and submit.
-       Any          Inclusive        5          Classroom Observation Minimum 8 school
-       Disability   School                      and Report            Periods
-                    available in the                                  Write a report and
+       Any Inclusive 5 Classroom Observation Minimum 8 school
+       Disability School and Report Periods
+                    available in the Write a report and
                                                                       submit.
                     neighbourhood
 
 Note:
    - Schedule for practical for E-1 shall be included in the time table.
-   -     Observations as mentioned are essential. However, if schools for other disabilities
+   - Observations as mentioned are essential. However, if schools for other disabilities
          are not available in the nearby area, the same may be conducted as observation at
          Inclusive school/ education, therapy centres or services being provided in the Resource
          room/ Home based education or vice versa with other disability.
 ```
 
-
 ## SLD · E2 - Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 230–230*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 230–230*
 
 ```text
                           DISABILITY SPECIALISATION
 
+Course Code: E2 (SLD) Credits: 06 Hours: 180
 
-Course Code: E2 (SLD)                                Credits: 06                Hours: 180
-
-
-        Content                Educational          Hours              Tasks for learners
+        Content Educational Hours Tasks for learners
                                  Setting
 Individualised teaching
-(IEP)                       Alternative             60         Assess two students with SLD/
-                            school/ Special                    learning challenges to diagnose
-                            school/ Inclusive                  their learning needs. Develop
-                            school                             their IEPs and implement at least
+(IEP) Alternative 60 Assess two students with SLD/
+                            school/ Special learning challenges to diagnose
+                            school/ Inclusive their learning needs. Develop
+                            school their IEPs and implement at least
                                                                20 lessons for each student. Write
                                                                a report and submit.
 Development of teacher
-made tests (TMTs)           Institute               60         Develop three TMTs - one each
+made tests (TMTs) Institute 60 Develop three TMTs - one each
                                                                for assessment of process deficits
                                                                and skill deficit, and one for
                                                                evaluation of content (subjects).
                                                                Submit the TMTs.
-Administration              Alternative             60         Administer three standardised
-of tests and                school/    Special                 tests to two students with SLD /
-report writing              school/ Inclusive                  learning    difficulties.   Write
-                            school                             assessment reports and submit.
-
+Administration Alternative 60 Administer three standardised
+of tests and school/ Special tests to two students with SLD /
+report writing school/ Inclusive learning difficulties. Write
+                            school assessment reports and submit.
 
 Note:
-   -    Schedule for the practical shall be included in the timetable and required working days
+   - Schedule for the practical shall be included in the timetable and required working days
         allocated.
-   -    The tasks mentioned are essential and the content/hours may be adapted as per feasibility and
+   - The tasks mentioned are essential and the content/hours may be adapted as per feasibility and
         accessibility.
-   -    Assessment, IEP and all lesson plans must be approved by the supervisor before execution.
+   - Assessment, IEP and all lesson plans must be approved by the supervisor before execution.
 ```
 
-
 ## SLD · E3 - Lesson Planning & Development of TLM
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 231–231*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 231–231*
 
 ```text
                          Lesson Planning & Development of TLM
-Course Code: E3 (SLD)                                  Credits: 04                 Hours: 120
+Course Code: E3 (SLD) Credits: 04 Hours: 120
 
-
-Sr.       Disability Tasks for the learners Educational Hours Description
-No.         Focus                              Setting
-1.        General/ Lesson planning and         Institute 10   Plan 5 subject teaching lessons
-          inclusive development of TLM                        for students in general schools
-                       for micro teaching                     using different micro teaching
+Sr. Disability Tasks for the learners Educational Hours Description
+No. Focus Setting
+1. General/ Lesson planning and Institute 10 Plan 5 subject teaching lessons
+          inclusive development of TLM for students in general schools
+                       for micro teaching using different micro teaching
                                                               skills. Develop appropriate
                                                               TLM to teach the planned
                                                               content as required by the
                                                               micro skill.
-2.          SLD       Lesson planning and       Special  60   Plan 20 lessons for students
-                     development of TLMs School/Inclusi       with SLD/ learning difficulties
-                                             ve School/       to teach curricular skills,
-                                             Alternative      provide interventions for
-                                                school/       process deficits, teach co-
-                                                Clinics       curricular skills. The lessons
+2. SLD Lesson planning and Special 60 Plan 20 lessons for students
+                     development of TLMs School/Inclusi with SLD/ learning difficulties
+                                             ve School/ to teach curricular skills,
+                                             Alternative provide interventions for
+                                                school/ process deficits, teach co-
+                                                Clinics curricular skills. The lessons
                                                               must be in different areas and
                                                               at different levels. Develop
                                                               appropriate TLM to teach the
                                                               planned content.
-3.          Other     Lesson planning and Special school 25    Plan 10 lessons for students
-          disability development of TLMs                      with any disability other than
+3. Other Lesson planning and Special school 25 Plan 10 lessons for students
+          disability development of TLMs with any disability other than
                                                               SLD. The 10 lessons must be in
                                                               different subject areas and for
                                                               students at different levels.
                                                               Develop appropriate TLM to
                                                               teach the planned content.
-4.        Inclusion Lesson planning and       Inclusive 25     Plan 10 lessons for students in
-                     development of TLMs        school        inclusive schools using the
+4. Inclusion Lesson planning and Inclusive 25 Plan 10 lessons for students in
+                     development of TLMs school inclusive schools using the
                                                               UDL framework. The 10
                                                               lessons must be in different
                                                               subject areas and for students in
@@ -11635,46 +11312,44 @@ No.         Focus                              Setting
                                                               planned content.
 
 Note:
-   -       Each lesson must be guided by the supervisor to ensure the incorporation of appropriate
+   - Each lesson must be guided by the supervisor to ensure the incorporation of appropriate
            pedagogy.
-      -    Documents of all the lessons taught and the relevant TLM must be made available to the
+      - Documents of all the lessons taught and the relevant TLM must be made available to the
            external examiner during the final practical examination.
 ```
 
-
 ## SLD · E4 - Execution of Lessons (Teaching Practice)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 232–232*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 232–232*
 
 ```text
                        Execution of Lessons (Teaching Practice)
-Course Code: E4 (SLD)                                 Credits: 04                 Hours: 120
+Course Code: E4 (SLD) Credits: 04 Hours: 120
 
-
-Sr.      Disability Tasks for the learners Educational Hours Description
-No.        Focus                              Setting
-1.       General/ Execution of micro          Institute 10   Execute 5 subject teaching
-         inclusive     teaching lessons                      lessons for students in general
+Sr. Disability Tasks for the learners Educational Hours Description
+No. Focus Setting
+1. General/ Execution of micro Institute 10 Execute 5 subject teaching
+         inclusive teaching lessons lessons for students in general
                                                              schools using different micro
                                                              teaching skills using
                                                              appropriate TLMS.
-1.         SLD       Execution of lessons      Special   60  Execute 20 lessons for students
-                                          School/Inclusi     with SLD/ learning difficulties
-                                            ve School/       to teach curricular skills,
-                                            Alternative      provide interventions for
-                                               school/       process deficits, teach co-
-                                               Clinics       curricular skills using
+1. SLD Execution of lessons Special 60 Execute 20 lessons for students
+                                          School/Inclusi with SLD/ learning difficulties
+                                            ve School/ to teach curricular skills,
+                                            Alternative provide interventions for
+                                               school/ process deficits, teach co-
+                                               Clinics curricular skills using
                                                              appropriate TLMs. The lessons
                                                              must be in different areas and
                                                              at different levels.
-     2     Other Execution of lessons Special school 25       Execute 10 lessons for
-         disability                                          students with any disability
+     2 Other Execution of lessons Special school 25 Execute 10 lessons for
+         disability students with any disability
                                                              other than SLD using
                                                              appropriate TLMs. The 10
                                                              lessons must be in different
                                                              subject areas and for students at
                                                              different levels.
- 3       Inclusion Execution of lessons      Inclusive 25     Execute 10 lessons for
-                                               school        students in inclusive schools
+ 3 Inclusion Execution of lessons Inclusive 25 Execute 10 lessons for
+                                               school students in inclusive schools
                                                              using the UDL framework. The
                                                              10 lessons must be in different
                                                              subject areas and for students in
@@ -11688,15 +11363,14 @@ Note:
 - Feedback must be received from the supervisor in the format prescribed by the institute.
 ```
 
-
 ## SLD · F1 - Supportive Skill Training - Assistive Technology, Other Accessibility Measures
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 268–268*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 268–268*
 
 ```text
       Supportive Skill Training - Assistive Technology, Other Accessibility
                                    Measures
 
-Course Code: F1 (SLD)                        Credits: 4                    Hours: 120
+Course Code: F1 (SLD) Credits: 4 Hours: 120
 
 All the practical work in the area E and the internship in Area F require to have the assistive
 technology and accessibility measures incorporated suitably. The assistive devices, or the
@@ -11707,27 +11381,25 @@ technology must be demonstrated.
 
 In addition, the following tasks must be undertaken.
 
-Sr.     Task for the Hours                            Description
-No.       learners
- 1      AT and ICT    30   Identify the accessibility needs of students in the given
-             use           context. The learner must conduct the assessment of two
+Sr. Task for the Hours Description
+No. learners
+ 1 AT and ICT 30 Identify the accessibility needs of students in the given
+             use context. The learner must conduct the assessment of two
                            students with SLD for the AT and ICT needs. Create a plan to
                            incorporate AT and ICT for classroom teaching. Submit a
                            report along with the illustrative low-cost devices/ aids.
- 2      Curriculum    90   Adapt two chapters in two different subjects at two different
-         adaptation        levels for students with SLD. Submit the curriculum
+ 2 Curriculum 90 Adapt two chapters in two different subjects at two different
+         adaptation levels for students with SLD. Submit the curriculum
                            adaptation along with the required aids and TLMs.
 ```
 
-
 ## SLD · F2 - Internship in Disability Specialisation
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 269–269*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 269–269*
 
 ```text
                        Internship in Disability Specialisation
 
-
-Course Code: F2 (SLD)                       Credits: 10                    Hours: 300
+Course Code: F2 (SLD) Credits: 10 Hours: 300
 
 Internship involves placement of the B.Ed. Spl. Ed. learner in a special school for students
 with learning difficulties / clinic / centre catering to students with SLD for a period of 6
@@ -11738,7 +11410,7 @@ The learner is expected to carry out the following activities and submit report 
 school authority along with the certification of completion of internship.
 
    1. Assessment of students using formal and informal tools and identify the specific
-      learning problems ( atleast one in each level/class) and write a comprehensive report .
+      learning problems ( atleast one in each level/class) and write a comprehensive report.
    2. Develop an appropriate individualised educational plan (IEP) (current level, annual
       goals, short term objectives, methods and material and evaluation) and implement
       using appropriate method and material/TLM ( atleast 7 sessions for each child each
@@ -11753,15 +11425,13 @@ school authority along with the certification of completion of internship.
       seek the involvement of the learner.
 ```
 
-
 ## SLD · F3 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 270–270*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 270–270*
 
 ```text
                     INTERNSHIP AT INCLUSIVE SCHOOL
 
-
-Course code: F 3 (SLD)                       Credits: 4                    Hours: 120
+Course code: F 3 (SLD) Credits: 4 Hours: 120
 
 The internship should be guided by faculty supervisor. The internship will be for 2 weeks.
 The learner is expected to be present in the placement premises on the working days during
@@ -11786,14 +11456,13 @@ endorsed by the school authority along with the certification of completion of i
       seek the involvement of the learner.
 ```
 
-
 ## SLD · F4 - Internship in Other Disability Special School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 271–271*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 271–271*
 
 ```text
                   Internship in Other Disability Special School
 
-Course code: F4 (SLD)                        Credits:6                      Hours: 180
+Course code: F4 (SLD) Credits:6 Hours: 180
 
 The internship will be guided by the course supervisor, lasting for 3 weeks. The learner is
 expected to be present in the placement premises on the working days during the internship.
@@ -11815,16 +11484,14 @@ the certificate and endorsement of the school authority.
       seek the involvement of the learner.
 ```
 
-
 # Part 7: Visual Impairment (VI)
 
-
 ## VI · C1 - Identification of Children with Visual Impairment and Assessment of Needs
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 171–174*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 171–174*
 
 Identification of Children with Visual Impairment and Assessment of Needs
 
-Course Code: C1 (VI)   Credits: 02   Duration: 60 Hrs
+Course Code: C1 (VI) Credits: 02 Duration: 60 Hrs
 
 #### Introduction
 
@@ -11868,7 +11535,6 @@ diseases
 - 2.5 Disorders related to receptive aspects: Albinism, Retinal detachment, Retinitis pigmentosa,
 Retinopathy of prematurity, Cortical Visual Impairment, Optic atrophy and macular
 degeneration, etc.
-
 
 #### Unit 3: Implications of Visual Impairment (Low Vision & Blindness)
 
@@ -11914,7 +11580,6 @@ for the visually impaired based on WISC-R, Adapted EPQ, Adapted Blind Learning
 Aptitude Test, Concept development for blind children, Reading Preference Test, Cornell
 Medical Index for Visually Handicapped Children.
 
-
 #### Recommended Readings:
 
 - Barraga, N. C. (1980). Sequences of Visual Development. University of Texas, Austin.
@@ -11944,7 +11609,7 @@ https://nivh.gov.in/pdfdoc/qualityindicators.pdf
 - NIEPVD (2022). Expanded Core Curriculum (Hindi) Vistarit Mool Pathchariya. National
 Institute for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
-- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students . National Institute
+- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students. National Institute
 for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
 - NIEPVD (2016). Visual Disability: A Resource Book for Teachers. Vo. 1. National Institute
@@ -11960,7 +11625,6 @@ Handicapped. NIVH. Dehradun.
 - Singh, T.B. (1986).Standardisation of Cornell Medical Index on Visually Handicapped
 children. NIVH, Dehradun.
 
-
 - Singh, T.B., & Sati, G. (1992). Use of Blind Learning Aptitude Test as a performance
 measure for the assessment of Visually Handicapped Children in India. NIVH, Dehradun.
 - Warren, D.H. (1983). Blindness and Early Childhood Development. AFB Press. New York.
@@ -11971,13 +11635,12 @@ New Delhi.
 Retrieved from http://www.brighthubeducation.com/special-ed-visual-impairments/69240-
 early-signs-of-visual-impairment-in-a-child/
 
-
 ## VI · C2 - Curriculum, Adaptation and Strategies for Teaching Expanded Curriculum
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 175–178*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 175–178*
 
 Curriculum, Adaptation and Strategies for Teaching Expanded Curriculum
 
-Course Code: C2 (VI)   Credits: 02   Hours: 60
+Course Code: C2 (VI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -12023,7 +11686,6 @@ Development, Listening, Spatial Awareness and Organizational skills
 #### Unit 3: Teaching of Independent Living Skills
 
 - 3.1 Independent living skills – Meaning, Importance, Components
-
 
 - 3.2 Orientation and Mobility – need and importance, techniques of teaching mobility, sighted
 guide and pre-cane, cane techniques and mobility aids
@@ -12074,7 +11736,6 @@ Thomas, Springfield.
 - Aggarwal, J.C. (2005). Curriculum development.Shipra Publication, New Delhi.
 - Arora, V. (2005). Yoga with visually challenged. Radhakrishna Publication, New Delhi.
 
-
 - Ashcroft, S. C., & Henderson, F. (1963). Programmed Instruction in Braille. Stanwick
 House, Pittsburgh.
 - Baratt, S. H. (2008). The special education tool kit. Sage Publication, New Delhi.
@@ -12116,8 +11777,7 @@ https://nivh.gov.in/pdfdoc/qualityindicators.pdf
 Institute for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
 
-
-- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students . National Institute
+- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students. National Institute
 for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
 - NIEPVD (2016). Visual Disability: A Resource Book for Teachers. Vo. 1. National Institute
@@ -12138,13 +11798,12 @@ Publication, New Delhi.
 - Wright, L. (2013). The Skills of Blindness: What should students know and when students
 know. Retrieved from http:// www.lofob.org
 
-
 ## VI · C3 - Intervention and Teaching Strategies
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 179–181*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 179–181*
 
 Intervention and Teaching Strategies
 
-Course Code: C3 (VI)   Credits: 04   Hours: 60
+Course Code: C3 (VI) Credits: 04 Hours: 60
 
 #### Introduction
 
@@ -12192,7 +11851,6 @@ Visual Impairment
 
 - 3.1 Providing first-hand experience in the class and the school environment
 
-
 - 3.2 Inclusive/collaborative learning for laboratory work
 - 3.3 Science Teaching Learning Materials and Equipment: i) Preparation and use of
 TLM, ii) Locating and procuring Science equipment
@@ -12232,7 +11890,7 @@ laboratory for the visually impaired students.
 
 - Agrawal, S. (2004). Teaching Mathematics to Blind Students through Programmed
 Learning Strategies. Abhijeet Publication, Delhi.
-- Bourgeault, S. E. (1969). The Method of Teaching the Blind : The Language Arts.
+- Bourgeault, S. E. (1969). The Method of Teaching the Blind: The Language Arts.
 American Foundation for the Overseas Blind ,Kuala Lumpur.
 - Chapman, E. K. (1978). Visually Handicapped Children and Young People.
 Routledge, London.
@@ -12242,7 +11900,6 @@ Books for Change, Banglalore.
 Impairment. Cambridge University Press, New York.
 - Jose, R. (1983). Understanding Low Vision. American Foundation For The Blind.
 New York.
-
 
 - Kelley, P., & Gale, G. (1998). Towards Excellence: Effective Education for Students with
 Vision Impairments.North Rocks Press, Sydney.
@@ -12272,7 +11929,7 @@ https://nivh.gov.in/pdfdoc/qualityindicators.pdf
 - NIEPVD (2022). Expanded Core Curriculum (Hindi) Vistarit Mool Pathchariya. National
 Institute for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
-- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students . National
+- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students. National
 Institute for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
 - NIEPVD (2016). Visual Disability: A Resource Book for Teachers. Vo. 1. National
@@ -12286,13 +11943,12 @@ children and youth: Theory and Practice. AFB Press, New York.
 - Vijayan, P.., & Gnaumi, V. (2010). Education of children with low vision. Kanishka
 Publication, New Delhi.
 
-
 ## VI · C4 - Technology and Education of the Visually Impaired
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 182–185*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 182–185*
 
 Technology and Education of the Visually Impaired
 
-Course Code: C4 (VI)   Credits: 02   Hours: 60
+Course Code: C4 (VI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -12337,7 +11993,6 @@ Impairment
 #### Unit 2: Assistive Technologies
 
 - 2.1 Categories of Assistive Technologies: User or Task Oriented
-
 
 - 2.2 Basic Considerations for Selection of Assistive Technologies (eg. Access, Affordability,
 Portability, Compatibility, and Availability)
@@ -12387,7 +12042,6 @@ Students with Visual Disabilities
 Practicum and Course Related Activities (as per the need of the course):
 a. Assignment(s) (Group/Small Group/Individual)
 
-
 Minimum three of the following
 - Prepare a list of devices for Mathematics and Science available for the visually impaired in
 one special school and one inclusive school
@@ -12425,7 +12079,7 @@ https://bpaindia.org/wp-content/uploads/2020/11/A-Manual-on-Taylor-Frame-Develop
 Mr.-Hurshad-U-Joshi..pdf
 - Lowenfeld, B. (1973). The Visually Handicapped Child in School. John Day
 - Manduchi.R & Sri Kurniawan (2013). Assistive Technology for Blindness and Low vision.
-Taylor & Francis. ISBN-13 : 978-1138073135
+Taylor & Francis. ISBN-13: 978-1138073135
 - Mani. M.N.G. (1997).Amazing Abacus. S.R.K. Vidyalaya Colony, Coimbatore.
 - Mathur.G (2020). Low Vision: Manifestation and Management. Published by NIEPVD.
 Retrieved online on 22/11/2023 from https://nivh.gov.in/pdfdoc/bookvi.pdf
@@ -12435,7 +12089,6 @@ for Training Teachers of Visually Impaired. NCERT, New Delhi.
 NIVH, Dehradun.
 - NCERT (YKN). NCERT initiatives for Inclusive and Accessible Education. Retrieved online
 on 23/11/2023 from https://ncert.nic.in/accessibility.php
-
 
 - NIEPVD (2016). Visual Disability: A Resource Book for Teachers. Vo. 1. National Institute
 for the Empowerment of Persons with Visual Disabilities, Dehradun
@@ -12447,7 +12100,7 @@ https://nivh.gov.in/pdfdoc/qualityindicators.pdf
 - NIEPVD (2022). Expanded Core Curriculum (Hindi) Vistarit Mool Pathchariya. National
 Institute for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
-- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students . National Institute
+- NIEPVD (2023). Screening Checklist for Vision Difficulties in Students. National Institute
 for the Empowerment of Persons with Visual Disabilities. Available at
 https://nivh.gov.in/?page_id=7391
 - Perkins School for the Blind (2023). A to Z Assistive Technology for Low Vision. Available
@@ -12457,7 +12110,7 @@ online on https://www.perkins.org/resource/z-assistive-technology-low-vision/
 https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/everyday-
 tech/technology-in-the-home/amazon-echo/
 - Scholl, G. T. (1986). Foundations of the education for blind and visually handicapped
-- SG ENABLE (2023). Enabling Guide. Retrieved online on 22/11/2023 from .
+- SG ENABLE (2023). Enabling Guide. Retrieved online on 22/11/2023 from.
 https://www.enablingguide.sg/im-looking-for-disability-support/assistive-technology/at-
 visual-impairment
 - Singh, J. P. (2003). Technology for the Blind: Concept and Context. Kanishka
@@ -12468,13 +12121,12 @@ the visually challenged. Published by NIVH
 on 24/11/2023 from http://xrcvc.org/docs/Accessible%20E-
 Content%20Creation%20Standards%20and%20Guidelines.pdf
 
-
 ## VI · C5 - Psycho-social and Family Issues
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 186–187*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 186–187*
 
 PSYCHO-SOCIAL AND FAMILY ISSUES
 
-Course Code: C5 (VI)   Credits: 02   Hours: 60
+Course Code: C5 (VI) Credits: 02 Hours: 60
 
 #### Introduction
 
@@ -12520,7 +12172,6 @@ Rehabilitation (CPR)
 - 3.3 Legal provisions, concessions and advocacy
 - 3.4 Vocational rehabilitation: need and challenges
 - 3.5 Issues and challenges in rural settings
-
 
 #### Unit 4: Meeting the Challenges of Children with Visual Impairment
 
@@ -12571,14 +12222,12 @@ Publishing House, New Delhi.
 - Smith, D. D., & Luckasson, R. (1995). Introduction to Special Education –
 Teaching in an age of Challenge. (2Ed). Allyn & Bacon. USA.
 
-
 ## VI · E1 - Visits & Writing Reports
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 234–234*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 234–234*
 
 ```text
                                Visits & Writing Reports
-Course Code: E1 (VI)                        Credits: 2                       Hours: 60
-
+Course Code: E1 (VI) Credits: 2 Hours: 60
 
 Brief description: Students will have a better knowledge of disability and their implications
 by visiting various organisations. It will give them the fundamental abilities needed for
@@ -12589,15 +12238,15 @@ facilities.
 Educational Settings: Special Schools for Children with Visual Impairment, Early
 Intervention Centres, Low Vision Centres, Therapy Centres, Rehabilitation Organisations.
 
-Sl.   Tasks                           Specific activities                         Hours
+Sl. Tasks Specific activities Hours
 No.
- 1 Visits to Special Schools         Study the infrastructure, resources        30
-    (Visual Impairment) &             available in a special school,
-    Writing Reports                  List the best practices offered by the
+ 1 Visits to Special Schools  Study the infrastructure, resources 30
+    (Visual Impairment) & available in a special school,
+    Writing Reports  List the best practices offered by the
                                       schools/organizations visited.
                                      Write a report on the quality of education
-      *At least 2 Special             delivery in the special schools /
-      Schools to be visited           organizations visited based on the
+      *At least 2 Special delivery in the special schools /
+      Schools to be visited organizations visited based on the
                                       feedback from the students.
                                      Include the suggestions on what can be
                                       done to make it better.
@@ -12606,31 +12255,29 @@ No.
                                       Teaching Learning Material Preparation,
                                       Identification and Assessment Records,
                                       etc. are expected
-  2   Visits to Rehabilitation       Study the infrastructure, resources        30
-      Centre & Special Schools        available in a special school,
-      (Other Disability) and         List the best practices offered by the
-      writing Reports                 schools/centres visited.
+  2 Visits to Rehabilitation  Study the infrastructure, resources 30
+      Centre & Special Schools available in a special school,
+      (Other Disability) and  List the best practices offered by the
+      writing Reports schools/centres visited.
                                      Write a report on the quality of services
-      *At least 01 Therapy            or training based on the feedback from
-      Centres, or, Rehabilitation     the clients or beneficiaries.
-      Organisations, or, EIC;        Include suggestions on what can be done
-      and 01 Model Inclusive          to make it better.
-      Schools, or, Special           Exposure to Functional Assessment Kit,
-      Schools (Other                  Records, Assessment Records, etc. are
-      Disability) need to be          expected.
+      *At least 01 Therapy or training based on the feedback from
+      Centres, or, Rehabilitation the clients or beneficiaries.
+      Organisations, or, EIC;  Include suggestions on what can be done
+      and 01 Model Inclusive to make it better.
+      Schools, or, Special  Exposure to Functional Assessment Kit,
+      Schools (Other Records, Assessment Records, etc. are
+      Disability) need to be expected.
       visited
                                                                                    60
 ```
 
-
 ## VI · E2 - Classroom Observation at Different Levels and of Different Subjects
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 235–235*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 235–235*
 
 ```text
 Classroom Observation at Different Levels and of Different Subjects
 
-
-Course Code: E2 (VI)                 Credits: 2                              Hours: 60
+Course Code: E2 (VI) Credits: 2 Hours: 60
 
 Brief description: In this practical, the students will do in-depth observations in special
 education classrooms, inclusive classrooms, or training facilities as teacher candidates. The
@@ -12638,12 +12285,11 @@ purpose of this practical is to provide pupil teacher with experience in observi
 teaching and learning processes, as well as using a variety of strategies and techniques to
 teach various subjects in varied contexts.
 
-
-Sl.    Tasks                            Specific activities                        Hours
+Sl. Tasks Specific activities Hours
 No.
- 1 Classroom Observation at            Subject-Specific Classroom Observations at 60
-    different levels and of             Special Schools and Inclusive Schools.
-    different subjects                 Observe various activities such as
+ 1 Classroom Observation at  Subject-Specific Classroom Observations at 60
+    different levels and of Special Schools and Inclusive Schools.
+    different subjects  Observe various activities such as
                                         conversation, directed activity, story-
                                         telling, assessment, introduction, etc.
                                        Write the observation report.
@@ -12656,16 +12302,13 @@ No.
                                                                                      60
 ```
 
-
 ## VI · E3 - Lesson Planning & Development of TLM
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 236–236*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 236–236*
 
 ```text
                      Lesson Planning & Development of TLM
 
-
-Course Code: E3 (VI)                  Credits: 6                              Hours: 180
-
+Course Code: E3 (VI) Credits: 6 Hours: 180
 
 Brief description: For educators, planning is vital that support a better understanding of
 students and the transfer of information, competencies, and abilities. It supports the direction
@@ -12675,15 +12318,15 @@ accessible content by careful planning. This specific practical component focuse
 students how to prepare teaching materials and arrange lessons effectively under the
 supervision of mentors.
 
- Sl. Domain                          Specific activities                              Hours
+ Sl. Domain Specific activities Hours
  No.
 
- 1     Lesson Planning and Unit       Lesson Plan Preparation Pedagogy I – II          60
-       Planning Practice              Planning for the creation of a learning
+ 1 Lesson Planning and Unit  Lesson Plan Preparation Pedagogy I – II 60
+       Planning Practice  Planning for the creation of a learning
                                        environment.
- 2     Hands-On Training for          Create tangible teaching aids, such as           60
-       TLM Creation and Use of         flashcards,      tactile    materials,   or
-       Open Resources                  manipulative,
+ 2 Hands-On Training for  Create tangible teaching aids, such as 60
+       TLM Creation and Use of flashcards, tactile materials, or
+       Open Resources manipulative,
                                       Digital TLM creation, developing
                                        multimedia resources, visual schedules,
                                        social stories, or communication boards;
@@ -12691,13 +12334,13 @@ supervision of mentors.
                                        Material (TLM) based on principles of
                                        Universal Design of Learning (UDL).
                                       Searching and Using OERs
- 3     Content Reading of             Content reading of school textbooks of           30
-       School Textbooks and            all grades and reflecting on the same.
-       Adaptation of Content          Preparing adaptations by selecting
+ 3 Content Reading of  Content reading of school textbooks of 30
+       School Textbooks and all grades and reflecting on the same.
+       Adaptation of Content  Preparing adaptations by selecting
                                        various topics related to different subjects
                                        (Language, Maths, Social Science,
                                        Science).
-  4    IEP & Assessment               Preparing Individualized Education Plan         30
+  4 IEP & Assessment  Preparing Individualized Education Plan 30
                                        (IEP).
                                       CCE strategies for CwVI (using Braille
                                        and other methods)
@@ -12706,16 +12349,13 @@ supervision of mentors.
                                                                                        180
 ```
 
-
 ## VI · E4 - Execution of Lesson (Teaching Practice)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 237–237*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 237–237*
 
 ```text
                       Execution of Lesson (Teaching Practice)
 
-
-Course Code: E4 (VI)                    Credits: 6                            Hours: 180
-
+Course Code: E4 (VI) Credits: 6 Hours: 180
 
 Brief description: Under the guidance and assistance of more experienced educators,
 student teachers can improve their art and science of teaching through teaching practice. This
@@ -12724,32 +12364,30 @@ function and workings of the educational system. Gaining professional competence
 working with students in real classrooms is a tough but rewarding experience that this field
 experience offers.
 
-
-  Sl.     Domain                       Specific activities                                Hours
+  Sl. Domain Specific activities Hours
   No.
-  1       Micro Teaching Sessions      Micro Teaching Practice                             30
+  1 Micro Teaching Sessions Micro Teaching Practice 30
                                        Peer Observation and Feedback
                                        Collaborative and Group Teaching
-  2       Teaching Practice            Undertaking       Teaching     Practice             60
-          (Pedagogy I)                 (Pedagogy I)
+  2 Teaching Practice Undertaking Teaching Practice 60
+          (Pedagogy I) (Pedagogy I)
 
-  3       Teaching Practice            Undertaking           Teaching      Practice        60
-          (Pedagogy II)                (Pedagogy II)
+  3 Teaching Practice Undertaking Teaching Practice 60
+          (Pedagogy II) (Pedagogy II)
 
-  4       Assessment and Progress      Assessment and Progress Monitoring                  30
-          Monitoring                   Home-Assignment Engagement
+  4 Assessment and Progress Assessment and Progress Monitoring 30
+          Monitoring Home-Assignment Engagement
                                                                                            180
 ```
 
-
 ## VI · F1 - Supportive Skill Training (Functional Academic Skills, Assistive Technologies and Other ECC Components)
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 273–273*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 273–273*
 
 ```text
                                 Supportive Skill Training
       (Functional Academic Skills, Assistive Technologies and Other ECC Components)
 
-Course Code: F1 (VI)                         Credits: 6                   Hours: 180
+Course Code: F1 (VI) Credits: 6 Hours: 180
 
 Brief description: With the use of the Expanded Core Curriculum (ECC) including
 functional academic skills and assistive technologies, learners can gain the fundamental
@@ -12761,45 +12399,43 @@ impairment.
 Educational Settings: Special Education-Teacher Education Institute (Training
 Institute)
 
-  Sl.     Domain                 Specific activities                                 Hours
+  Sl. Domain Specific activities Hours
   No.
-  1       Learning Functional     Preparing Reading Readiness Materials                60
-          Academic Skills         Reading & Writing Braille: Learning English
-                                  Braille Grade 1 & 2 ; and Learning Bharti
+  1 Learning Functional Preparing Reading Readiness Materials 60
+          Academic Skills Reading & Writing Braille: Learning English
+                                  Braille Grade 1 & 2; and Learning Bharti
                                   Braille (Hindi or Any one regional Language)
-  2       Assistive               Teaching Manual Technologies (Abacus. Taylor         30
-          Technologies            Frame, Geometry Kit, etc.)
-          (Manual, Electronic     Magnifiers, Non-Optical Devices,
+  2 Assistive Teaching Manual Technologies (Abacus. Taylor 30
+          Technologies Frame, Geometry Kit, etc.)
+          (Manual, Electronic Magnifiers, Non-Optical Devices,
                                   DAISY Players
           & Advanced)
                                   Advanced Assistive Technologies (RBD/
                                   Notetakers, Screen Readers, Screen Magnifiers,
                                   Braille Translators, Embossers, Smart Cane
                                   etc.)
-  5       Sensory Efficiency      Sensory training for optimal use of remaining        15
+  5 Sensory Efficiency Sensory training for optimal use of remaining 15
                                   senses (including remaining vision)
-  6       Independent Living      Personal Hygiene, eating skills/Etiquettes, food     15
-          Skills                  preparation, time and money management,
+  6 Independent Living Personal Hygiene, eating skills/Etiquettes, food 15
+          Skills preparation, time and money management,
                                   clothing care, and household tasks.
-  7       Orientation &          Learning Orientation and Mobility skills              30
-          Mobility (Learning)    including sighted guide techniques, protective
+  7 Orientation & Learning Orientation and Mobility skills 30
+          Mobility (Learning) including sighted guide techniques, protective
                                  techniques, searching techniques, cane
                                  techniques,
-  8       Other ECC              Hands on training on special leisure &                30
-          Components             recreational devices for CwVI, Exercises on
+  8 Other ECC Hands on training on special leisure & 30
+          Components recreational devices for CwVI, Exercises on
                                  Improving social communication skills, Self-
                                  Determination, Facilitating Career Education
                                                                                        180
 ```
 
-
 ## VI · F2 - Internship in Disability Specialization
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 274–275*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 274–275*
 
 ```text
                        Internship in Disability Specialization
-Course Code: F2 (VI)                          Credits: 10                  Hours: 300
-
+Course Code: F2 (VI) Credits: 10 Hours: 300
 
 Brief description: The comprehensive practical focuses on visual impairment in special
 education settings. This intensive programme enhances teaching abilities, supports
@@ -12813,57 +12449,54 @@ technology into instructional practices. After finishing, individuals will have 
 the professional field and a solid basis for future career advancement in the disability
 specialisation field.
 
-Educational Settings:      Special Schools for Students with Visual Impairment (Low
+Educational Settings: Special Schools for Students with Visual Impairment (Low
 vision and Blindness)
 
-
-   Sl.    Domain                Specific activities                                   Hours
+   Sl. Domain Specific activities Hours
    No.
-   1      Practicing asa        Undertaking teaching lessons at Special                 120
-          Special Educator -    Schools per the assigned time-table by the
-          Intern / Assistant    organization using daily diary system for
+   1 Practicing asa Undertaking teaching lessons at Special 120
+          Special Educator - Schools per the assigned time-table by the
+          Intern / Assistant organization using daily diary system for
                                 planning and recording.
           Teacher
-          for the CwVI          Maintaining Records and Reports including
+          for the CwVI Maintaining Records and Reports including
                                 feedback from the stakeholders (mentors /
                                 other teachers) and reflection on how to make
                                 the teaching-learning process better.
 
-   7      Assessment &       Assist the teachers in developing teacher made             30
-          Remedial Support   tests, conducting unit tests, Exam supervision,
+   7 Assessment & Assist the teachers in developing teacher made 30
+          Remedial Support tests, conducting unit tests, Exam supervision,
                              Evaluation of answer scripts & Reporting.
-   2      Supporting          Revision on Braille                                       60
-          Functional          Braille Reading Drills with CwVI
-          Academic Skills     Braille Writing Drills with CwVI
+   2 Supporting Revision on Braille 60
+          Functional Braille Reading Drills with CwVI
+          Academic Skills Braille Writing Drills with CwVI
                               Large Print Materials Reading & Wriing Drills
-   3      Accessible          Creating Braille Books/Epub/Talking Book                  30
+   3 Accessible Creating Braille Books/Epub/Talking Book 30
           Learning Materials Creating Tactile Graphics & Maps,
-          Creation            Preparation and Adaptation of Teaching Learning
+          Creation Preparation and Adaptation of Teaching Learning
                               Materials (TLMs),
-   4      Orientation &       Teaching Sighted Guide Techniques & Protective            30
-          Mobility            Techniques, Drill on Searching Techniques, Drill
-          (Training)          on Cane Techniques, Orientation Strategies,
+   4 Orientation & Teaching Sighted Guide Techniques & Protective 30
+          Mobility Techniques, Drill on Searching Techniques, Drill
+          (Training) on Cane Techniques, Orientation Strategies,
 ```
-
 
 ```text
                        Development of Mobility Map
 
-8   Cross-Curricular   Conducting various activities of art, craft, drama,      30
-    Activities         painting, yoga, etc.
+8 Cross-Curricular Conducting various activities of art, craft, drama, 30
+    Activities painting, yoga, etc.
                        Adapted sports and physical education for
                        students with Visual Impairment.
                        Managing Recreational & Leisure Activities
                                                                                 300
 ```
 
-
 ## VI · F3 - Internship at Inclusive School
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 276–276*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 276–276*
 
 ```text
                             Internship at Inclusive School
-Course Code: F3 (VI)                      Credits: 4                      Hours: 120
+Course Code: F3 (VI) Credits: 4 Hours: 120
 
 Brief description: Participating in an internship programme in an inclusive school setting is
 the specific emphasis of this practical course. It also focuses on the hands-on experience in
@@ -12872,40 +12505,39 @@ inclusive schools/settings.
 
 Educational Settings: Inclusive Education Setting / Inclusive School
 
-  Sl.     Domain               Specific activities                                    Hours
+  Sl. Domain Specific activities Hours
   No.
-  1      Planning            Studying the background of the children in the            15
+  1 Planning Studying the background of the children in the 15
                              allotted class and reading and reporting on
                              Academic Calendars, Time Table, Diaries,
                              Work-Books, Progress Reports, Case files,
                              Parent Meeting Records, Different Formats and
                              Assessment
-  2       Role of Teacher    Assisting Teachers at Inclusive Schools in                30
-          Assistant/ Team    Classroom Teaching
-          Teaching           (should also include 5 hours of training in Basics
+  2 Role of Teacher Assisting Teachers at Inclusive Schools in 30
+          Assistant/ Team Classroom Teaching
+          Teaching (should also include 5 hours of training in Basics
                              Braille for other students)
-  3       Review on Barrier- Studying the extent of a barrier-free                     30
+  3 Review on Barrier- Studying the extent of a barrier-free 30
           Free Environment environment
                              available at the inclusive school in consultation
                              with the school Principal/Teacher
-  4       Assessments &      Assist the teachers in developing teacher-made            15
+  4 Assessments & Assist the teachers in developing teacher-made 15
           Remedial Support tests, conducting unit tests, Marking schemes,
                              Exam supervision, Evaluation of answer scripts
                              and reporting.
-  5       Undertaking Cross- Conducting various activities of art, craft, drama,       30
-          Curricular         painting, yoga, adapted sports and physical
-          Activities         education, celebrations of festivals, etc.
+  5 Undertaking Cross- Conducting various activities of art, craft, drama, 30
+          Curricular painting, yoga, adapted sports and physical
+          Activities education, celebrations of festivals, etc.
 
                                                                                        120
 ```
 
-
 ## VI · F4 - Internship in Other Disability
-*RCI B.Ed.Spl.Ed. 2024 — PDF pp. 277–277*
+*RCI B.Ed.Spl.Ed. 2024: PDF pp. 277–277*
 
 ```text
                              Internship in Other Disability
-Course Code: F4 (VI)                         Credits: 4                     Hours: 120
+Course Code: F4 (VI) Credits: 4 Hours: 120
 
 Brief description: This practical mostly focuses on participating in an internship
 programme in a field other than the learners' selected disability specialization area (i.e.
@@ -12915,32 +12547,32 @@ experience.
 
 Educational Settings: Special Schools of Other Disability
 
-   Sl.    Domain                       Specific activities                             Hours
+   Sl. Domain Specific activities Hours
    No.
-   1      Planning              Studying the background of the children in the           15
+   1 Planning Studying the background of the children in the 15
                                 allotted class and reading and reporting on
                                 Academic Calendars, Time Table, Diaries,
                                 Work-Books, Progress Reports, Case files,
                                 Parent Meeting Records, Different Formats
                                 and Assessment
-   2      Role of Teacher       Assisting Teachers at Special Schools in                 30
-          Assistant/ Team       Classroom Teaching
+   2 Role of Teacher Assisting Teachers at Special Schools in 30
+          Assistant/ Team Classroom Teaching
           Teaching
 
-   3      Additional Skills    Acquiring the basics of additional skills                 30
+   3 Additional Skills Acquiring the basics of additional skills 30
           (Other Disabilities) required for supporting children with other
                                disabilities. Eg. ISL, Behavior Modification
                                Training, etc.
 
                                 Preparing TLM; etc.
-   4      Assessments           Assist the teachers in developing Teacher-made           15
+   4 Assessments Assist the teachers in developing Teacher-made 15
                                 tests, conducting unit tests, Exam supervision,
                                 Evaluation of answer scripts and reporting, and
                                 applying adaptations.
 
-   5      Undertaking           Conducting various activities of art, craft,             30
-          Cross-Curricular      drama, painting, yoga, special or adapted sports
-          Activities            and physical education, celebrations of
+   5 Undertaking Conducting various activities of art, craft, 30
+          Cross-Curricular drama, painting, yoga, special or adapted sports
+          Activities and physical education, celebrations of
                                 festivals, etc.
                                                                                         120
 ```

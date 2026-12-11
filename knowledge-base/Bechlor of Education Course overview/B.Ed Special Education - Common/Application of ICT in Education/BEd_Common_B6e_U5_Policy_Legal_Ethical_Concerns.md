@@ -61,7 +61,7 @@ Child safety में cyberbullying, grooming, impersonation, unsafe contact �
 
 **Web Content Accessibility Guidelines (WCAG)** World Wide Web Consortium (W3C) की guidelines हैं जो web content को persons with disabilities के लिए अधिक accessible बनाने में सहायता करती हैं। WCAG के चार मुख्य principles को **POUR** से याद किया जा सकता है: **Perceivable, Operable, Understandable and Robust**.
 
-- **Perceivable:** Information को ऐसे रूप में प्रस्तुत किया जाए जिसे learner समझ सके—जैसे meaningful images के लिए text alternatives, video captions और audio transcripts।
+- **Perceivable:** Information को ऐसे रूप में प्रस्तुत किया जाए जिसे learner समझ सके: जैसे meaningful images के लिए text alternatives, video captions और audio transcripts।
 - **Operable:** Interface को keyboard सहित उपयुक्त access methods से चलाया जा सके; navigation और focus स्पष्ट हों।
 - **Understandable:** Instructions, labels, navigation और error messages स्पष्ट तथा अनुमानित हों।
 - **Robust:** Content की semantic structure assistive technologies और user agents के साथ काम करे।

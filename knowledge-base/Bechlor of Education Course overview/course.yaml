@@ -1,0 +1,11 @@
+audience: B.Ed Special Education students (RCI 2024 curriculum)
+hindi_percent: 70
+extra_rules: Where relevant, tie the idea to functional abilities, communication, mobility and sensory functioning, classroom barriers, individualised support, assistive technology and assessment of the learner's actual functioning. Do not imply that everyone with a diagnosis is alike.
+course_term_ids:
+  Common (all B.Ed specialisations): 184
+  Autism Spectrum Disorder (ASD): 185
+  Hearing Impairment (HI): 186
+  Intellectual Disability (ID): 187
+  Specific Learning Disability (SLD): 188
+  Multiple Disabilities (MD): 189
+  Visual Impairment (VI): 190

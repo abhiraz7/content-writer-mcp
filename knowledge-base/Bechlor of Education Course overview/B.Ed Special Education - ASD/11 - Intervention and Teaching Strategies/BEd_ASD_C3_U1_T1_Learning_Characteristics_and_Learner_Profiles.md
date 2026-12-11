@@ -14,7 +14,7 @@ focus_keyword: "learning characteristics autism"
 
 # Concept and Meaning of Learning Characteristics and Types of Learners
 
-## प्रश्न: Learning Characteristics का अर्थ समझाइए तथा visual, auditory, tactile और kinaesthetic learning methods की उपयोगिता बताइए। (10 marks — Explain)
+## प्रश्न: Learning Characteristics का अर्थ समझाइए तथा visual, auditory, tactile और kinaesthetic learning methods की उपयोगिता बताइए। (10 marks: Explain)
 
 **Intro:** **Learning characteristics** वे विशेषताएँ हैं जो यह प्रभावित करती हैं कि learner नई जानकारी कैसे समझता है, अभ्यास कैसे करता है और सीखी हुई skill का उपयोग कहाँ कर पाता है। इनमें prior knowledge, attention, language, working memory, sensory access, motor skills, interest और environment शामिल हैं। Special education में learner की profile के आधार पर teaching plan बनाया जाता है, न कि केवल diagnosis के आधार पर।
 

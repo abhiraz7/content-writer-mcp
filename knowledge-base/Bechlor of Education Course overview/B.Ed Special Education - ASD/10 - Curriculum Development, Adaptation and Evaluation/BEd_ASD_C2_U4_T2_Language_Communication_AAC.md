@@ -20,7 +20,7 @@ focus_keyword: "autism language communication AAC"
 
 ### Verbal communication
 
-**Receptive language** का अर्थ बोली, लिखे शब्द या symbols को समझना है। **Expressive language** वह तरीका है जिससे व्यक्ति words, sentences या दूसरे communication modes से ideas, needs और experiences व्यक्त करता है। **Pragmatics** context के अनुसार language का उपयोग है—जैसे conversation शुरू करना, clarification माँगना या message repair करना। Teacher short, clear instructions और processing time देकर receptive access बढ़ा सकता है।
+**Receptive language** का अर्थ बोली, लिखे शब्द या symbols को समझना है। **Expressive language** वह तरीका है जिससे व्यक्ति words, sentences या दूसरे communication modes से ideas, needs और experiences व्यक्त करता है। **Pragmatics** context के अनुसार language का उपयोग है: जैसे conversation शुरू करना, clarification माँगना या message repair करना। Teacher short, clear instructions और processing time देकर receptive access बढ़ा सकता है।
 
 ### Non-verbal communication
 
@@ -42,7 +42,7 @@ Clear language, short steps, relevant examples, processing time और guided pr
 
 ### Worked Example
 
-Learner oral group discussion में कम बोलता है लेकिन written note या AAC से relevant idea साझा करता है। यदि objective topic understanding है, तो इस contribution को valid evidence माना जा सकता है। यदि oral communication goal भी है, तो teacher structured, accessible practice plan कर सकता है—बिना learner के दूसरे communication mode को रोकने के।
+Learner oral group discussion में कम बोलता है लेकिन written note या AAC से relevant idea साझा करता है। यदि objective topic understanding है, तो इस contribution को valid evidence माना जा सकता है। यदि oral communication goal भी है, तो teacher structured, accessible practice plan कर सकता है: बिना learner के दूसरे communication mode को रोकने के।
 
 ## Select and use an AAC system (6–8 marks)
 
@@ -50,7 +50,7 @@ AAC selection learner के communication goals, access needs और everyday s
 
 ### Selection and use steps
 
-1. **Identify communication needs:** Learner किन functions के लिए message देना चाहता है—choice, refusal, help, pain, comment, question या social interaction?
+1. **Identify communication needs:** Learner किन functions के लिए message देना चाहता है: choice, refusal, help, pain, comment, question या social interaction?
 2. **Assess access:** Symbols/text की understanding, vision, motor control, language और setting की needs देखें।
 3. **Try suitable options:** Gesture/sign, low-tech board या speech-generating system में से appropriate options आज़माएँ।
 4. **Provide broad vocabulary:** AAC केवल requesting तक सीमित न हो; disagreement, feelings, comments, questions और self-advocacy के लिए भी शब्द/संदेश उपलब्ध हों।

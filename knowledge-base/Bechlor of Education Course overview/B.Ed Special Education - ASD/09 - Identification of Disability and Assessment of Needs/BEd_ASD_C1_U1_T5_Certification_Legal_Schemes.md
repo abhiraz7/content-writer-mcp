@@ -18,7 +18,7 @@ focus_keyword: "ASD certificate and schemes"
 
 **Question (8 marks): Explain the disability certification process and the role of UDID for persons with ASD.**
 
-**Answer —** भारत में disability certificate अधिकृत medical authority द्वारा लागू guidelines के अनुसार जारी किया जाता है। **Unique Disability ID (UDID)** एक digital identity and record system है, जो disability certificate से जुड़े records को व्यवस्थित करता है और पात्र सेवाओं के लिए पहचान/verification में मदद कर सकता है।
+**Answer:** भारत में disability certificate अधिकृत medical authority द्वारा लागू guidelines के अनुसार जारी किया जाता है। **Unique Disability ID (UDID)** एक digital identity and record system है, जो disability certificate से जुड़े records को व्यवस्थित करता है और पात्र सेवाओं के लिए पहचान/verification में मदद कर सकता है।
 
 ### Certification and access
 
@@ -39,7 +39,7 @@ focus_keyword: "ASD certificate and schemes"
 
 **Question (4–5 marks): Differentiate between the RPwD Act, 2016 and the National Trust Act, 1999.**
 
-**Answer —** **RPwD Act** का पूरा नाम *Rights of Persons with Disabilities Act, 2016* है। यह disability rights, non-discrimination, accessibility और entitlements के लिए व्यापक कानूनी ढाँचा देता है। **National Trust Act, 1999** autism सहित अधिनियम में शामिल disability groups से जुड़ी welfare schemes और legal guardianship framework से संबंधित है।
+**Answer:** **RPwD Act** का पूरा नाम *Rights of Persons with Disabilities Act, 2016* है। यह disability rights, non-discrimination, accessibility और entitlements के लिए व्यापक कानूनी ढाँचा देता है। **National Trust Act, 1999** autism सहित अधिनियम में शामिल disability groups से जुड़ी welfare schemes और legal guardianship framework से संबंधित है।
 
 | Basis | RPwD Act, 2016 | National Trust Act, 1999 |
 |---|---|---|
@@ -54,7 +54,7 @@ focus_keyword: "ASD certificate and schemes"
 
 **Question (10 marks): Discuss important government support routes for autistic persons and their families.**
 
-**Answer —** भारत में disability-related सहायता के अलग-अलग रास्ते हैं। कुछ services day care या residential support से जुड़ी हैं, कुछ assistive devices, education, scholarship या rehabilitation से। **Eligibility** का अर्थ है योजना की शर्तों के अनुसार लाभ पाने के योग्य होना। Eligibility और किसी local service की वास्तविक availability दोनों देखनी पड़ती हैं।
+**Answer:** भारत में disability-related सहायता के अलग-अलग रास्ते हैं। कुछ services day care या residential support से जुड़ी हैं, कुछ assistive devices, education, scholarship या rehabilitation से। **Eligibility** का अर्थ है योजना की शर्तों के अनुसार लाभ पाने के योग्य होना। Eligibility और किसी local service की वास्तविक availability दोनों देखनी पड़ती हैं।
 
 ### Scheme categories
 
@@ -67,7 +67,7 @@ focus_keyword: "ASD certificate and schemes"
 
 ### Worked Example
 
-एक परिवार को communication device, day-care service और scholarship—तीनों की जरूरत है। ये सहायता अलग-अलग programmes से जुड़ी हो सकती हैं। Special educator family को संबंधित authority या registered service centre तक पहुँचने में मदद करता है और learner की communication needs के अनुरूप जानकारी समझाता है।
+एक परिवार को communication device, day-care service और scholarship: तीनों की जरूरत है। ये सहायता अलग-अलग programmes से जुड़ी हो सकती हैं। Special educator family को संबंधित authority या registered service centre तक पहुँचने में मदद करता है और learner की communication needs के अनुरूप जानकारी समझाता है।
 
 **Conclusion:** Support planning में सबसे पहले व्यक्ति की वास्तविक need पहचानें, फिर संबंधित official scheme और authority के current rules के अनुसार referral दें।
 
@@ -75,7 +75,7 @@ focus_keyword: "ASD certificate and schemes"
 
 **Question (6–8 marks): Explain legal guardianship and why it should be considered individually.**
 
-**Answer —** **Legal guardianship** एक औपचारिक कानूनी व्यवस्था है जिसमें निर्धारित प्रक्रिया के बाद किसी व्यक्ति को कुछ मामलों में दूसरे व्यक्ति की ओर से कार्य करने या निर्णय में भूमिका निभाने का अधिकार मिल सकता है। इसे केवल autism diagnosis देखकर स्वतः आवश्यक नहीं मानना चाहिए।
+**Answer:** **Legal guardianship** एक औपचारिक कानूनी व्यवस्था है जिसमें निर्धारित प्रक्रिया के बाद किसी व्यक्ति को कुछ मामलों में दूसरे व्यक्ति की ओर से कार्य करने या निर्णय में भूमिका निभाने का अधिकार मिल सकता है। इसे केवल autism diagnosis देखकर स्वतः आवश्यक नहीं मानना चाहिए।
 
 ### Important considerations
 

@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # F2 - Internship in Disability Specialization
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 10, Hours: 300.

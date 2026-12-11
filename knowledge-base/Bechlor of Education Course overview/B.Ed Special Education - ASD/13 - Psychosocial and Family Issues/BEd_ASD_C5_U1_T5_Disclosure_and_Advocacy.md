@@ -34,7 +34,7 @@ focus_keyword: "autism disclosure self advocacy"
 4. **Request support:** accommodation, break या trusted support माँगना।
 5. **Follow-up:** response समझना और जरूरत पर next step पूछना।
 
-**Example:** “मुझे multi-step tasks लिखित रूप में मिलें तो मैं उन्हें अधिक सही कर सकता/सकती हूँ”—यह functional need को स्पष्ट करता है।
+**Example:** “मुझे multi-step tasks लिखित रूप में मिलें तो मैं उन्हें अधिक सही कर सकता/सकती हूँ”: यह functional need को स्पष्ट करता है।
 
 **Conclusion:** Disclosure self-advocacy की अनिवार्य शर्त नहीं है। व्यक्ति जहाँ प्रक्रिया अनुमति दे, diagnosis की पूरी जानकारी साझा किए बिना भी अपनी जरूरत व्यक्त कर सकता है।
 

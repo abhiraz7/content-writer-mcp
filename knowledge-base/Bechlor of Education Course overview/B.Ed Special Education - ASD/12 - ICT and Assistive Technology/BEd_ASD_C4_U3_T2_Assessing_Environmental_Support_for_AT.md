@@ -14,7 +14,7 @@ focus_keyword: "AT environmental assessment"
 
 # Assessment of Environmental Support for Assistive Technology
 
-## प्रश्न: Assistive Technology के प्रभावी उपयोग के लिए environmental support का assessment कैसे किया जाता है? (10 marks — Explain)
+## प्रश्न: Assistive Technology के प्रभावी उपयोग के लिए environmental support का assessment कैसे किया जाता है? (10 marks: Explain)
 
 **Intro:** Assistive Technology (AT) का उपयोग physical, sensory, instructional, social और digital environment के भीतर होता है। Device सही चुना गया हो, फिर भी learner उसे पहुँच न सके, उसकी output समझ न पाए या जरूरत के समय उपलब्ध न हो, तो उसका लाभ सीमित होगा। इसलिए environmental assessment का उद्देश्य उन बाधाओं की पहचान और सुधार करना है जो वास्तविक task में AT के उपयोग को रोकती हैं।
 
@@ -25,11 +25,11 @@ focus_keyword: "AT environmental assessment"
 3. **Instructional design:** Directions स्पष्ट हों, task steps visible हों और learner को tool इस्तेमाल करने का वास्तविक अवसर मिले। Confusing worksheet को नया device अपने-आप ठीक नहीं करता।
 4. **People and communication partners:** Teacher, peers और family को tool उपलब्ध कराना, message समझना, response के लिए समय देना और जरूरत पर vocabulary update करना आना चाहिए।
 5. **Technical access:** Battery, charging, internet, account permissions, software compatibility, updates और repair की व्यवस्था देखें।
-6. **Privacy and rules:** Communication records और personal data किसके पास पहुँचते हैं, purpose क्या है और device use पर कौन-सी restrictions हैं—यह स्पष्ट हो।
+6. **Privacy and rules:** Communication records और personal data किसके पास पहुँचते हैं, purpose क्या है और device use पर कौन-सी restrictions हैं: यह स्पष्ट हो।
 
 ### SETT Framework का उपयोग
 
-**SETT** का अर्थ Student, Environments, Tasks and Tools है। Environmental assessment में team उस वास्तविक setting को दर्ज करती है जहाँ task होगा, कौन उपस्थित रहेगा, क्या सामग्री चाहिए और कौन-सी बाधाएँ हैं। *Eg: science workshop में AAC की जरूरत हो तो device की safe mounting, room noise, task vocabulary और communication के लिए pause—all relevant हैं।*
+**SETT** का अर्थ Student, Environments, Tasks and Tools है। Environmental assessment में team उस वास्तविक setting को दर्ज करती है जहाँ task होगा, कौन उपस्थित रहेगा, क्या सामग्री चाहिए और कौन-सी बाधाएँ हैं। *Eg: science workshop में AAC की जरूरत हो तो device की safe mounting, room noise, task vocabulary और communication के लिए pause: all relevant हैं।*
 
 ### Worked Example: AAC During Workshop
 

@@ -106,7 +106,7 @@ Hearing loss का onset अकेले outcome निर्धारित �
 
 ### प्रश्न: Family involvement assessment और intervention में कैसे उपयोगी है?
 
-**उत्तर:** Family child की routines, preferred communication, milestones और concerns के बारे में महत्वपूर्ण जानकारी देती है। Assessment में language exposure, कौन-सी language/mode किस setting में इस्तेमाल होती है, बच्चे को कितनी पहुँच मिलती है और family के goals क्या हैं—यह समझें।
+**उत्तर:** Family child की routines, preferred communication, milestones और concerns के बारे में महत्वपूर्ण जानकारी देती है। Assessment में language exposure, कौन-सी language/mode किस setting में इस्तेमाल होती है, बच्चे को कितनी पहुँच मिलती है और family के goals क्या हैं: यह समझें।
 
 Family involvement का अर्थ parents पर सारी intervention responsibility डालना नहीं है। Professionals को accessible information, practical strategies, training और follow-up support देना चाहिए। Family की circumstances और resources का सम्मान करें।
 

@@ -18,7 +18,7 @@ focus_keyword: "autism education and employment"
 
 **Question (8 marks): Discuss educational pathways for autistic learners and explain the role of an Individualised Education Plan.**
 
-**Answer —** Autistic learners के लिए school या course चुनते समय उनकी रुचि, learning profile, communication और support needs देखनी चाहिए। **Individualised Education Plan (IEP)** एक लिखित शैक्षिक योजना है, जिसमें learner के वर्तमान स्तर, goals, teaching strategies और required accommodations तय किए जाते हैं।
+**Answer:** Autistic learners के लिए school या course चुनते समय उनकी रुचि, learning profile, communication और support needs देखनी चाहिए। **Individualised Education Plan (IEP)** एक लिखित शैक्षिक योजना है, जिसमें learner के वर्तमान स्तर, goals, teaching strategies और required accommodations तय किए जाते हैं।
 
 ### Education pathways
 
@@ -42,7 +42,7 @@ focus_keyword: "autism education and employment"
 
 **Question (10 marks): Describe employment pathways for autistic adults and discuss suitable workplace accommodations.**
 
-**Answer —** Employment planning व्यक्ति के interests, skills, qualifications और preferences से शुरू होती है। Job role चुनते समय actual tasks और workplace conditions समझना जरूरी है। **Supported employment** वह व्यवस्था है जिसमें job matching, on-the-job coaching या employer coordination से व्यक्ति को काम पाने और बनाए रखने में सहायता मिलती है।
+**Answer:** Employment planning व्यक्ति के interests, skills, qualifications और preferences से शुरू होती है। Job role चुनते समय actual tasks और workplace conditions समझना जरूरी है। **Supported employment** वह व्यवस्था है जिसमें job matching, on-the-job coaching या employer coordination से व्यक्ति को काम पाने और बनाए रखने में सहायता मिलती है।
 
 ### Employment pathways
 
@@ -70,7 +70,7 @@ focus_keyword: "autism education and employment"
 
 **Question (4–5 marks): Explain reasonable accommodation in education and employment.**
 
-**Answer —** **Reasonable accommodation** यानी किसी व्यक्ति की access need के अनुसार ऐसा उचित बदलाव जिससे वह शिक्षा या काम में भाग ले सके। कौन-सा adjustment उपयोगी होगा, यह task और learner या employee की जरूरत को देखकर तय किया जाता है।
+**Answer:** **Reasonable accommodation** यानी किसी व्यक्ति की access need के अनुसार ऐसा उचित बदलाव जिससे वह शिक्षा या काम में भाग ले सके। कौन-सा adjustment उपयोगी होगा, यह task और learner या employee की जरूरत को देखकर तय किया जाता है।
 
 1. **Instruction format:** Written directions, visual steps या demonstration देना, जब केवल oral instructions barrier बनती हों।
 2. **Time and transition:** Task sequence, deadline और schedule को स्पष्ट करना; अप्रत्याशित बदलाव पर advance notice देना जहाँ संभव हो।

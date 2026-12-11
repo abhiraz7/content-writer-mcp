@@ -65,7 +65,7 @@ Roles स्पष्ट होने चाहिए: कौन devices configu
 
 ## Professional Development and Technical Support
 
-Teacher training में basic operations से अधिक pedagogical integration, accessible material design, formative assessment, privacy और troubleshooting शामिल होने चाहिए। Training hands-on हो—teachers अपना lesson बनाएं, learner perspective से test करें और feedback लें। One-off demonstration के बाद ongoing classroom support न हो तो adoption सीमित हो सकती है।
+Teacher training में basic operations से अधिक pedagogical integration, accessible material design, formative assessment, privacy और troubleshooting शामिल होने चाहिए। Training hands-on हो: teachers अपना lesson बनाएं, learner perspective से test करें और feedback लें। One-off demonstration के बाद ongoing classroom support न हो तो adoption सीमित हो सकती है।
 
 Technical support preventive maintenance, updates, backups और quick repair को व्यवस्थित करता है। ICT coordinator को assistive technology users के साथ compatibility issues समझने चाहिए। Learner और family को भी basic charging, cleaning, safe handling और backup communication methods सिखाए जा सकते हैं, without shifting the school's responsibility onto families.
 

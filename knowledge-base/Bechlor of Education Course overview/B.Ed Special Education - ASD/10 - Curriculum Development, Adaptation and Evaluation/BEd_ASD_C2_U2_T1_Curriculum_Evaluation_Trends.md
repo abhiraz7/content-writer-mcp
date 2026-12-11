@@ -74,7 +74,7 @@ Science teacher देखता है कि learners evaporation के बा
 
 ### Interpreting evidence fairly
 
-Evaluation में एक ही test score पर निर्णय नहीं लेना चाहिए। Low score के पीछे concept की कठिनाई, unfamiliar vocabulary, writing demand, sensory environment, insufficient teaching या inaccessible format हो सकता है। Teacher अलग evidence—work samples, practical performance, observation और learner feedback—को साथ रखे। यदि sources अलग निष्कर्ष देते हैं, तो context को जाँचें और यह न मानें कि learner की performance हर जगह समान होगी।
+Evaluation में एक ही test score पर निर्णय नहीं लेना चाहिए। Low score के पीछे concept की कठिनाई, unfamiliar vocabulary, writing demand, sensory environment, insufficient teaching या inaccessible format हो सकता है। Teacher अलग evidence, work samples, practical performance, observation और learner feedback, को साथ रखे। यदि sources अलग निष्कर्ष देते हैं, तो context को जाँचें और यह न मानें कि learner की performance हर जगह समान होगी।
 
 ### Limits and responsible use of trends
 

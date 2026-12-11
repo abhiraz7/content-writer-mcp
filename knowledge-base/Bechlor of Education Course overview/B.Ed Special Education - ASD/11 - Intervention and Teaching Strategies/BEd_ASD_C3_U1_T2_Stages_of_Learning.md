@@ -14,7 +14,7 @@ focus_keyword: "stages of learning autism"
 
 # Stages of Learning: Acquisition, Maintenance, Fluency and Generalisation
 
-## प्रश्न: Learning के stages समझाइए तथा acquisition, fluency, maintenance और generalisation में अंतर बताइए। (10 marks — Explain)
+## प्रश्न: Learning के stages समझाइए तथा acquisition, fluency, maintenance और generalisation में अंतर बताइए। (10 marks: Explain)
 
 **Intro:** **Stages of learning** teacher को समझने में मदद करते हैं कि learner नई skill सीख रहा है, उसे अधिक accurate कर रहा है, समय के बाद भी बनाए रख रहा है या नई situation में उपयोग कर रहा है। ये stages rigid ladder नहीं हैं; अलग skills अलग stage पर हो सकती हैं।
 

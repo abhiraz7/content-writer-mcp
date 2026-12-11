@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # E2 - Classroom Observation at Different Levels and of Different Subjects
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 2, Hours: 60.

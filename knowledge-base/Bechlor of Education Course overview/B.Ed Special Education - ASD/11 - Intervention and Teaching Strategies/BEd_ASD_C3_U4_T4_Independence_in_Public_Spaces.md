@@ -14,13 +14,13 @@ focus_keyword: "autism community independence"
 
 # Fostering Independence in Public Spaces
 
-## प्रश्न: Public spaces में autistic individuals की independence बढ़ाने के लिए teaching strategies समझाइए। Restaurant, cinema, shopping और public transport के उदाहरण दीजिए। (15 marks — Explain)
+## प्रश्न: Public spaces में autistic individuals की independence बढ़ाने के लिए teaching strategies समझाइए। Restaurant, cinema, shopping और public transport के उदाहरण दीजिए। (15 marks: Explain)
 
 **Intro:** Public-space participation में restaurants, cinemas, shops और public transport जैसी जगहों का उपयोग करना शामिल है। **Independence** का अर्थ बिना किसी support के हर काम करना नहीं; इसका अर्थ meaningful choice, जरूरी skills और उचित assistance तक access है। Planning learner के own goals से शुरू होनी चाहिए और real-world barriers को भी address करना चाहिए।
 
 ### Planning the Teaching
 
-1. **Identify the goal:** learner क्या करना चाहता है—food order करना, cinema जाना, shopping करना या travel करना।
+1. **Identify the goal:** learner क्या करना चाहता है: food order करना, cinema जाना, shopping करना या travel करना।
 2. **Assess the task:** location, signs, queue, payment, sensory conditions, communication, route और safety demands देखें।
 3. **Break into steps:** preparation, travel, location पहचानना, request/choice, payment, waiting और return journey जैसी steps अलग करें।
 4. **Use rehearsal appropriately:** photos, map, role-play या practice visit unfamiliar task की तैयारी कर सकते हैं; लेकिन authentic participation का अवसर भी जरूरी है।

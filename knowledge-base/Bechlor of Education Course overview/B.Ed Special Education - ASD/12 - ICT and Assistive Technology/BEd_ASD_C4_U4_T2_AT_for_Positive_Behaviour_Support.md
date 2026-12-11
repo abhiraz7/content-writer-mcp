@@ -14,7 +14,7 @@ focus_keyword: "technology positive behaviour support autism"
 
 # Assistive Technology to Provide Positive Behaviour Support
 
-## प्रश्न: Positive Behaviour Support में technology की भूमिका समझाइए। Visual schedules, Social Stories, social media और electronic musical instruments के उपयोग बताइए। (15 marks — Explain)
+## प्रश्न: Positive Behaviour Support में technology की भूमिका समझाइए। Visual schedules, Social Stories, social media और electronic musical instruments के उपयोग बताइए। (15 marks: Explain)
 
 **Intro:** **Positive Behaviour Support (PBS)** का उद्देश्य quality of life, communication, safety और participation को बेहतर बनाना है। Technology expectations को स्पष्ट करने, transitions की तैयारी, needs communicate करने और meaningful activities तक पहुँच में मदद कर सकती है। Tool को learner के वास्तविक goal से जोड़ना चाहिए; केवल दिखाई देने वाले behaviour को दबाना positive support का उद्देश्य नहीं है।
 
@@ -36,7 +36,7 @@ Story में guarantee न दें यदि कोई बात निश�
 
 AAC board या speech-generating app learner को “help”, “break”, “बहुत शोर है”, “मुझे समझ नहीं आया”, “नहीं” या “दर्द हो रहा है” communicate करने देता है। System उस setting में उपलब्ध रहे जहाँ message की जरूरत हो और partners message पर response दें।
 
-Emotion scale या simple digital log learner को discomfort बताने और pattern पहचानने में मदद कर सकता है। Log का score diagnosis नहीं है; context और learner की अपनी बात के साथ देखें। यदि repeated entries एक noisy transition से जुड़ी हों, तो transition या environment बदलें—केवल learner को अधिक calm रहने की instruction न दें।
+Emotion scale या simple digital log learner को discomfort बताने और pattern पहचानने में मदद कर सकता है। Log का score diagnosis नहीं है; context और learner की अपनी बात के साथ देखें। यदि repeated entries एक noisy transition से जुड़ी हों, तो transition या environment बदलें: केवल learner को अधिक calm रहने की instruction न दें।
 
 ### Social Media and Digital Communication
 

@@ -64,7 +64,7 @@ Teacher पहले learning outcome लिखे, फिर access support औ
 
 ### How teachers can use the distinctions
 
-When planning a lesson, identify the main academic outcome first. Next decide whether learners need specific supports to access the outcome. Practical tasks can then give learners a chance to use the content outside a worksheet. Unwritten routines—such as asking for clarification or knowing where to submit work—should be explained rather than treated as knowledge everyone already has.
+When planning a lesson, identify the main academic outcome first. Next decide whether learners need specific supports to access the outcome. Practical tasks can then give learners a chance to use the content outside a worksheet. Unwritten routines, such as asking for clarification or knowing where to submit work, should be explained rather than treated as knowledge everyone already has.
 
 These categories also help with review. If a learner completes the practical task but cannot explain the core concept, the teacher may need to revisit the core teaching. If the learner understands the subject but cannot join a group because roles are unclear, the needed change may be in support or hidden expectations. If a club activity provides a meaningful role, it can extend learning beyond the classroom without replacing the academic objective.
 

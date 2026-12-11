@@ -37,7 +37,7 @@ NEP-level aspiration अपने आप किसी specific app की qualit
 
 ## UNESCO ICT Competency Framework for Teachers
 
-**UNESCO ICT Competency Framework for Teachers (ICT CFT)** teachers की ICT-related professional competencies को व्यवस्थित करने वाला framework है। यह policy development, curriculum design, pre-service और in-service teacher training तथा institutional capacity-building को support करता है। Framework में teaching-learning के साथ school administration, professional development और classroom practice को broader policy priorities से align करने का दृष्टिकोण है। Official reference: https://www.unesco.org/en/digital-competencies-skills/ict-cft .
+**UNESCO ICT Competency Framework for Teachers (ICT CFT)** teachers की ICT-related professional competencies को व्यवस्थित करने वाला framework है। यह policy development, curriculum design, pre-service और in-service teacher training तथा institutional capacity-building को support करता है। Framework में teaching-learning के साथ school administration, professional development और classroom practice को broader policy priorities से align करने का दृष्टिकोण है। Official reference: https://www.unesco.org/en/digital-competencies-skills/ict-cft.
 
 Teacher competence केवल software commands याद रखने तक सीमित नहीं है। इसमें यह निर्णय करना भी शामिल है कि कौन-सा digital resource learning objective के अनुरूप है, assessment evidence को कैसे interpret करना है, learners के बीच collaboration कैसे enable करना है और technology के risks को कैसे manage करना है। Technology-rich classroom में भी teacher को subject knowledge, pedagogy, inclusion और evaluation की समझ चाहिए।
 
@@ -49,7 +49,7 @@ Framework को institutional context के अनुसार adapt करन
 
 इस दृष्टिकोण का practical implication है कि educational platform, digital textbook या online meeting को design करते समय accessibility बाद में जोड़ने के बजाय शुरुआत से शामिल हो। Captions, keyboard navigation, screen-reader compatibility, alternative text, accessible documents और communication support अलग-अलग learners के लिए relevant हो सकते हैं। “सबको समान link भेज दिया” formal equality तो दिखाता है, पर यदि कुछ learners उस link की सामग्री access नहीं कर सकते, तो meaningful participation समान नहीं है।
 
-Rights-based approach learner की voice को भी महत्व देता है। Accessible tool के बारे में निर्णय केवल adult assumptions से नहीं होना चाहिए; learner से उसकी preferences, difficulties और successful strategies के बारे में पूछना उपयोगी है। Individual support के साथ wider environmental barriers—जैसे inaccessible content format या inflexible platform—को बदलना भी institutional responsibility है।
+Rights-based approach learner की voice को भी महत्व देता है। Accessible tool के बारे में निर्णय केवल adult assumptions से नहीं होना चाहिए; learner से उसकी preferences, difficulties और successful strategies के बारे में पूछना उपयोगी है। Individual support के साथ wider environmental barriers, जैसे inaccessible content format या inflexible platform, को बदलना भी institutional responsibility है।
 
 ## Digital Divide and Equity
 
@@ -85,7 +85,7 @@ Sustainability के लिए repair, replacement, licensing, connectivity औ
 
 National policy frameworks broad direction देते हैं; राज्य, institution और school उन्हें local needs में बदलते हैं। International frameworks access, quality, rights और capacity-building के principles दे सकते हैं; हर framework स्वतः national law के समान legal status नहीं रखता। Policy text, statutory obligation और institutional recommendation के बीच अंतर पहचानना आवश्यक है।
 
-Effective governance में learners with disabilities, parents, teachers, school leaders, technical staff और relevant professionals की consultation शामिल होनी चाहिए। जो लोग platform का daily use करते हैं, वे hidden barriers—जैसे poor navigation, inaccessible downloads या complex sign-in—पहचान सकते हैं। Their feedback procurement, training और redesign decisions को बेहतर बनाता है।
+Effective governance में learners with disabilities, parents, teachers, school leaders, technical staff और relevant professionals की consultation शामिल होनी चाहिए। जो लोग platform का daily use करते हैं, वे hidden barriers, जैसे poor navigation, inaccessible downloads या complex sign-in, पहचान सकते हैं। Their feedback procurement, training और redesign decisions को बेहतर बनाता है।
 
 ## Exam Point
 

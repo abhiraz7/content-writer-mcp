@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # E3 - Lesson Planning & Development of TLM
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 6, Hours: 180.

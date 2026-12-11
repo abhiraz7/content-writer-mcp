@@ -20,7 +20,7 @@ focus_keyword: "autism legal rights advocacy"
 
 - **Equality and non-discrimination:** Rights of Persons with Disabilities Act, 2016 disability-related rights का प्रमुख केंद्रीय कानून है। Autism इसकी specified disabilities में शामिल है।
 - **Education access:** school/college में learning material, communication और participation की barriers को स्पष्ट रूप से दर्ज करें।
-- **Accessibility and accommodation:** समस्या को concrete रूप में बताएं—कौन-सा task inaccessible है और कौन-सा reasonable adjustment उपयोगी होगा।
+- **Accessibility and accommodation:** समस्या को concrete रूप में बताएं: कौन-सा task inaccessible है और कौन-सा reasonable adjustment उपयोगी होगा।
 - **Legal capacity and support:** decision-making support की जरूरत को स्वतः incapacity न मानें; लागू कानून और व्यक्ति की preferences को देखें।
 - **Documentation:** dates, request, replies और participation पर असर का factual record रखें।
 - **Advocacy sequence:** पहले संबंधित institution/authority को स्पष्ट request दें; फिर applicable grievance, appeal या oversight route की जानकारी लें।

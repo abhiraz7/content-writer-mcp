@@ -80,6 +80,6 @@ After the move, ask the learner what is going well and which barriers remain. A 
 
 ## References
 
-- U.S. Department of Education, IDEA. [Sec. 300.43 — Transition services](https://sites.ed.gov/idea/regs/b/a/300.43).
+- U.S. Department of Education, IDEA. [Sec. 300.43: Transition services](https://sites.ed.gov/idea/regs/b/a/300.43).
 - U.S. Department of Education, IDEA. [A Transition Guide to Postsecondary Education and Employment](https://sites.ed.gov/idea/idea-files/policy-guidance-transition-guide-postsecondary-education-employment-students-youth-disabilities-august-2020/).
-- U.S. Department of Education, IDEA. [Sec. 300.320 — IEP and transition services](https://sites.ed.gov/idea/regs/b/d/300.320).
+- U.S. Department of Education, IDEA. [Sec. 300.320: IEP and transition services](https://sites.ed.gov/idea/regs/b/d/300.320).

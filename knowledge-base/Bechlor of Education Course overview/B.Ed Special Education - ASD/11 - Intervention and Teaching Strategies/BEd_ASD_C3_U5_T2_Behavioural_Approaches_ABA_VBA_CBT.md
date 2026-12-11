@@ -14,7 +14,7 @@ focus_keyword: "ABA VBA CBT autism"
 
 # Behavioural Approaches: ABA, Verbal Behaviour and Cognitive Behaviour Therapy
 
-## प्रश्न: ABA, Verbal Behaviour Analysis और Cognitive Behaviour Therapy की तुलना कीजिए। इनके उद्देश्य, methods और safeguards समझाइए। (15 marks — Compare)
+## प्रश्न: ABA, Verbal Behaviour Analysis और Cognitive Behaviour Therapy की तुलना कीजिए। इनके उद्देश्य, methods और safeguards समझाइए। (15 marks: Compare)
 
 **Intro:** Behavioural और psychological approaches learning, observable behaviour, communication, thoughts तथा emotional responses को समझने के अलग तरीके देते हैं। **Applied Behaviour Analysis (ABA), Verbal Behaviour Analysis (VBA) और Cognitive Behaviour Therapy (CBT)** के aims एक जैसे नहीं हैं। Method का चयन individual goal, evidence, professional expertise और learner की preferences से होना चाहिए।
 
@@ -41,7 +41,7 @@ focus_keyword: "ABA VBA CBT autism"
 
 ये simplified examples हैं; actual function context पर निर्भर करता है। Word repeat करना हमेशा effective communication नहीं होता। VBA-based teaching में भी learner की speech के साथ gesture, sign, writing या AAC जैसे functional methods को स्वीकार करना चाहिए।
 
-Communication target केवल preferred item माँगना नहीं होना चाहिए। Help, break, stop, pain, refusal, comment, question और social connection के messages भी जरूरी हैं। Progress में spontaneous communication, message range, partner understanding और communication repair देखें—केवल prompted labels की संख्या नहीं।
+Communication target केवल preferred item माँगना नहीं होना चाहिए। Help, break, stop, pain, refusal, comment, question और social connection के messages भी जरूरी हैं। Progress में spontaneous communication, message range, partner understanding और communication repair देखें: केवल prompted labels की संख्या नहीं।
 
 ### Cognitive Behaviour Therapy (CBT)
 
@@ -77,7 +77,7 @@ Intervention में observable change को meaningful outcome से जो
 ## Quick Revision
 
 - **ABA:** learning principles और measurable functional outcomes।
-- **VBA:** communication function—mand, tact, echoic, intraverbal।
+- **VBA:** communication function: mand, tact, echoic, intraverbal।
 - **CBT:** thoughts, feelings, bodily cues और coping strategies।
 - **Safeguards:** communication access, dignity, assent/consent और environment की समीक्षा।
 - **Evaluation:** participation, function, learner feedback और unwanted effects।

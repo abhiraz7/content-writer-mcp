@@ -71,7 +71,7 @@ ISL assessment के लिए assessor का sign language में पर�
 
 ### प्रश्न: Active और passive articulators कौन-से हैं?
 
-**उत्तर:** **Active articulators** speech production में move करते हैं—जैसे tongue, lower lip तथा velum की movement। **Passive articulators** वे स्थान हैं जिनकी ओर active articulators आते हैं—जैसे upper teeth, alveolar ridge, hard palate और upper lip। इनका interaction अलग-अलग consonants बनाने में मदद करता है।
+**उत्तर:** **Active articulators** speech production में move करते हैं: जैसे tongue, lower lip तथा velum की movement। **Passive articulators** वे स्थान हैं जिनकी ओर active articulators आते हैं: जैसे upper teeth, alveolar ridge, hard palate और upper lip। इनका interaction अलग-अलग consonants बनाने में मदद करता है।
 
 ### प्रश्न: Vowels और consonants को कैसे classify किया जाता है?
 

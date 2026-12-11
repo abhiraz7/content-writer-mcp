@@ -14,9 +14,9 @@ focus_keyword: "cyber safety autism education"
 
 # Cyber Safety, Cyberbullying and Use of Social Media
 
-## प्रश्न: Cyber safety और cyberbullying समझाइए। Autistic learners के लिए safe social media use और response strategies बताइए। (15 marks — Explain)
+## प्रश्न: Cyber safety और cyberbullying समझाइए। Autistic learners के लिए safe social media use और response strategies बताइए। (15 marks: Explain)
 
-**Intro:** Social media और messaging learning, recreation, friendships तथा shared-interest communities तक पहुँच दे सकते हैं। इनके साथ privacy loss, scams, unwanted contact, impersonation, harassment और cyberbullying के risks भी आते हैं। **Cyber safety** का उद्देश्य learner को informed choice, personal information की सुरक्षा और जरूरत पर help-seeking के practical तरीके सिखाना है—सिर्फ online activity रोक देना नहीं।
+**Intro:** Social media और messaging learning, recreation, friendships तथा shared-interest communities तक पहुँच दे सकते हैं। इनके साथ privacy loss, scams, unwanted contact, impersonation, harassment और cyberbullying के risks भी आते हैं। **Cyber safety** का उद्देश्य learner को informed choice, personal information की सुरक्षा और जरूरत पर help-seeking के practical तरीके सिखाना है: सिर्फ online activity रोक देना नहीं।
 
 ### Privacy and Account Security
 
@@ -72,4 +72,4 @@ School clear reporting pathway, accessible policies और bullying पर fair 
 
 - UNICEF. *Cyberbullying: What Is It and How to Stop It*. https://www.unicef.org/end-violence/how-to-stop-cyberbullying
 - UNICEF. *Keeping Children Safe Online*. https://www.unicef.org/protection/keeping-children-safe-online
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology

@@ -14,7 +14,7 @@ focus_keyword: "technology lesson planning evaluation"
 
 # Applying Technology in Lesson Planning, TLMs, Teaching, Reporting and Evaluation
 
-## प्रश्न: Lesson planning, TLM preparation, lesson implementation, report writing और evaluation में technology के उपयोग समझाइए। (15 marks — Explain)
+## प्रश्न: Lesson planning, TLM preparation, lesson implementation, report writing और evaluation में technology के उपयोग समझाइए। (15 marks: Explain)
 
 **Intro:** Information and Communication Technology (ICT) teaching cycle के अलग-अलग चरणों को व्यवस्थित कर सकती है। इसका उद्देश्य हर चरण में नया app जोड़ना नहीं, बल्कि learning objective, instructional activity और assessment evidence का संबंध स्पष्ट करना है।
 
@@ -66,6 +66,6 @@ Objective है कि learner timetable से departure time और अगल
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education — A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 - National Institute of Standards and Technology. *AI Risk Management Framework*. https://www.nist.gov/itl/ai-risk-management-framework

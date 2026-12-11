@@ -57,7 +57,7 @@ Inclusive use के लिए video captions, transcripts, screen-reader-compat
 
 ## E-Classroom and Required Adaptations
 
-E-classroom वह learning environment है जिसमें digital tools content presentation, communication, practice, collaboration और assessment में सहायता करते हैं। यह physical classroom में digital technology के उपयोग या पूरी तरह online classroom—दोनों रूपों में हो सकता है। E-classroom की सफलता platform से अधिक इस बात पर निर्भर करती है कि learner content तक पहुँच सकता है, गतिविधि में भाग ले सकता है और feedback प्राप्त कर सकता है या नहीं।
+E-classroom वह learning environment है जिसमें digital tools content presentation, communication, practice, collaboration और assessment में सहायता करते हैं। यह physical classroom में digital technology के उपयोग या पूरी तरह online classroom: दोनों रूपों में हो सकता है। E-classroom की सफलता platform से अधिक इस बात पर निर्भर करती है कि learner content तक पहुँच सकता है, गतिविधि में भाग ले सकता है और feedback प्राप्त कर सकता है या नहीं।
 
 दृष्टिबाधित learners के लिए screen-reader-friendly documents, meaningful headings और image descriptions उपयोगी हैं। श्रवणबाधित learners के लिए captions, transcripts और आवश्यकतानुसार sign-language support चाहिए। Motor difficulties वाले learners को keyboard access, switch या alternative input की जरूरत हो सकती है। Reading या cognitive support की आवश्यकता वाले learners के लिए सरल निर्देश, predictable layout, manageable steps और अतिरिक्त processing time सहायक हो सकते हैं।
 

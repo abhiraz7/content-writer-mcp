@@ -18,7 +18,7 @@ focus_keyword: "autistic learning and teaching strategies"
 
 **Question (10 marks): Explain teaching principles for autistic learners with an uneven skill profile.**
 
-**Answer —** Autism spectrum में learners की skills अलग-अलग गति से विकसित हो सकती हैं। **Uneven skill profile** का अर्थ है कि एक learner किसी क्षेत्र में मजबूत हो, लेकिन दूसरे task में support चाहता हो। इसलिए teacher को एक fixed “autistic learning style” मानने के बजाय individual skills और classroom performance देखनी चाहिए।
+**Answer:** Autism spectrum में learners की skills अलग-अलग गति से विकसित हो सकती हैं। **Uneven skill profile** का अर्थ है कि एक learner किसी क्षेत्र में मजबूत हो, लेकिन दूसरे task में support चाहता हो। इसलिए teacher को एक fixed “autistic learning style” मानने के बजाय individual skills और classroom performance देखनी चाहिए।
 
 ### Teaching principles
 
@@ -41,7 +41,7 @@ focus_keyword: "autistic learning and teaching strategies"
 
 **Question (8 marks): Explain concrete learning, literal instruction and context-based teaching with examples.**
 
-**Answer —** **Concrete learning** में concept को वस्तु या प्रत्यक्ष activity से समझाया जाता है। **Literal instruction** में teacher साफ और सीधे शब्दों का उपयोग करता है। **Context-based teaching** में skill को उस परिस्थिति से जोड़ा जाता है जहाँ उसका वास्तविक उपयोग होगा।
+**Answer:** **Concrete learning** में concept को वस्तु या प्रत्यक्ष activity से समझाया जाता है। **Literal instruction** में teacher साफ और सीधे शब्दों का उपयोग करता है। **Context-based teaching** में skill को उस परिस्थिति से जोड़ा जाता है जहाँ उसका वास्तविक उपयोग होगा।
 
 ### Teaching methods
 
@@ -57,7 +57,7 @@ focus_keyword: "autistic learning and teaching strategies"
 
 **Question (4–5 marks): Differentiate between rote learning and concept-based learning.**
 
-**Answer —** **Rote learning** का अर्थ repetition से facts या sequences याद करना है। **Concept-based learning** में learner underlying meaning या rule समझकर उसे नए examples पर लागू करता है।
+**Answer:** **Rote learning** का अर्थ repetition से facts या sequences याद करना है। **Concept-based learning** में learner underlying meaning या rule समझकर उसे नए examples पर लागू करता है।
 
 | Basis | Rote learning | Concept-based learning |
 |---|---|---|
@@ -72,7 +72,7 @@ focus_keyword: "autistic learning and teaching strategies"
 
 **Question (6–8 marks): Explain generalisation training and describe how a teacher can practise it.**
 
-**Answer —** **Generalisation** यानी पहले सीखी हुई skill को अलग लोगों, materials या settings में भी उपयोग करना। एक setting में task पूरा कर लेना यह नहीं बताता कि learner अपने आप दूसरे context में भी वही कर पाएगा।
+**Answer:** **Generalisation** यानी पहले सीखी हुई skill को अलग लोगों, materials या settings में भी उपयोग करना। एक setting में task पूरा कर लेना यह नहीं बताता कि learner अपने आप दूसरे context में भी वही कर पाएगा।
 
 ### Teaching steps
 

@@ -53,7 +53,7 @@ focus_keyword: "early intervention hearing loss"
 
 ### प्रश्न: Early Indian Sign Language (ISL) services शिशुओं और परिवारों के लिए क्यों महत्वपूर्ण हो सकती हैं?
 
-**उत्तर:** बच्चा शुरुआती वर्षों से ऐसी भाषा तक भरोसेमंद पहुँच पाए जिसे वह समझ सके—यह language development का केंद्रीय लक्ष्य है। Deaf शिशु के लिए ISL एक accessible visual language हो सकती है। परिवार को ISL के बारे में समय पर जानकारी, sign-language learning opportunities और fluent signers/Deaf adults से जुड़ने के अवसर उपलब्ध कराना उपयोगी हो सकता है।
+**उत्तर:** बच्चा शुरुआती वर्षों से ऐसी भाषा तक भरोसेमंद पहुँच पाए जिसे वह समझ सके: यह language development का केंद्रीय लक्ष्य है। Deaf शिशु के लिए ISL एक accessible visual language हो सकती है। परिवार को ISL के बारे में समय पर जानकारी, sign-language learning opportunities और fluent signers/Deaf adults से जुड़ने के अवसर उपलब्ध कराना उपयोगी हो सकता है।
 
 Sign language को केवल अंतिम विकल्प या spoken-language training का विरोधी नहीं मानना चाहिए। Hearing technology कुछ बच्चों को auditory access दे सकती है, लेकिन भाषा तक पहुँच और विकास सुनिश्चित करने के लिए नियमित assessment तथा meaningful communication जरूरी है। परिवार को spoken-language, sign-language और bilingual/bimodal pathways के बारे में संतुलित जानकारी देकर बच्चे की needs और family context के अनुसार योजना बनाने में सहयोग करें।
 

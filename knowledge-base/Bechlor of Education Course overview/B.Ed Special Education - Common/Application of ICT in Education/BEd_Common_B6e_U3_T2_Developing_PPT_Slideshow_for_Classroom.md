@@ -29,7 +29,7 @@ PPT slideshow का design lesson objective से शुरू होता �
 
 ## Organising Slide Sequence
 
-एक effective presentation में opening slide पर topic और context साफ होते हैं। उसके बाद prior knowledge prompt या problem question रखा जा सकता है। Main content को meaningful sections में बाँटें; प्रत्येक section में एक concept या linked idea समझाएँ। Example, visualisation या short task learner को information इस्तेमाल करने का अवसर देता है। अंतिम slides में key relationships या assessment prompt हो सकता है—हर presentation को mechanical “introduction, objectives, summary” template की जरूरत नहीं, पर logical sequence आवश्यक है।
+एक effective presentation में opening slide पर topic और context साफ होते हैं। उसके बाद prior knowledge prompt या problem question रखा जा सकता है। Main content को meaningful sections में बाँटें; प्रत्येक section में एक concept या linked idea समझाएँ। Example, visualisation या short task learner को information इस्तेमाल करने का अवसर देता है। अंतिम slides में key relationships या assessment prompt हो सकता है: हर presentation को mechanical “introduction, objectives, summary” template की जरूरत नहीं, पर logical sequence आवश्यक है।
 
 Information hierarchy reader को बताती है कि क्या प्राथमिक है। Title, headings, body text और source notes में स्पष्ट अंतर होना चाहिए। हर slide पर समान रंगों और fonts का सीमित, consistent प्रयोग visual continuity देता है। कई fonts, decorative animations और unrelated images message से ध्यान हटाते हैं।
 
@@ -47,7 +47,7 @@ Images, graphs, maps, diagrams और screenshots तभी उपयोगी �
 
 ## Accessibility in PPT
 
-Accessible presentation के लिए high contrast, readable fonts, simple layouts और consistent slide order उपयोगी हैं। Meaning केवल colour से न दिखाएँ—उदाहरण के लिए “green means correct” के साथ label या symbol भी दें। Images में alternative text जोड़ें; complex chart का short textual explanation दें। Video में captions और audio-dependent activity के लिए transcript दें। Slide reading order screen reader user के लिए logical होना चाहिए; केवल visual position पर्याप्त नहीं है यदि object order गलत है।
+Accessible presentation के लिए high contrast, readable fonts, simple layouts और consistent slide order उपयोगी हैं। Meaning केवल colour से न दिखाएँ: उदाहरण के लिए “green means correct” के साथ label या symbol भी दें। Images में alternative text जोड़ें; complex chart का short textual explanation दें। Video में captions और audio-dependent activity के लिए transcript दें। Slide reading order screen reader user के लिए logical होना चाहिए; केवल visual position पर्याप्त नहीं है यदि object order गलत है।
 
 Hearing-impaired learners के लिए slides पर key vocabulary और written instructions उपलब्ध होने चाहिए; spoken remarks के लिए captions या notes उपयोगी हो सकते हैं। Blind or low-vision learners के लिए screen reader compatibility, verbal description और shared accessible handout आवश्यक हो सकते हैं। Learners with dyslexia या reading difficulty के लिए adequate spacing, clear fonts और text-to-speech versions मदद कर सकते हैं। Motor access needs वाले learners को slide control या response activity के लिए accessible alternatives चाहिए हो सकते हैं।
 
@@ -61,7 +61,7 @@ Animation और reveal effects को sequence समझाने के लि
 
 PPT students के assessment और expression का tool भी है। Project presentation में learner topic research, evidence organisation, visual explanation और oral or alternate communication practice कर सकता है। Rubric में subject understanding, source quality, organisation, accessibility और individual contribution स्पष्ट रहें। Slide design के सौंदर्य को विषय-ज्ञान का substitute नहीं बनाना चाहिए।
 
-जिन learners को oral speaking में difficulty है वे recorded narration, captions, typed explanation, AAC output या teacher द्वारा प्रश्नों के alternate response mode का उपयोग कर सकते हैं—जब तक spoken presentation स्वयं learning outcome न हो। Group task में roles बाँटें, लेकिन हर learner को meaningful contribution का मौका मिले।
+जिन learners को oral speaking में difficulty है वे recorded narration, captions, typed explanation, AAC output या teacher द्वारा प्रश्नों के alternate response mode का उपयोग कर सकते हैं: जब तक spoken presentation स्वयं learning outcome न हो। Group task में roles बाँटें, लेकिन हर learner को meaningful contribution का मौका मिले।
 
 ## Common Design Mistakes
 

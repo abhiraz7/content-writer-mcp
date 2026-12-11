@@ -14,7 +14,7 @@ focus_keyword: "autistic adolescents and adults support"
 
 # Special Considerations for Adolescents and Adults and Across Genders
 
-## प्रश्न: Autistic adolescents और adults के लिए age- तथा gender-sensitive intervention की आवश्यकता समझाइए। प्रमुख considerations और उदाहरण दीजिए। (15 marks — Discuss)
+## प्रश्न: Autistic adolescents और adults के लिए age- तथा gender-sensitive intervention की आवश्यकता समझाइए। प्रमुख considerations और उदाहरण दीजिए। (15 marks: Discuss)
 
 **Intro:** Autism support lifespan के हर चरण में relevant रहना चाहिए। Adolescents और adults के goals education, identity, health, employment, relationships, independent या supported living और community participation से जुड़े हो सकते हैं। **Age- and gender-sensitive intervention** व्यक्ति की उम्र, preferences, context और lived experience का सम्मान करती है; यह मानकर नहीं चलती कि सभी autistic people की needs एक जैसी हैं।
 
@@ -38,7 +38,7 @@ focus_keyword: "autistic adolescents and adults support"
 
 **Masking/camouflaging** में कुछ लोग social settings में autistic characteristics को छिपाने या compensate करने का प्रयास करते हैं। इसका अनुभव व्यक्ति-दर-व्यक्ति बदलता है। Outwardly successful performance को distress या support की अनावश्यकता का प्रमाण न मानें; व्यक्ति से effort और wellbeing के बारे में पूछें।
 
-Autistic people women, men, non-binary या अन्य gender identity के रूप में identify कर सकते हैं। Respectful language, confidentiality, chosen name/pronouns और gender-affirming support महत्त्वपूर्ण हैं। Menstruation, contraception, pregnancy या menopause जैसी health topics जहाँ relevant हों, उन्हें accurate information और individual discussion के साथ address करें—universal assumptions से नहीं।
+Autistic people women, men, non-binary या अन्य gender identity के रूप में identify कर सकते हैं। Respectful language, confidentiality, chosen name/pronouns और gender-affirming support महत्त्वपूर्ण हैं। Menstruation, contraception, pregnancy या menopause जैसी health topics जहाँ relevant हों, उन्हें accurate information और individual discussion के साथ address करें: universal assumptions से नहीं।
 
 ### Age-Respectful और Individualised Design
 
@@ -46,7 +46,7 @@ Autistic people women, men, non-binary या अन्य gender identity क�
 2. **Learner choice:** Goals और support arrangements तय करने में adolescent/adult को सीधे शामिल करें; family या other supporters उनकी इच्छा और जरूरत के अनुरूप योगदान दें।
 3. **Environment vs skill:** व्यक्ति task organisation सीख सकता है, और institution को directions स्पष्ट करने या sensory barriers घटाने की जिम्मेदारी भी लेनी चाहिए।
 4. **Privacy:** Disability/health information केवल उचित और सहमति-सम्मत सीमाओं में साझा हो। हर colleague को diagnosis बताना जरूरी नहीं यदि practical access need बिना disclosure समझाई जा सकती है।
-5. **Measure meaningful outcomes:** Participation, wellbeing, autonomy, self-advocacy और preferred activity तक access देखें—केवल compliance नहीं।
+5. **Measure meaningful outcomes:** Participation, wellbeing, autonomy, self-advocacy और preferred activity तक access देखें: केवल compliance नहीं।
 
 ### Worked Example: Young Adult Starting Work
 

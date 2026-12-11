@@ -1,6 +1,6 @@
-# B.Ed. Special Education (SLD) — Course Units
+# B.Ed. Special Education (SLD): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Specific Learning Disabilities (SLD)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Specific Learning Disabilities (SLD)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the SLD specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Assessment and Identification of Needs
-Course Code: C1 (SLD)   Credits: 02   Hours: 60
+Course Code: C1 (SLD) Credits: 02 Hours: 60
 #### Unit 1: Introduction to Specific Learning Disability (SLD)
 - 1.1 History of SLD (International and National)
 - 1.2 Definition (NJCLD, 2022 and RPwD, 2016)
@@ -48,7 +48,7 @@ Achievement (GLAD, WRAT)
 - 5.5 Mathematics (number sense, language, maths facts, computation, problem solving)
 
 ## C2 - Curriculum Designing, Adaptation and Evaluation
-Course Code: C2 (SLD)   Credit: 02   Hours: 60
+Course Code: C2 (SLD) Credit: 02 Hours: 60
 #### Unit 1: Curriculum Designing
 - 1.1 Curriculum: Meaning and elements; difference between curriculum and syllabus
 - 1.2 Types of curricula - Core, collateral, support, hidden, subject centered, learner centered,
@@ -88,7 +88,7 @@ of adaptation
 - 5.5 Evaluation of IEP as a curriculum – factors and key considerations
 
 ## C3 - Intervention and Teaching Strategies
-Course Code: C3 (SLD)   Credit: 02   Hours: 60
+Course Code: C3 (SLD) Credit: 02 Hours: 60
 #### Unit 1: Conceptual Framework of Educational Intervention
 - 1.1 Definition, purpose, scope, and principles of educational intervention
 - 1.2 Educational intervention: gap analysis and linkages with demands of school curriculum
@@ -122,10 +122,10 @@ Course Code: C3 (SLD)   Credit: 02   Hours: 60
 - 5.5 Preparation for independent living; Career planning, leisure and recreation
 
 ## C4 - ICT & Assistive Technology
-Course Code: C4 (SLD)   Credit: 02   Hours: 60
+Course Code: C4 (SLD) Credit: 02 Hours: 60
 #### Unit 1: Concept of Technology
 - 1.1 Meaning, need and significance of technology in education of children with SLD
-- 1.2 ICT : Meaning and scope
+- 1.2 ICT: Meaning and scope
 - 1.3 Assistive technology (AT): Meaning and scope
 - 1.4 Role & use of AT for children with SLD
 - 1.5 Technology integration vs technology use in the curriculum
@@ -145,8 +145,8 @@ boards, Multimedia Presentations, screen magnifiers
 high cost
 #### Unit 4: Technology for Classroom Engagement
 - 4.1 Classroom engagement – Meaning and components
-- 4.2 Reading, Writing & Mathematics - Talking books, recorder, optical character recognition ,
-speech recognition systems, alternative writing surfaces , pencil grips , podcast, proof reading
+- 4.2 Reading, Writing & Mathematics - Talking books, recorder, optical character recognition,
+speech recognition systems, alternative writing surfaces, pencil grips, podcast, proof reading
 software, talking calculators, electronic math worksheets, fluidity software
 - 4.3 Organising - Sticky notes, highlighter pens, or highlighter tape, graphic organisers, digital
 organisers
@@ -160,7 +160,7 @@ organisers
 - 4.5 Evaluation of impact of technology– Social, ethical, and human
 
 ## C5 - Psycho-Social and Family Issues
-Course Code: C5 (SLD)   Credits: 02   Hours: 60
+Course Code: C5 (SLD) Credits: 02 Hours: 60
 #### Unit 1: Overview of Psycho-social domain
 - 1.1 Psychosocial domains- Meaning and components (Cognitive, Affective, Social)
 - 1.2 Stages of psychosocial development (up to adolescence)
@@ -194,35 +194,33 @@ Module 3: Adolescents with SLD
 - 4.5 Networking and liaising with students, parents, community and NGO’s
 
 ## E1 - Disability and Inclusion
-Course Code: E1 (SLD)   Credits: 02   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E1 (SLD) Credits: 02 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Disability Specialisation
-Course Code: E2 (SLD)   Credits: 06   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E2 (SLD) Credits: 06 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Lesson Planning & Development of TLM
-Course Code: E3 (SLD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E3 (SLD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Execution of Lessons (Teaching Practice)
-Course Code: E4 (SLD)   Credits: 04   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E4 (SLD) Credits: 04 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Supportive Skill Training - Assistive Technology, Other Accessibility Measures
-Course Code: F1 (SLD)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (SLD) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Internship in Disability Specialisation
-Course Code: F2 (SLD)   Credits: 10   Hours: 300
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (SLD) Credits: 10 Hours: 300
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship at Inclusive School
-Course code: F 3 (SLD)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course code: F 3 (SLD) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship in Other Disability Special School
-Course code: F4 (SLD)   Credits:6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
-
-
+Course code: F4 (SLD) Credits:6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*

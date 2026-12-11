@@ -77,7 +77,7 @@ Review the environment as well as the learner’s response. If group roles are u
 - **Adaptation:** Expectations को direct, visual और accessible बनाना।
 - **Equity:** Safety/participation requirements को mere conformity से अलग करना।
 - **Mutual responsibility:** Learner को support दें और institutional barriers भी सुधारें।
-- **Evaluation:** Understanding, choice और meaningful participation देखें—सिर्फ compliance नहीं।
+- **Evaluation:** Understanding, choice और meaningful participation देखें: सिर्फ compliance नहीं।
 
 ## Sources
 

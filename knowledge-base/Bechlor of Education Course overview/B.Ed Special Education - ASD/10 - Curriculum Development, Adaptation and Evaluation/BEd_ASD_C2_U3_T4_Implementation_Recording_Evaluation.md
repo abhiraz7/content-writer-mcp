@@ -20,7 +20,7 @@ Curriculum plan तभी उपयोगी है जब teaching में �
 
 ### Implementation
 
-Learning objective, materials, accommodations, timetable और team responsibilities पहले स्पष्ट करें। Lesson में planned methods और supports वास्तव में उपलब्ध होने चाहिए—जैसे written steps, AAC, visual schedule या extra processing time। देखें कि मुख्य teaching steps लागू हुए या access need के कारण adaptation जरूरी थी; बदलाव का कारण भी record करें।
+Learning objective, materials, accommodations, timetable और team responsibilities पहले स्पष्ट करें। Lesson में planned methods और supports वास्तव में उपलब्ध होने चाहिए: जैसे written steps, AAC, visual schedule या extra processing time। देखें कि मुख्य teaching steps लागू हुए या access need के कारण adaptation जरूरी थी; बदलाव का कारण भी record करें।
 
 ### Recording
 
@@ -28,7 +28,7 @@ Learning objective, materials, accommodations, timetable और team responsibil
 
 ### Evaluation
 
-**Formative evaluation** teaching के दौरान evidence से तय करती है कि explanation, practice या support में बदलाव चाहिए या नहीं। **Summative evaluation** unit या agreed period के अंत में learning outcomes की समीक्षा करती है। Curriculum review में content, methods, assessment format, resources और accessibility भी देखें—सिर्फ marks नहीं। फिर strategy जारी रखें, modify करें या next meaningful objective चुनें।
+**Formative evaluation** teaching के दौरान evidence से तय करती है कि explanation, practice या support में बदलाव चाहिए या नहीं। **Summative evaluation** unit या agreed period के अंत में learning outcomes की समीक्षा करती है। Curriculum review में content, methods, assessment format, resources और accessibility भी देखें: सिर्फ marks नहीं। फिर strategy जारी रखें, modify करें या next meaningful objective चुनें।
 
 ### Worked Example
 

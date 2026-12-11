@@ -18,7 +18,7 @@ focus_keyword: "ASD ICF paradigm"
 
 **Question (10 marks): Explain how the ICF framework helps educators understand functioning in ASD.**
 
-**Answer —** World Health Organization का **International Classification of Functioning, Disability and Health (ICF)** एक framework है जो health condition के साथ व्यक्ति के daily functioning और environment में भागीदारी को देखता है। ICF केवल diagnosis नहीं देखता; वह यह भी देखता है कि व्यक्ति कौन-से काम कर पाता है, कहाँ भाग लेता है और setting में कौन-सी चीज़ मदद या बाधा बनती है।
+**Answer:** World Health Organization का **International Classification of Functioning, Disability and Health (ICF)** एक framework है जो health condition के साथ व्यक्ति के daily functioning और environment में भागीदारी को देखता है। ICF केवल diagnosis नहीं देखता; वह यह भी देखता है कि व्यक्ति कौन-से काम कर पाता है, कहाँ भाग लेता है और setting में कौन-सी चीज़ मदद या बाधा बनती है।
 
 ### Main components
 
@@ -40,7 +40,7 @@ focus_keyword: "ASD ICF paradigm"
 
 **Question (4–5 marks): Differentiate between capacity and performance in the ICF.**
 
-**Answer —** **Capacity** का अर्थ है किसी निर्दिष्ट environment में activity करने की क्षमता। **Performance** बताता है कि व्यक्ति अपने वास्तविक environment में वही काम किस तरह करता है। दोनों की तुलना से पता चल सकता है कि बाधा skill में है या setting में।
+**Answer:** **Capacity** का अर्थ है किसी निर्दिष्ट environment में activity करने की क्षमता। **Performance** बताता है कि व्यक्ति अपने वास्तविक environment में वही काम किस तरह करता है। दोनों की तुलना से पता चल सकता है कि बाधा skill में है या setting में।
 
 | Basis | Capacity | Performance |
 |---|---|---|
@@ -55,7 +55,7 @@ focus_keyword: "ASD ICF paradigm"
 
 **Question (8 marks): Explain how a special educator can use ICF in an educational assessment.**
 
-**Answer —** ICF के अनुसार assessment में task, learner की performance और environment को साथ देखना चाहिए। इससे teacher ऐसे support चुन सकता है जो वास्तविक barrier को कम करे।
+**Answer:** ICF के अनुसार assessment में task, learner की performance और environment को साथ देखना चाहिए। इससे teacher ऐसे support चुन सकता है जो वास्तविक barrier को कम करे।
 
 ### Steps in an ICF-informed assessment
 

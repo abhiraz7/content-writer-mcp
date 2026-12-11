@@ -14,7 +14,7 @@ focus_keyword: "visual strategies teaching autism"
 
 # Teaching Curricular and Co-Curricular Activities Using Visual Strategies
 
-## प्रश्न: Curricular और co-curricular activities में visual strategies का उपयोग उदाहरण सहित समझाइए। (10 marks — Explain)
+## प्रश्न: Curricular और co-curricular activities में visual strategies का उपयोग उदाहरण सहित समझाइए। (10 marks: Explain)
 
 **Intro:** **Visual strategies** जानकारी, sequence, choice और expectations को visible बनाती हैं ताकि learner उन्हें देख सके और जरूरत पर दोबारा reference कर सके। Academic lessons में ये concepts स्पष्ट कर सकती हैं; co-curricular activities में roles, transitions, rules और safety steps समझने में मदद करती हैं। Support का चयन learning objective और learner की comprehension के अनुसार होना चाहिए।
 
@@ -35,7 +35,7 @@ focus_keyword: "visual strategies teaching autism"
 
 ### Effective Use के Principles
 
-- **Objective से जुड़ाव:** Diagram concept दिखाए, checklist task sequence और map route—हर tool का स्पष्ट उद्देश्य हो।
+- **Objective से जुड़ाव:** Diagram concept दिखाए, checklist task sequence और map route: हर tool का स्पष्ट उद्देश्य हो।
 - **Understandable format:** Object, photograph, symbol या text learner की comprehension से मेल खाए।
 - **Explicit teaching:** Picture या symbol का अर्थ मानकर न चलें। Learner को cue और वास्तविक action के बीच संबंध सिखाएँ।
 - **Point-of-use:** PE station card station पर, recipe steps materials के पास और excursion map यात्रा के समय उपलब्ध हो।

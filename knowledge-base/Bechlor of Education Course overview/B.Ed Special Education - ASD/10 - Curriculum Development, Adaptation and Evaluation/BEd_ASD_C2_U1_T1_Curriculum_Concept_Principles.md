@@ -16,7 +16,7 @@ focus_keyword: "curriculum development principles"
 
 ## Explain the meaning and scope of curriculum development (6–8 marks)
 
-**Curriculum** केवल textbook या syllabus में लिखे topics की सूची नहीं है। इसमें learning goals, content, teaching experiences, resources और assessment—सभी शामिल होते हैं। **Curriculum development** वह प्रक्रिया है जिसमें teacher और school तय करते हैं कि learners को क्या सीखना है, सीखने के अवसर कैसे देने हैं और progress का प्रमाण कैसे देखना है।
+**Curriculum** केवल textbook या syllabus में लिखे topics की सूची नहीं है। इसमें learning goals, content, teaching experiences, resources और assessment: सभी शामिल होते हैं। **Curriculum development** वह प्रक्रिया है जिसमें teacher और school तय करते हैं कि learners को क्या सीखना है, सीखने के अवसर कैसे देने हैं और progress का प्रमाण कैसे देखना है।
 
 ### Main components
 
@@ -50,7 +50,7 @@ Content learner की उम्र, रोज़मर्रा की जर�
 
 ### Flexibility and accessibility
 
-अगर learner को लंबे verbal instructions समझने में कठिनाई हो, तो teacher written steps, visuals, demonstration या practice दे सकता है। **Augmentative and Alternative Communication (AAC)** ऐसे तरीकों और tools को कहते हैं जो speech को support करते हैं या उसके विकल्प के रूप में communication उपलब्ध कराते हैं—जैसे picture board या speech-generating device।
+अगर learner को लंबे verbal instructions समझने में कठिनाई हो, तो teacher written steps, visuals, demonstration या practice दे सकता है। **Augmentative and Alternative Communication (AAC)** ऐसे तरीकों और tools को कहते हैं जो speech को support करते हैं या उसके विकल्प के रूप में communication उपलब्ध कराते हैं: जैसे picture board या speech-generating device।
 
 ### Alignment, collaboration and review
 

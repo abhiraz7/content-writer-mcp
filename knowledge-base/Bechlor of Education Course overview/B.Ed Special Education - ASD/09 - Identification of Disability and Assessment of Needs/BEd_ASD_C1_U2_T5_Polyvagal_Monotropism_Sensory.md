@@ -18,11 +18,11 @@ focus_keyword: "monotropism sensory processing autism"
 
 **Question (10 marks): Explain Polyvagal Theory, Monotropism and Sensory Processing Theory in relation to autism.**
 
-**Answer —** ये तीन perspectives stress, attention और sensory experience के कुछ पहलुओं को समझने का प्रयास करते हैं। इनके दावे और evidence समान नहीं हैं, इसलिए theory के सुझाव को learner के प्रत्यक्ष अनुभव और environment से अलग नहीं मानना चाहिए।
+**Answer:** ये तीन perspectives stress, attention और sensory experience के कुछ पहलुओं को समझने का प्रयास करते हैं। इनके दावे और evidence समान नहीं हैं, इसलिए theory के सुझाव को learner के प्रत्यक्ष अनुभव और environment से अलग नहीं मानना चाहिए।
 
 ### Polyvagal Theory
 
-**Meaning:** **Polyvagal Theory** Stephen Porges से जुड़ा framework है। यह perceived safety और **autonomic nervous system**—शरीर के automatic functions, जैसे heart rate और breathing, को नियंत्रित करने वाली प्रणाली—के बीच संबंध प्रस्तावित करता है।
+**Meaning:** **Polyvagal Theory** Stephen Porges से जुड़ा framework है। यह perceived safety और **autonomic nervous system**, शरीर के automatic functions, जैसे heart rate और breathing, को नियंत्रित करने वाली प्रणाली, के बीच संबंध प्रस्तावित करता है।
 
 - **Evidence status:** Theory के कुछ प्रमुख neurophysiological और evolutionary claims पर scholarly disagreement है। Grossman की 2023 समीक्षा ने इसके मूल premises पर आपत्तियाँ उठाईं और Porges ने 2026 में विस्तृत response दिया। इसे settled scientific consensus या autism-related behaviour का निश्चित biological explanation नहीं मानना चाहिए।
 - **Educational application:** Predictable routines, calm communication, transition notice और accessible break options तनावपूर्ण situation में मदद कर सकते हैं। इन supports की उपयोगिता learner की प्रतिक्रिया से जाँचें; उनकी सफलता को किसी खास vagal state में बदलाव का प्रमाण न कहें।
@@ -64,7 +64,7 @@ Assembly में एक learner कान ढककर बाहर निक�
 
 **Question (6–8 marks): Explain how a special educator can use these perspectives carefully in practice.**
 
-**Answer —** Theory को observation का replacement न मानें। एक समय में एक practical support आज़माएँ, learner की प्रतिक्रिया दर्ज करें और उसी के आधार पर अगला कदम चुनें।
+**Answer:** Theory को observation का replacement न मानें। एक समय में एक practical support आज़माएँ, learner की प्रतिक्रिया दर्ज करें और उसी के आधार पर अगला कदम चुनें।
 
 ### Steps for practice
 

@@ -18,7 +18,7 @@ focus_keyword: "autism cognitive theories"
 
 **Question (10 marks): Explain Theory of Mind, Central Coherence Theory, Executive Function Theory and the Double Empathy Problem.**
 
-**Answer —** इन theories से अलग-अलग cognitive processes और communication experiences समझने में मदद मिलती है। **Theory** किसी phenomenon को समझाने वाला विचारात्मक ढाँचा है; कोई एक theory हर autistic व्यक्ति की पूरी profile नहीं बताती।
+**Answer:** इन theories से अलग-अलग cognitive processes और communication experiences समझने में मदद मिलती है। **Theory** किसी phenomenon को समझाने वाला विचारात्मक ढाँचा है; कोई एक theory हर autistic व्यक्ति की पूरी profile नहीं बताती।
 
 ### Theory of Mind (ToM)
 
@@ -71,7 +71,7 @@ focus_keyword: "autism cognitive theories"
 
 **Question (6–8 marks): Explain how a special educator can apply these theories without labelling the learner.**
 
-**Answer —** Teacher इन theories को संभावित barriers खोजने के लिए उपयोग कर सकता है, diagnosis या स्थायी personality label के लिए नहीं।
+**Answer:** Teacher इन theories को संभावित barriers खोजने के लिए उपयोग कर सकता है, diagnosis या स्थायी personality label के लिए नहीं।
 
 1. **Perspective:** क्या discussion का topic, roles और दूसरे participants की जानकारी स्पष्ट है?
 2. **Big picture:** क्या learner individual facts जानता है लेकिन उन्हें मुख्य प्रश्न से जोड़ने में सहायता चाहता है?

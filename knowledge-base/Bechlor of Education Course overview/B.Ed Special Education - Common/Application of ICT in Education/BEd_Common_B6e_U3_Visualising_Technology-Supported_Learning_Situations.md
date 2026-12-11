@@ -53,7 +53,7 @@ Virtual meeting में privacy बनाए रखने के लिए mee
 
 **Teleconferencing** दूर बैठे लोगों को electronic माध्यम से बैठक करने देता है; audio-only telephone conference इसका एक रूप है। **Video-conferencing** में audio के साथ live video, screen sharing और कभी-कभी captions या chat भी उपलब्ध होते हैं। Audio-only meeting कम bandwidth में चल सकती है, जबकि video conference चेहरे के संकेत, demonstration और visual material साझा करने में सहायक हो सकती है।
 
-कौन-सा format उपयुक्त है, यह meeting के उद्देश्य पर निर्भर करता है। Routine coordination के लिए audio call पर्याप्त हो सकती है; teaching demonstration या sign-language interpretation के लिए video अधिक उपयोगी हो सकती है। फिर भी video अपने-आप accessibility सुनिश्चित नहीं करती—captions, interpreter visibility, clear audio और accessible shared documents की जरूरत हो सकती है।
+कौन-सा format उपयुक्त है, यह meeting के उद्देश्य पर निर्भर करता है। Routine coordination के लिए audio call पर्याप्त हो सकती है; teaching demonstration या sign-language interpretation के लिए video अधिक उपयोगी हो सकती है। फिर भी video अपने-आप accessibility सुनिश्चित नहीं करती: captions, interpreter visibility, clear audio और accessible shared documents की जरूरत हो सकती है।
 
 Meeting से पहले agenda और आवश्यक documents साझा करें। बोलने के लिए एक समय में एक व्यक्ति को अवसर दें, मुख्य निर्णयों का सार लिखें और अंत में अगली कार्रवाई स्पष्ट करें। इससे remote collaboration अधिक व्यवस्थित बनता है।
 

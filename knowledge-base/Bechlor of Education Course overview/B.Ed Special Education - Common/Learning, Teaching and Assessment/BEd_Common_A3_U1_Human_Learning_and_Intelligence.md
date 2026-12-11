@@ -35,25 +35,25 @@ source_site: "specialeducationnotes.co.in"
 
 # Unit 1: Human Learning and Intelligence
 
-**1.1**  **Human learning: meaning, definition and concept formation**
+**1.1** **Human learning: meaning, definition and concept formation**
 
-**1.2**  **Learning theories:**
+**1.2** **Learning theories:**
 
-**\-**  **Behaviourism: e.g. Pavlov, Thorndike, Skinner**
+**\-** **Behaviourism: e.g. Pavlov, Thorndike, Skinner**
 
-**\-**  **Cognitivism: e.g. Piaget, Bruner**
+**\-** **Cognitivism: e.g. Piaget, Bruner**
 
-**\-**  **Social Constructivism: e.g. Vygotsky, Bandura**
+**\-** **Social Constructivism: e.g. Vygotsky, Bandura**
 
-**1.3**  **Intelligence:**
+**1.3** **Intelligence:**
 
-**\-**  **Concept and definition**
+**\-** **Concept and definition**
 
-**\-**  **Theories: e.g. Two-factor, Multifactor, Triarchic Theory (Robert Steinberg)**
+**\-** **Theories: e.g. Two-factor, Multifactor, Triarchic Theory (Robert Steinberg)**
 
-**1.4**  **Creativity: Concept, Definition and Characteristics**
+**1.4** **Creativity: Concept, Definition and Characteristics**
 
-**1.5**  **Implications for Classroom teaching and learning in special and inclusive class room settings**
+**1.5** **Implications for Classroom teaching and learning in special and inclusive class room settings**
 
 **1.1 Human learning: Meaning, definition and concept formation**
 
@@ -63,7 +63,7 @@ The ability to learn is one of the most outstanding human characteristics. Learn
 
 Gates- Learning is the modification of behaviour through experiences.
 
-Crow and Crow- Learning is the acquisition of habits, knowledge and attitudes. It involves new ways of doing things, and it operates in an individual s attempts to overcome obstacles or to adjust to new situations. It represents progressive change in behaviour. It enable to satisfy interests or to attain goals .
+Crow and Crow- Learning is the acquisition of habits, knowledge and attitudes. It involves new ways of doing things, and it operates in an individual s attempts to overcome obstacles or to adjust to new situations. It represents progressive change in behaviour. It enable to satisfy interests or to attain goals.
 
 **Nature and Characteristics of Learning**
 
@@ -99,58 +99,58 @@ Crow and Crow- Learning is the acquisition of habits, knowledge and attitudes. I
 
       Leaning is a very comprehensive process possessing a quite wide scope.
 
-|  |  |
+| | |
 | --- | --- |
-|  |  |
-|  |  |
+| | |
+| | |
 
 **Factors Influencing Learning**
 
 **A. Learner related factors**
 
-1.     Learner s physical and mental health.
+1. Learner s physical and mental health.
 
-2.     The basic potential of the learner
+2. The basic potential of the learner
 
-3.     The level of aspiration and achievement motivation
+3. The level of aspiration and achievement motivation
 
-4.     Goals of life
+4. Goals of life
 
-5.     Readiness and will power
+5. Readiness and will power
 
 **B. Teacher related factors**
 
-1.     Mastery over the subject matter
+1. Mastery over the subject matter
 
-2.     Art and skills of teaching
+2. Art and skills of teaching
 
-3.     Personality traits and behaviour of the teacher
+3. Personality traits and behaviour of the teacher
 
-4.     Level of adjustment and mental health of the teacher
+4. Level of adjustment and mental health of the teacher
 
-5.     Type of discipline and interaction maintained by the teacher
+5. Type of discipline and interaction maintained by the teacher
 
 **C. Contents Related Factors**
 
-1.     Nature of the contents of learning experience
+1. Nature of the contents of learning experience
 
-2.     Selection of the contents or learning experiences
+2. Selection of the contents or learning experiences
 
-3.     Organization of the contents or learning experiences
+3. Organization of the contents or learning experiences
 
 **D. Process Related Factors**
 
-1.     Methodology of providing learning experiences
+1. Methodology of providing learning experiences
 
 Such as- Linking of new learning with the past, Correlating the learning in one areas to the other, utilization of maximum number of senses, provision of revision and practice work, provision of proper feed back and reinforcement, psychological methods and techniques.
 
-2.     Teaching Learning Environment and Resources
+2. Teaching Learning Environment and Resources
 
 Such as - The Socio- emotional climate, Availability of appropriate learning material and facilities, proper conductive environment and learning situations.
 
 **Concept formation**
 
-Concept are like mental representations that, in their simplest form, can be expressed by a single word, such as plant of animal, alive or dead, table or chair, apple or oranges (e.g. Carey 2000). Concept may also represent a set of ideas that can be described by a few words. Through the use of language individual concepts can be connected to build more complex representational structures. Like for example babies crawl or birds fly . At other times two concepts can be: density . Which is the matter per volume . i.e. a concept that stands in itself but is a product of two other concepts. Through the use of language, we can thus create new concepts that can stand by themselves. More complex concept can describe a whole idea, like for example the theory of natural selection . Similarly, though the use of math, we can build somewhat more abstract theories that in the end up representing one idea, like for example big bang model of the universe . In the words, within a particular representational structure. Concepts help us make deductions and explain even more complex ideas. Concept can thus act like building blocks of more complex or even abstract representations.
+Concept are like mental representations that, in their simplest form, can be expressed by a single word, such as plant of animal, alive or dead, table or chair, apple or oranges (e.g. Carey 2000). Concept may also represent a set of ideas that can be described by a few words. Through the use of language individual concepts can be connected to build more complex representational structures. Like for example babies crawl or birds fly. At other times two concepts can be: density. Which is the matter per volume. i.e. a concept that stands in itself but is a product of two other concepts. Through the use of language, we can thus create new concepts that can stand by themselves. More complex concept can describe a whole idea, like for example the theory of natural selection. Similarly, though the use of math, we can build somewhat more abstract theories that in the end up representing one idea, like for example big bang model of the universe. In the words, within a particular representational structure. Concepts help us make deductions and explain even more complex ideas. Concept can thus act like building blocks of more complex or even abstract representations.
 
 **1.2 Learning theories: - Behaviourism: Pavlov, Thorndike, Skinner - Cognitivism: Piaget, Bruner - Social Constructism: Vygotsky, Bandura**
 
@@ -225,7 +225,7 @@ If the conditioned stimulus and unconditioned stimulus are no longer associated,
 
 Stimulus Generalization is the tendency for the conditioned stimulus to evoke similar responses after the response has been conditioned. For example, if a dog has been conditioned to salivate at the sound of a bell, the animal may also exhibit the same response to stimuli that are similar to the conditioned stimulus. In John B. Watson's famous Little Albert Experiment, for example, a small child was conditioned to fear a white rat. The child demonstrated stimulus generalization by also exhibiting fear in response to other fuzzy white objects including stuffed toys and Watson own hair.
 
-### 5.  Stimulus Discrimination
+### 5. Stimulus Discrimination
 
 Discrimination is the ability to differentiate between a conditioned stimulus and other stimuli that have not been paired with an unconditioned stimulus. For example, if a bell tone were the conditioned stimulus, discrimination would involve being able to tell the difference between the bell tone and other similar sounds. Because the subject is able to distinguish between these stimuli, he or she will only respond when the conditioned stimulus is presented.
 
@@ -233,9 +233,9 @@ Discrimination is the ability to differentiate between a conditioned stimulus an
 
 Edward Thorndike (1874 - 1949) is famous in psychology for his work on learning theory that lead to the development of operant conditioning within behaviorism.
 
-Whereas classical conditioning depends on developing associations between events, operant conditioning involves learning from the consequences of our behavior.  Skinner wasn t the first psychologist to study learning by consequences.  Indeed, Skinner's theory of operant conditioning is built on the ideas of Edward Thorndike.
+Whereas classical conditioning depends on developing associations between events, operant conditioning involves learning from the consequences of our behavior. Skinner wasn t the first psychologist to study learning by consequences. Indeed, Skinner's theory of operant conditioning is built on the ideas of Edward Thorndike.
 
-He placed a cat in the puzzle box, which was encourage to escape to reach a scrap of fish placed outside.  Thorndike would put a cat into the box and time how long it took to escape.  The cats experimented with different ways to escape the puzzle box and reach the fish. Eventually they would stumble upon the lever which opened the cage.  When it had escaped it was put in again, and once more the time it took to escape was noted.  In successive trials the cats would learn that pressing the lever would have favorable consequences and they would adopt this behavior, becoming increasingly quick at pressing the lever.
+He placed a cat in the puzzle box, which was encourage to escape to reach a scrap of fish placed outside. Thorndike would put a cat into the box and time how long it took to escape. The cats experimented with different ways to escape the puzzle box and reach the fish. Eventually they would stumble upon the lever which opened the cage. When it had escaped it was put in again, and once more the time it took to escape was noted. In successive trials the cats would learn that pressing the lever would have favorable consequences and they would adopt this behavior, becoming increasingly quick at pressing the lever.
 
 Edward Thorndike put forward a Law of effect which stated that any behavior that is followed by pleasant consequences is likely to be repeated, and any behavior followed by unpleasant consequences is likely to be stopped.
 
@@ -245,11 +245,11 @@ Edward Thorndike put forward a Law of effect which stated that any behavior that
 
 [](https://www.boundless.com/psychology/textbooks/boundless-psychology-textbook/learning-7/operant-conditioning-47/basic-principles-of-operant-conditioning-thorndike-s-law-of-effect-196-12731/images/thorndike-s-puzzle-box/)
 
-      **Law of Readiness**:- First primary law of learning, according to him, is the Law of Readiness or the Law of Action Tendency , which means that learning takes place when an action tendency is aroused through preparatory adjustment, set or attitude. Readiness means a preparation of action. If one is not prepared to learn, learning cannot be automatically instilled in him, for example, unless the typist, in order to learn typing prepares himself to start, he would not make much progress in a lethargic & unprepared manner.
+      **Law of Readiness**:- First primary law of learning, according to him, is the Law of Readiness or the Law of Action Tendency, which means that learning takes place when an action tendency is aroused through preparatory adjustment, set or attitude. Readiness means a preparation of action. If one is not prepared to learn, learning cannot be automatically instilled in him, for example, unless the typist, in order to learn typing prepares himself to start, he would not make much progress in a lethargic & unprepared manner.
 
-      **Law of Exercise**:- The second law of learning is the Law of Exercise , which means that drill or practice helps in increasing efficiency and durability of learning and according to Throndike s S-R Bond Theory, the connections are strengthened with trail or practice and the connections are weakened when trial or practice is discontinued. The law of exercise , therefore, is also understood as the law of use and disuse in which case connections or bonds made in the brain cortex are weakened or loosened. Many examples of this case are found in case of human learning. Learning to drive a motor-car, typewriting, singing or memorizing a poem or a mathematical table, and music etc. need exercise and repetition of various movements and actions many times.
+      **Law of Exercise**:- The second law of learning is the Law of Exercise, which means that drill or practice helps in increasing efficiency and durability of learning and according to Throndike s S-R Bond Theory, the connections are strengthened with trail or practice and the connections are weakened when trial or practice is discontinued. The law of exercise, therefore, is also understood as the law of use and disuse in which case connections or bonds made in the brain cortex are weakened or loosened. Many examples of this case are found in case of human learning. Learning to drive a motor-car, typewriting, singing or memorizing a poem or a mathematical table, and music etc. need exercise and repetition of various movements and actions many times.
 
-      **Law of Effect**:- The third law is the Law of Effect , according to which the trial or steps leading to satisfaction stamps in the bond or connection. Satisfying states lead to consolidation and strengthening of the connection, whereas dis-satisfaction, annoyance or pain lead to the weakening or stamping out of the connection. In fact, the law of effect signifies that if the response satisfy the subject, they are learnt and selected, while those which are not satisfying are eliminated. Teaching, therefore, must be pleasing. The educator must obey the tastes and interests of his pupils. In other words, greater the satisfaction stronger will be the motive to learn. Thus, intensity is an important condition of law of effect .
+      **Law of Effect**:- The third law is the Law of Effect, according to which the trial or steps leading to satisfaction stamps in the bond or connection. Satisfying states lead to consolidation and strengthening of the connection, whereas dis-satisfaction, annoyance or pain lead to the weakening or stamping out of the connection. In fact, the law of effect signifies that if the response satisfy the subject, they are learnt and selected, while those which are not satisfying are eliminated. Teaching, therefore, must be pleasing. The educator must obey the tastes and interests of his pupils. In other words, greater the satisfaction stronger will be the motive to learn. Thus, intensity is an important condition of law of effect.
 
 Besides these three basic laws, Throndike also refer to five subordinate laws which further help to explain the learning process. These are-
 
@@ -261,7 +261,7 @@ Besides these three basic laws, Throndike also refer to five subordinate laws wh
 
       **Law of Response by Analogy**\- According to this law, the individual makes use of old experiences or acquisitions while learning a new situation. There is a tendency to utilise common elements in the new situation as existed in a similar past situation. The learning of driving a car, for instance, is facilitated by the earlier acquired skill of driving a motor cycle or even riding a bicycle because the perspective or maintaining a balance and controlling the handle helps in stearing the car.
 
-      **The Law of Associative Shifting**\- According to this law we may get an response, of which a learner is capable, associated with any other situation to which he is sensitive. Thorndike illustrated this by the act of teaching a cat to stand up at a command. A fish was dangled before the cat while he said stand up . After a number trails by presenting the fish after uttering the command stand up , he later ousted the fish and the over all command of stand up was found sufficient to evoke the response in the cat by standing up or her hind legs.
+      **The Law of Associative Shifting**\- According to this law we may get an response, of which a learner is capable, associated with any other situation to which he is sensitive. Thorndike illustrated this by the act of teaching a cat to stand up at a command. A fish was dangled before the cat while he said stand up. After a number trails by presenting the fish after uttering the command stand up, he later ousted the fish and the over all command of stand up was found sufficient to evoke the response in the cat by standing up or her hind legs.
 
 **Principles of Thorndike s learning**
 
@@ -351,7 +351,7 @@ Satiation - is the opposite of deprivation -refers to having too much
 
 Much of the recent psychological thinking and experimentation in education includes some facets of the cognitive theory. This is true in basic as well as more advanced training programs. Unlike behaviorism, the cognitive theory focuses on what is going on inside the student's mind. Learning is not just a change in behavior; it is a change in the way a student thinks, understands, or feels.
 
-The term cognition is derived from the Latin word cognoscere which means to know or to recognize or to conceptualize . It refers to the mental processes an organism learns, remembers, understands, perceives, solves problems and thinks about a body of information.
+The term cognition is derived from the Latin word cognoscere which means to know or to recognize or to conceptualize. It refers to the mental processes an organism learns, remembers, understands, perceives, solves problems and thinks about a body of information.
 
 **Piaget's Theory**
 
@@ -369,9 +369,9 @@ Piaget's (1936) theory of cognitive development is about how a child constructs 
 
       **Equilibration:** The process by which people balance assimilation and accommodation to create stable understanding. Equilibrium occurs when a child's schemas can deal with most new information through assimilation. However, an unpleasant state of disequilibrium occurs when new information cannot be fitted into existing schemas (assimilation).
 
-**Stages of  Development:**
+**Stages of Development:**
 
-**1.**    **Sensorimotor stage (Infancy),** **from birth to age 2**
+**1.** **Sensorimotor stage (Infancy),** **from birth to age 2**
 
 Understands world through senses and actions
 
@@ -379,7 +379,7 @@ The main achievement during this stage is [object permanence](http://www.simplyp
 
 It requires the ability to form a mental representation (i.e. a schema) of the object.
 
-**2.**    **Pre-operational stage (Toddler and early childhood),** **from age 2 to about age 7**
+**2.** **Pre-operational stage (Toddler and early childhood),** **from age 2 to about age 7**
 
 Understands world through language and mental images
 
@@ -387,7 +387,7 @@ During this stage, young children are able to think about things symbolically. T
 
 Thinking is still egocentric, and the infant has difficulty taking the viewpoint of others.
 
-**3.**    **Concrete operational stage(Elementary and early adolescence),** **from 7-11**
+**3.** **Concrete operational stage(Elementary and early adolescence),** **from 7-11**
 
 Understands world through logical thinking and categories
 
@@ -397,7 +397,7 @@ This means the child can work things out internally in their head (rather than p
 
 Children can conserve number (age 6), mass (age 7), and weight (age 9). Conservation is the understanding that something stays the same in quantity even though its appearance changes
 
-**4.**    **Formal operational stage (Adolescence and adulthood).**
+**4.** **Formal operational stage (Adolescence and adulthood).**
 
 Understands world through hypothetical thinking and scientific reasoning
 
@@ -437,11 +437,11 @@ Although Piaget's theory remains highly influential, some **weaknesses** are now
 
 Jerome Bruner identified three stages of cognitive representation.
 
-1.     Enactive, which is the representation of knowledge through actions.
+1. Enactive, which is the representation of knowledge through actions.
 
-2.     Iconic, which is the visual summarization of images.
+2. Iconic, which is the visual summarization of images.
 
-3.     Symbolic representation, which is the use of words and other symbols to describe experiences.
+3. Symbolic representation, which is the use of words and other symbols to describe experiences.
 
 **The enactive stage** appears first. This stage involves the encoding and storage of information. There is a direct manipulation of objects without any internal representation of the objects.
 
@@ -523,7 +523,7 @@ People learn through observing others behavior, attitudes, and outcomes of those
 
 ### Reciprocal Determinism
 
-Bandura believed in reciprocal determinism , that is, the world and a person s behavior cause each other, while behaviorism essentially states that one s environment causes one s behavior\[2\], Bandura, who was studying adolescent aggression, found this too simplistic, and so in addition he suggested that behavior causes environment as well\[3\]. Later, Bandura soon considered personality as an interaction between three components: the environment, behavior, and one s psychological processes (one s ability to entertain images in minds and language).
+Bandura believed in reciprocal determinism, that is, the world and a person s behavior cause each other, while behaviorism essentially states that one s environment causes one s behavior\[2\], Bandura, who was studying adolescent aggression, found this too simplistic, and so in addition he suggested that behavior causes environment as well\[3\]. Later, Bandura soon considered personality as an interaction between three components: the environment, behavior, and one s psychological processes (one s ability to entertain images in minds and language).
 
 Social learning theory has sometimes been called a bridge between behaviorist and cognitive learning theories because it encompasses attention, memory, and motivation.
 
@@ -533,9 +533,9 @@ Vygotsky as well as Bandura suggested that learning is a socially interactive pr
 
       Online activities and projects can encourage the cooperation of student seven when not in the classroom.
 
-##       Teachers can use videos and interactive worksheets to engage their students and assist them through scaffolding.
+## Teachers can use videos and interactive worksheets to engage their students and assist them through scaffolding.
 
-##       Commercials on TV makes a big impact on young people. There are some advertisements which suggest drinking a certain beverage or using a particular make up or shampoo. So, depending how motivated or attentive that person is may model that behaviour and buy the product.
+## Commercials on TV makes a big impact on young people. There are some advertisements which suggest drinking a certain beverage or using a particular make up or shampoo. So, depending how motivated or attentive that person is may model that behaviour and buy the product.
 
 ## In conclusion, both theorists suggest that social contacts are essential for children. Thus, care givers are important to produce good behaviour in children and students and it s their duty to encourage them in good language and thinking skill development.
 
@@ -552,7 +552,7 @@ Vygotsky as well as Bandura suggested that learning is a socially interactive pr
 | Key Strategies | Repetition, reinforcement, punishment | Use of analogies, mnemonics, scaffolding | Group work, discussions, peer learning, real-life activities |
 | Knowledge is... | Transmitted from teacher to student | Acquired and stored in memory | Constructed through social experiences |
 | View of Errors | Errors = incorrect response to fix | Errors = gaps in processing to correct | Errors = part of learning process through negotiation |
-| Key Theorists | B.F. Skinner, Pavlov, Watson | Jean Piaget (later), Robert Gagn , Jerome Bruner | Lev Vygotsky, Jerome Bruner, Albert Bandura (partially) |
+| Key Theorists | B.F. Skinner, Pavlov, Watson | Jean Piaget (later), Robert Gagn, Jerome Bruner | Lev Vygotsky, Jerome Bruner, Albert Bandura (partially) |
 
 **1.3 Intelligence: - Concept and definition - Theories: Two-factor, Multifactor, Triarchic Theory (Robert Steinberg)**
 
@@ -582,15 +582,15 @@ The Child s Influence:
 
       Interaction Gender
 
-1.     Boys and girls tend to be equivalent in most aspects of intelligence
+1. Boys and girls tend to be equivalent in most aspects of intelligence
 
       The average IQ scores of boys and girls is virtually identical
 
       The extremes (both low and high ends) are over- represented by boys
 
-2.     Girls as a group: Tend to be stronger in verbal fluency, in writing, in perceptual speed (starting as early as the toddler years)
+2. Girls as a group: Tend to be stronger in verbal fluency, in writing, in perceptual speed (starting as early as the toddler years)
 
-3.     Boys as a group: Tend to be stronger in visual-spatial processing, in science, and in mathematical problem solving (starting as early as age 3)
+3. Boys as a group: Tend to be stronger in visual-spatial processing, in science, and in mathematical problem solving (starting as early as age 3)
 
 **The Immediate Environment s Influence**
 
@@ -598,11 +598,11 @@ The Child s Influence:
 
       School Environment
 
-1.     Attending school makes children smarter
+1. Attending school makes children smarter
 
       Children from families of low SES and those from families of high SES make comparable gains in school achievement during the school year
 
-2.     What about during summer break?
+2. What about during summer break?
 
       During the academic year -- schools provide children of all backgrounds with the same stimulating intellectual environment.
 
@@ -620,11 +620,11 @@ There are different theories about intelligence, none of which agreee with each 
 
 **Spearman s two-factor theory:**
 
-It was developed in 1904 by an English Psychologist, Charles Spearman, who proposed that intellectual abilites were comprised of two factors : one general ability or common ability known as G factor and the other a group of specific abilities known as S factor. G factor is universal inborn ability. Greater G in an individual leads to greater success in life. S factor is acquired from the environment. It varies from activity to activity in the same individual.
+It was developed in 1904 by an English Psychologist, Charles Spearman, who proposed that intellectual abilites were comprised of two factors: one general ability or common ability known as G factor and the other a group of specific abilities known as S factor. G factor is universal inborn ability. Greater G in an individual leads to greater success in life. S factor is acquired from the environment. It varies from activity to activity in the same individual.
 
-**Thorndike s multifactor theory** :
+**Thorndike s multifactor theory**:
 
-Thorndike believed that there was nothing like General Ability. Each mental activity requires an aggregate of different set of abilities. He distinguished the following four attributes of intelligence :
+Thorndike believed that there was nothing like General Ability. Each mental activity requires an aggregate of different set of abilities. He distinguished the following four attributes of intelligence:
 
       Level refers to the level of difficulty of a task that can be solved.
 
@@ -674,7 +674,7 @@ They do well outside the classroom walls with good social skills and common sens
 
 **Theory of emotional intelligence (Goleman)**
 
-According to Goleman (1995), Emotional Intelligence consists of abilities such as being able to motivate oneself and persist in the face of frustrations; to control impulse and delay gratification; to regulate one s moods and keep distress from swamping the ability to think : to empathize, and to hope . The main areas are : knowing one s emotions, managing emotions, motivating oneself, recognizing emotions in others, and handling relationships.
+According to Goleman (1995), Emotional Intelligence consists of abilities such as being able to motivate oneself and persist in the face of frustrations; to control impulse and delay gratification; to regulate one s moods and keep distress from swamping the ability to think: to empathize, and to hope. The main areas are: knowing one s emotions, managing emotions, motivating oneself, recognizing emotions in others, and handling relationships.
 
 **Multiple Intelligences (Howard Gardner)**
 
@@ -714,7 +714,7 @@ Gardner thinks there are nine types of intelligence. He believes each of us have
 
 #### Existential intelligence: Those with existential intelligence have a knack for tackling the big questions of life.
 
-####         What is life? Where does it come from? Who am I? What should I do with my life? If you possess existential intelligence, you have a philosophical mind and have no trouble grappling with abstract concept and theory.
+#### What is life? Where does it come from? Who am I? What should I do with my life? If you possess existential intelligence, you have a philosophical mind and have no trouble grappling with abstract concept and theory.
 
 **1.4 Creativity: Concept, Definition and Characteristics**
 
@@ -722,77 +722,77 @@ The almighty God, the creator of the universe, is the supreme-mind who possesses
 
 Therefore every one of us ought to possess creative abilities and has these abilities. Every one of us is a unique creation, but does not possess the same creative ability as his peers. Some of us are endowed with high creative talents and contribute to advancement in the fields of art, literature, science, business, teaching and other spheres of human activity.
 
-**Drevdahl(1956)** Creativity is the capacity of a person to produce compositions, products or ideas which are essentially new or novel and previously unknown to the producer .
+**Drevdahl(1956)** Creativity is the capacity of a person to produce compositions, products or ideas which are essentially new or novel and previously unknown to the producer.
 
-**Spearman(1931)** Creativity is the power of the human mind to create new contents by transforming relations and thereby generating new correlates .
+**Spearman(1931)** Creativity is the power of the human mind to create new contents by transforming relations and thereby generating new correlates.
 
 **Nature and characteristics of creativity**
 
-—  Creativity is universal
+- Creativity is universal
 
-—  Creativity is innate as well as acquired
+- Creativity is innate as well as acquired
 
-—  Creativity produces something new or novel
+- Creativity produces something new or novel
 
-—  Creativity is adventurous and open thinking
+- Creativity is adventurous and open thinking
 
-—  Creativity is a means as well as end in itself
+- Creativity is a means as well as end in itself
 
-—  Creativity carries ego involvement
+- Creativity carries ego involvement
 
-—  Creativity has a wide scope
+- Creativity has a wide scope
 
-—  Creativity and intelligence do not necessarily go hand in hand
+- Creativity and intelligence do not necessarily go hand in hand
 
-—  Creativity rests more on divergent thinking than on convergent thinking
+- Creativity rests more on divergent thinking than on convergent thinking
 
-—  Creativity cannot be separated from intelligence
+- Creativity cannot be separated from intelligence
 
-—  Creativity and school achievement are not correlated
+- Creativity and school achievement are not correlated
 
-—  Sociability and creativity are negatively correlated
+- Sociability and creativity are negatively correlated
 
-—  Creativity and anxiety often go together
+- Creativity and anxiety often go together
 
 **Factors of creativity**
 
-—  Keen observation
+- Keen observation
 
-—  Creative perception
+- Creative perception
 
-—  Curiosity and sensitivity to problem
+- Curiosity and sensitivity to problem
 
-—  Capacity for divergent thinking
+- Capacity for divergent thinking
 
-—  Capacity to evaluate and judge
+- Capacity to evaluate and judge
 
-—  Personality traits
+- Personality traits
 
 **The Creative Person**
 
 Cattell (1968), Torrance (1962), MacKinnon (1962) and Foster (1971) have brought out the following behaviour characteristic or personality traits of a potentially creative individual:
 
-—  Originality of ideas and expression.
+- Originality of ideas and expression.
 
-—  Adaptability and a sense of adventure.
+- Adaptability and a sense of adventure.
 
-—  Good memory and general knowledge.
+- Good memory and general knowledge.
 
-—  A high degree of awareness, enthusiasm and concentration.
+- A high degree of awareness, enthusiasm and concentration.
 
-—  An investigative and curious nature.
+- An investigative and curious nature.
 
-—  Lack of tolerance for boredom, ambiguity and discomfort.
+- Lack of tolerance for boredom, ambiguity and discomfort.
 
-—  The ability to take independent decisions.
+- The ability to take independent decisions.
 
-—  An Ambitious nature and interest in vague, even silly ideas.
+- An Ambitious nature and interest in vague, even silly ideas.
 
-—  An open mind with preference for complexity, asymmetry and incompleteness.
+- An open mind with preference for complexity, asymmetry and incompleteness.
 
-—  A high degree of sensitivity towards problems.
+- A high degree of sensitivity towards problems.
 
-—  Fluency of expression.
+- Fluency of expression.
 
 **The creative process:** In the first stage **preparation** the conscious work on the problem is initiated and continued as long as possible. Initially, the problem is defined or analysed and the stage is set for its solution
 
@@ -808,9 +808,9 @@ How creative one is, can thus be determined through one s output in the form of 
 
 A creative product must also fulfill the following conditions
 
-—  It must be aesthetically pleasing and give joy and satisfaction to the producer as well as the user
+- It must be aesthetically pleasing and give joy and satisfaction to the producer as well as the user
 
-—  It should provide new perspectives in some areas of human experience and create new conditions or human existence
+- It should provide new perspectives in some areas of human experience and create new conditions or human existence
 
 **The creative place:** A focus on _place_ considers the circumstances in which creativity flourishes, such as degrees of autonomy, access to resources and the nature of gatekeepers.
 
@@ -824,12 +824,12 @@ Learning theories provide a crucial framework for understanding how individuals 
 
 **Implications for Special and Inclusive Classrooms:**
 
-*   **Structured and Predictable Environments:** Clear routines, explicit expectations, and consistent consequences are highly beneficial for students who thrive on predictability, such as those with autism spectrum disorder or ADHD.
-*   **Positive Reinforcement:** This is a cornerstone. Teachers use praise, tokens, preferred activities, or tangible rewards to increase desired behaviors (e.g., completing tasks, staying on task, social interactions). This is particularly effective for skill acquisition and behavior management.
-*   **Task Analysis and Chaining:** Complex skills are broken down into smaller, manageable steps. Each step is taught and reinforced individually, then linked together. This is invaluable for students with developmental delays or learning disabilities who may struggle with multi-step tasks.
-*   **Prompting and Fading:** Teachers use prompts (verbal, gestural, physical) to guide students to the correct response, gradually fading them as the student becomes more independent. This supports skill development across various learning needs.
-*   **Data Collection:** Behaviorism emphasizes measurable outcomes. Teachers can track progress on specific behaviors and adjust interventions based on data, ensuring interventions are effective for individual students.
-*   **Applied Behavior Analysis (ABA):** This is a direct application of behavioral principles, widely used in special education, particularly for students with autism, to teach a wide range of skills and reduce challenging behaviors.
+* **Structured and Predictable Environments:** Clear routines, explicit expectations, and consistent consequences are highly beneficial for students who thrive on predictability, such as those with autism spectrum disorder or ADHD.
+* **Positive Reinforcement:** This is a cornerstone. Teachers use praise, tokens, preferred activities, or tangible rewards to increase desired behaviors (e.g., completing tasks, staying on task, social interactions). This is particularly effective for skill acquisition and behavior management.
+* **Task Analysis and Chaining:** Complex skills are broken down into smaller, manageable steps. Each step is taught and reinforced individually, then linked together. This is invaluable for students with developmental delays or learning disabilities who may struggle with multi-step tasks.
+* **Prompting and Fading:** Teachers use prompts (verbal, gestural, physical) to guide students to the correct response, gradually fading them as the student becomes more independent. This supports skill development across various learning needs.
+* **Data Collection:** Behaviorism emphasizes measurable outcomes. Teachers can track progress on specific behaviors and adjust interventions based on data, ensuring interventions are effective for individual students.
+* **Applied Behavior Analysis (ABA):** This is a direct application of behavioral principles, widely used in special education, particularly for students with autism, to teach a wide range of skills and reduce challenging behaviors.
 
 **Considerations:** While effective for skill acquisition and behavior management, an over-reliance on external rewards may not foster intrinsic motivation or deeper understanding.
 
@@ -839,13 +839,13 @@ Learning theories provide a crucial framework for understanding how individuals 
 
 **Implications for Special and Inclusive Classrooms:**
 
-*   **Scaffolding:** Teachers provide temporary support to help students learn new concepts, gradually withdrawing that support as the student gains mastery. This is essential for students with diverse learning needs, allowing them to access more complex material.
-*   **Metacognition (Thinking about Thinking):** Teaching students to be aware of their own learning processes, how they learn best, and strategies for problem-solving is crucial. This empowers students to become self-regulated learners, especially beneficial for those with learning disabilities who may struggle with executive functions
-*   **Memory Strategies:** Explicitly teaching memory techniques (e.g., mnemonics, chunking, visual aids, repetition) can support students with memory deficits.
-*   **Schema Activation:** Connecting new information to students' prior knowledge helps them integrate new concepts more effectively. Teachers can use pre-assessments, KWL charts, or discussions to activate existing schemas.
-*   **Problem-Solving Skills:** Emphasizing strategies for problem-solving rather than just rote memorization. This involves teaching students how to analyze problems, brainstorm solutions, and evaluate outcomes.
-*   **Differentiated Instruction:** Recognizing that students process information differently, teachers design lessons that cater to various learning styles and preferences. This is a core tenet of inclusive education.
-*   **Clear and Organized Information:** Presenting information in a structured, logical, and accessible way (e.g., visual organizers, graphic aids) benefits all learners, especially those with cognitive processing challenges.
+* **Scaffolding:** Teachers provide temporary support to help students learn new concepts, gradually withdrawing that support as the student gains mastery. This is essential for students with diverse learning needs, allowing them to access more complex material.
+* **Metacognition (Thinking about Thinking):** Teaching students to be aware of their own learning processes, how they learn best, and strategies for problem-solving is crucial. This empowers students to become self-regulated learners, especially beneficial for those with learning disabilities who may struggle with executive functions
+* **Memory Strategies:** Explicitly teaching memory techniques (e.g., mnemonics, chunking, visual aids, repetition) can support students with memory deficits.
+* **Schema Activation:** Connecting new information to students' prior knowledge helps them integrate new concepts more effectively. Teachers can use pre-assessments, KWL charts, or discussions to activate existing schemas.
+* **Problem-Solving Skills:** Emphasizing strategies for problem-solving rather than just rote memorization. This involves teaching students how to analyze problems, brainstorm solutions, and evaluate outcomes.
+* **Differentiated Instruction:** Recognizing that students process information differently, teachers design lessons that cater to various learning styles and preferences. This is a core tenet of inclusive education.
+* **Clear and Organized Information:** Presenting information in a structured, logical, and accessible way (e.g., visual organizers, graphic aids) benefits all learners, especially those with cognitive processing challenges.
 
 **Considerations:** Cognitive approaches can be more demanding on teacher planning and require a deeper understanding of individual student's cognitive profiles.
 
@@ -855,13 +855,13 @@ Learning theories provide a crucial framework for understanding how individuals 
 
 **Implications for Special and Inclusive Classrooms:**
 
-*   **Hands-on and Experiential Learning:** Providing opportunities for students to actively engage with content through experiments, projects, and real-world applications helps them build deeper understanding. This is highly engaging for diverse learners.
-*   **Collaborative Learning (e.g., Group Work, Peer Tutoring):** Students learn from each other by discussing ideas, solving problems together, and sharing perspectives. This is particularly valuable in inclusive settings as it promotes social interaction and allows for peer support.
-*   **Inquiry-Based Learning:** Encouraging students to ask questions, explore, and discover answers fosters critical thinking and active participation.
-*   **Student-Centered Approach:** Teachers act as facilitators, guiding students' learning rather than simply transmitting information. This empowers students to take ownership of their learning.
-*   **Flexible Grouping:** Forming various small groups based on interests, learning styles, or support needs allows for differentiated instruction within a collaborative framework
-*   **Emphasis on Understanding, Not Just Memorization:** Lessons focus on conceptual understanding and the ability to apply knowledge in different contexts.
-*   **Authentic Assessment:** Evaluating learning through projects, presentations, and real-world tasks that reflect students' constructed understanding, rather than solely relying on traditional tests.
+* **Hands-on and Experiential Learning:** Providing opportunities for students to actively engage with content through experiments, projects, and real-world applications helps them build deeper understanding. This is highly engaging for diverse learners.
+* **Collaborative Learning (e.g., Group Work, Peer Tutoring):** Students learn from each other by discussing ideas, solving problems together, and sharing perspectives. This is particularly valuable in inclusive settings as it promotes social interaction and allows for peer support.
+* **Inquiry-Based Learning:** Encouraging students to ask questions, explore, and discover answers fosters critical thinking and active participation.
+* **Student-Centered Approach:** Teachers act as facilitators, guiding students' learning rather than simply transmitting information. This empowers students to take ownership of their learning.
+* **Flexible Grouping:** Forming various small groups based on interests, learning styles, or support needs allows for differentiated instruction within a collaborative framework
+* **Emphasis on Understanding, Not Just Memorization:** Lessons focus on conceptual understanding and the ability to apply knowledge in different contexts.
+* **Authentic Assessment:** Evaluating learning through projects, presentations, and real-world tasks that reflect students' constructed understanding, rather than solely relying on traditional tests.
 
 **Considerations:** Constructivist approaches require careful planning to ensure all students, especially those with significant learning needs, receive adequate support and guidance in their knowledge construction.
 
@@ -871,11 +871,11 @@ Learning theories provide a crucial framework for understanding how individuals 
 
 **Implications for Special and Inclusive Classrooms:**
 
-*   **Modeling Desired Behaviors:** Teachers and peers serve as positive role models for academic, social, and behavioral skills. This is especially important for students who may struggle with social cues or appropriate classroom conduct.
-*   **Peer Observation and Imitation:** Encouraging students to observe and learn from their peers, especially those who demonstrate strong skills, can be very effective. This can be facilitated through peer tutoring or collaborative projects.
-*   **Self-Efficacy Building:** Providing opportunities for success, offering constructive feedback, and highlighting individual progress helps students develop confidence in their abilities, which is crucial for motivation and persistence, especially for students who have experienced academic struggles.
-*   **Vicarious Reinforcement:** Students are motivated to imitate behaviors they see being rewarded in others. Teachers can leverage this by publicly praising students who exhibit desired behaviors.
-*   **Social Skills Training:** Explicitly teaching and modeling social skills (e.g., turn-taking, conflict resolution, active listening) is vital in inclusive settings, where students with varying social competencies interact.
+* **Modeling Desired Behaviors:** Teachers and peers serve as positive role models for academic, social, and behavioral skills. This is especially important for students who may struggle with social cues or appropriate classroom conduct.
+* **Peer Observation and Imitation:** Encouraging students to observe and learn from their peers, especially those who demonstrate strong skills, can be very effective. This can be facilitated through peer tutoring or collaborative projects.
+* **Self-Efficacy Building:** Providing opportunities for success, offering constructive feedback, and highlighting individual progress helps students develop confidence in their abilities, which is crucial for motivation and persistence, especially for students who have experienced academic struggles.
+* **Vicarious Reinforcement:** Students are motivated to imitate behaviors they see being rewarded in others. Teachers can leverage this by publicly praising students who exhibit desired behaviors.
+* **Social Skills Training:** Explicitly teaching and modeling social skills (e.g., turn-taking, conflict resolution, active listening) is vital in inclusive settings, where students with varying social competencies interact.
 
 **Considerations:** While powerful, ensuring positive role models are consistently available and that all students have opportunities for successful imitation is important.
 
@@ -883,8 +883,8 @@ Learning theories provide a crucial framework for understanding how individuals 
 
 In special and inclusive classrooms, no single learning theory provides a complete solution. Effective educators draw upon elements from all these theories, adopting a **flexible and eclectic approach**. They understand that:
 
-*   Students with disabilities often benefit from structured, explicit instruction (behaviorism and cognitivism) for acquiring foundational skills.
-*   All students, including those with special needs, thrive in environments where they can actively construct knowledge, collaborate with peers, and feel a sense of agency (constructivism and social learning).
-*   Individualized Education Programs (IEPs) and Universal Design for Learning (UDL) principles are rooted in these theories, aiming to provide accessible and engaging learning experiences for every student.
+* Students with disabilities often benefit from structured, explicit instruction (behaviorism and cognitivism) for acquiring foundational skills.
+* All students, including those with special needs, thrive in environments where they can actively construct knowledge, collaborate with peers, and feel a sense of agency (constructivism and social learning).
+* Individualized Education Programs (IEPs) and Universal Design for Learning (UDL) principles are rooted in these theories, aiming to provide accessible and engaging learning experiences for every student.
 
 By consciously applying these learning theories, teachers can create dynamic, supportive, and effective learning environments that cater to the diverse needs of all students, fostering both academic success and social-emotional growth in special and inclusive settings.

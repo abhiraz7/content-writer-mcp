@@ -126,7 +126,7 @@ Confidential information को सुरक्षित रखें और eva
 
 ### प्रश्न: Evaluation challenges से निपटने के लिए क्या किया जा सकता है?
 
-**उत्तर:** स्पष्ट objectives और evaluation questions तय करें, data collection methods पहले से plan करें और learner को accessible तरीके से feedback देने का अवसर दें। Teachers को training, time और practical resources दें। Findings को blame के बजाय improvement plan से जोड़ें—जैसे captions की उपलब्धता बढ़ाना, lesson vocabulary पहले साझा करना या assessment instructions adapt करना।
+**उत्तर:** स्पष्ट objectives और evaluation questions तय करें, data collection methods पहले से plan करें और learner को accessible तरीके से feedback देने का अवसर दें। Teachers को training, time और practical resources दें। Findings को blame के बजाय improvement plan से जोड़ें: जैसे captions की उपलब्धता बढ़ाना, lesson vocabulary पहले साझा करना या assessment instructions adapt करना।
 
 Deaf education में auditory-verbal और bilingual-bicultural/sign-language approaches पर अलग perspectives हो सकते हैं। Evaluation में किसी एक philosophy को पहले से सही मानने के बजाय explicit goals, evidence, learner access, language outcomes और stakeholder experience को transparent तरीके से review करना चाहिए।
 

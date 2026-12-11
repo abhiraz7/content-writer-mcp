@@ -18,11 +18,11 @@ focus_keyword: "autism developmental conditions"
 
 **Question (10 marks): Discuss developmental conditions and uneven learning profiles that may be seen alongside autism.**
 
-**Answer —** Autistic learners की developmental profiles एक जैसी नहीं होतीं। कुछ learners पढ़ने या किसी खास विषय में बहुत अच्छे होते हैं, लेकिन comprehension, writing या daily skills में support चाहते हैं। दूसरी conditions भी autism के साथ मौजूद हो सकती हैं; हर term को ASD का दूसरा नाम नहीं मानना चाहिए।
+**Answer:** Autistic learners की developmental profiles एक जैसी नहीं होतीं। कुछ learners पढ़ने या किसी खास विषय में बहुत अच्छे होते हैं, लेकिन comprehension, writing या daily skills में support चाहते हैं। दूसरी conditions भी autism के साथ मौजूद हो सकती हैं; हर term को ASD का दूसरा नाम नहीं मानना चाहिए।
 
 ### Intellectual Disability (ID)
 
-**Intellectual Disability (ID)** एक developmental condition है जिसमें intellectual functioning और रोज़मर्रा के adaptive behaviour—conceptual, social और practical skills—दोनों में महत्वपूर्ण limitations होती हैं।
+**Intellectual Disability (ID)** एक developmental condition है जिसमें intellectual functioning और रोज़मर्रा के adaptive behaviour, conceptual, social और practical skills, दोनों में महत्वपूर्ण limitations होती हैं।
 
 ### Intellectual Disability (ID)
 
@@ -47,7 +47,7 @@ focus_keyword: "autism developmental conditions"
 
 ### Semantic-pragmatic communication needs
 
-**Semantics** शब्दों और वाक्यों के meaning से जुड़ा है। **Pragmatics** context के अनुसार भाषा का उपयोग करने से जुड़ा है—जैसे turn-taking, listener के अनुसार message बदलना और बातचीत शुरू/समाप्त करना।
+**Semantics** शब्दों और वाक्यों के meaning से जुड़ा है। **Pragmatics** context के अनुसार भाषा का उपयोग करने से जुड़ा है: जैसे turn-taking, listener के अनुसार message बदलना और बातचीत शुरू/समाप्त करना।
 
 - **Meaning:** Semantics शब्दों और वाक्यों के meaning से संबंधित है; pragmatics में context के अनुसार भाषा का उपयोग, turn-taking और listener के अनुसार message बदलना शामिल है।
 - **Terminology:** “Semantic-pragmatic disorder” ऐतिहासिक/वर्णनात्मक term है। Social (Pragmatic) Communication Disorder (SCD) एक अलग clinical term है; definitions को बिना संदर्भ interchangeable न मानें।
@@ -57,7 +57,7 @@ focus_keyword: "autism developmental conditions"
 
 **Non-Verbal Learning Disability (NVLD)** research literature में प्रयुक्त term है, जो कुछ uneven learning profiles का वर्णन करती है; इसके criteria एकसमान नहीं रहे हैं।
 
-- **Meaning:** Research literature में प्रयुक्त term, जो कुछ असमान learning profiles—जैसे visual-spatial, motor या contextual interpretation difficulties के साथ अपेक्षाकृत मजबूत verbal skills—का वर्णन करती है।
+- **Meaning:** Research literature में प्रयुक्त term, जो कुछ असमान learning profiles, जैसे visual-spatial, motor या contextual interpretation difficulties के साथ अपेक्षाकृत मजबूत verbal skills, का वर्णन करती है।
 - **Caution:** NVLD के criteria research में एकसमान नहीं रहे हैं; यह ASD का समानार्थी या स्वीकृत universal autism subtype नहीं है।
 - **Educational implication:** Label से पहले learner की actual visual-spatial, motor, academic और contextual needs की जाँच करें।
 
@@ -71,7 +71,7 @@ focus_keyword: "autism developmental conditions"
 
 **Question (6–8 marks): Differentiate among ID, learning disabilities, hyperlexia, semantic-pragmatic needs and NVLD.**
 
-**Answer —** इन terms के बीच मुख्य अंतर यह है कि वे अलग-अलग skills या developmental profiles का वर्णन करते हैं।
+**Answer:** इन terms के बीच मुख्य अंतर यह है कि वे अलग-अलग skills या developmental profiles का वर्णन करते हैं।
 
 | Term | Main focus | Educational response |
 |---|---|---|
@@ -85,7 +85,7 @@ focus_keyword: "autism developmental conditions"
 
 **Question (6–8 marks): Explain how a special educator can use developmental assessment findings to plan support.**
 
-**Answer —** Assessment का उद्देश्य केवल label लिखना नहीं है। Teacher को पता करना चाहिए कि learner किस skill में सफल है, कहाँ कठिनाई आती है, और कौन-सा support उसे अधिक स्वतंत्रता से सीखने देता है।
+**Answer:** Assessment का उद्देश्य केवल label लिखना नहीं है। Teacher को पता करना चाहिए कि learner किस skill में सफल है, कहाँ कठिनाई आती है, और कौन-सा support उसे अधिक स्वतंत्रता से सीखने देता है।
 
 ### Practical steps
 

@@ -14,7 +14,7 @@ focus_keyword: "low mid high tech assistive technology"
 
 # Assistive Technology Categories: Low-Tech, Mid-Tech and High-Tech Devices
 
-## प्रश्न: Low-tech, mid-tech और high-tech Assistive Technology में अंतर बताइए तथा प्रत्येक के उपयोग उदाहरण सहित समझाइए। (10 marks — Compare)
+## प्रश्न: Low-tech, mid-tech और high-tech Assistive Technology में अंतर बताइए तथा प्रत्येक के उपयोग उदाहरण सहित समझाइए। (10 marks: Compare)
 
 **Intro:** Assistive Technology (AT) को low-tech, mid-tech और high-tech categories में बाँटना tool की complexity, electronic functions और training/maintenance की जरूरत पर चर्चा करने का एक practical तरीका है। इन श्रेणियों की सीमा हर setting में एक जैसी नहीं होती। Category से ज्यादा महत्त्वपूर्ण यह है कि tool learner के functional goal को पूरा करता है या नहीं।
 
@@ -32,7 +32,7 @@ Low-tech tools प्रायः सस्ते, portable और बिना 
 
 ### Mid-Tech AT
 
-Mid-tech tools कोई विशिष्ट powered function देते हैं। Recorded-message button एक निश्चित request बोल सकता है; talking calculator calculation result पढ़ सकता है; electronic timer समय का संकेत देता है। ऐसे उपकरण एक स्पष्ट, सीमित काम के लिए उपयोगी हो सकते हैं। लेकिन recorded-message button नए वाक्य नहीं बना सकता और timer हर learner के लिए सहायक नहीं होता—audible alert sensory discomfort बढ़ा सकता है।
+Mid-tech tools कोई विशिष्ट powered function देते हैं। Recorded-message button एक निश्चित request बोल सकता है; talking calculator calculation result पढ़ सकता है; electronic timer समय का संकेत देता है। ऐसे उपकरण एक स्पष्ट, सीमित काम के लिए उपयोगी हो सकते हैं। लेकिन recorded-message button नए वाक्य नहीं बना सकता और timer हर learner के लिए सहायक नहीं होता: audible alert sensory discomfort बढ़ा सकता है।
 
 ### High-Tech AT
 

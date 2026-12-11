@@ -14,20 +14,20 @@ focus_keyword: "assistive technology vocational skills"
 
 # Use of Technology in Vocational and Work Skills
 
-## प्रश्न: Vocational training और employment में technology के उपयोग समझाइए। AT task completion, communication और workplace participation कैसे support करती है? (15 marks — Explain)
+## प्रश्न: Vocational training और employment में technology के उपयोग समझाइए। AT task completion, communication और workplace participation कैसे support करती है? (15 marks: Explain)
 
 **Intro:** Vocational learning में practical skill के साथ communication, scheduling, problem-solving, safety और quality standards समझना भी आवश्यक है। **Assistive Technology (AT)** job tasks तक access और काम पूरा करने की क्षमता बढ़ा सकती है। Tool का चयन learner की interests, functional goals, essential job tasks और work environment को देखकर करना चाहिए।
 
 ### Task Analysis and Work Instructions
 
-1. **Task analysis:** Job को observable steps में बाँटें—जैसे order पढ़ना, materials collect करना, item बनाना, package करना और final check करना। इससे पता चलता है कि किस specific step पर support चाहिए।
+1. **Task analysis:** Job को observable steps में बाँटें: जैसे order पढ़ना, materials collect करना, item बनाना, package करना और final check करना। इससे पता चलता है कि किस specific step पर support चाहिए।
 2. **Visual instructions:** Photo sequence, labelled shelf, digital checklist और sample product expected steps तथा quality स्पष्ट करते हैं।
 3. **Work systems:** Board या digital work order बता सकता है कि कौन-सा task करना है, कितना काम पूरा करना है और finished work कहाँ रखना है।
 4. **Clarification:** अगर material missing हो या instruction बदल जाए, तो help और priority clarification माँगने का रास्ता भी उपलब्ध हो।
 
 ### Scheduling and Organisation
 
-Digital calendar, shift schedule, reminders और checklist task start, break, deadline तथा transitions को manage करने में मदद कर सकते हैं। Tool learner की preference से चुनें; बहुत सारे alerts distract कर सकते हैं। Supervisor को भी schedule changes साफ तरीके से बताने चाहिए—outdated reminder का उपयोग worker की गलती नहीं।
+Digital calendar, shift schedule, reminders और checklist task start, break, deadline तथा transitions को manage करने में मदद कर सकते हैं। Tool learner की preference से चुनें; बहुत सारे alerts distract कर सकते हैं। Supervisor को भी schedule changes साफ तरीके से बताने चाहिए: outdated reminder का उपयोग worker की गलती नहीं।
 
 ### Communication and Accessible Equipment
 

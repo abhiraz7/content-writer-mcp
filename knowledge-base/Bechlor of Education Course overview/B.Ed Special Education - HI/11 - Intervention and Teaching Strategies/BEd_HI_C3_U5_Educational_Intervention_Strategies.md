@@ -59,7 +59,7 @@ Intervention का उद्देश्य learner को बदलना भ�
 
 ### प्रश्न: Contextualised और integrated intervention क्या है?
 
-**उत्तर:** **Contextualised intervention** में learning को बच्चे के प्राकृतिक environments—घर, preschool, school और community—से जोड़ा जाता है। उदाहरण के लिए, daily routines में communication और language practice की opportunities बनाना।
+**उत्तर:** **Contextualised intervention** में learning को बच्चे के प्राकृतिक environments, घर, preschool, school और community, से जोड़ा जाता है। उदाहरण के लिए, daily routines में communication और language practice की opportunities बनाना।
 
 **Integrated/collaborative intervention** में relevant professionals और educators अपनी roles तथा goals को coordinate करते हैं। इससे family को विरोधाभासी advice कम मिल सकती है और child के learning contexts में continuity बढ़ सकती है।
 
@@ -69,7 +69,7 @@ Early intervention की practices में predictable routines, accessible c
 
 ### प्रश्न: Early language access और literacy development में क्या संबंध है?
 
-**उत्तर:** Language vocabulary, grammar, concepts, storytelling, reading comprehension और written expression के विकास का महत्वपूर्ण आधार है। Deaf और hard-of-hearing children को ऐसी भाषा तक early, continuous access मिलना चाहिए जिसे वे प्रभावी रूप से समझ सकें—ISL, spoken language with appropriate access, या bilingual/bimodal approach, उनकी profile और family goals के अनुरूप।
+**उत्तर:** Language vocabulary, grammar, concepts, storytelling, reading comprehension और written expression के विकास का महत्वपूर्ण आधार है। Deaf और hard-of-hearing children को ऐसी भाषा तक early, continuous access मिलना चाहिए जिसे वे प्रभावी रूप से समझ सकें: ISL, spoken language with appropriate access, या bilingual/bimodal approach, उनकी profile और family goals के अनुरूप।
 
 Hearing technology auditory access दे सकती है, पर language learning के लिए meaningful interaction और instruction भी आवश्यक हैं। Accessible language की कमी को child की cognitive capacity की कमी न समझें।
 

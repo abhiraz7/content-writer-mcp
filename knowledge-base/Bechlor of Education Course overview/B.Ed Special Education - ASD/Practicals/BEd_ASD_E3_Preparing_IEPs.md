@@ -45,7 +45,7 @@ Learner की पहचान सुरक्षित रखने के ल�
 
 Long-term goal बताता है कि learner को व्यापक रूप से क्या हासिल करना है; short-term objective बताता है कि अगले instructional period में कौन-सा measurable step विकसित करना है। “Independence बढ़ाना” goal का broad idea हो सकता है, लेकिन objective को observable बनाना होगा।
 
-उदाहरण: “School bag pack करना” एक functional goal है। इसे छोटे objectives में बाँटा जा सकता है—visual checklist से आवश्यक items पहचानना, items bag में रखना, timetable से अगले दिन की किताब चुनना और task पूरा होने पर checklist mark करना। Baseline से तय करें कि किस step पर सहायता चाहिए। सभी learners के लिए एक जैसा accuracy criterion copy न करें।
+उदाहरण: “School bag pack करना” एक functional goal है। इसे छोटे objectives में बाँटा जा सकता है: visual checklist से आवश्यक items पहचानना, items bag में रखना, timetable से अगले दिन की किताब चुनना और task पूरा होने पर checklist mark करना। Baseline से तय करें कि किस step पर सहायता चाहिए। सभी learners के लिए एक जैसा accuracy criterion copy न करें।
 
 ## IEP को assessment से जोड़ना
 
@@ -93,9 +93,9 @@ Index में learner-stage, authorised assessment summary, baseline, IEP/IFSP
 
 ## Resources
 
-- [RCI B.Ed Special Education ASD curriculum 2024–25 — E3 practical section (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
-- [Directorate of Education, Government of NCT of Delhi — IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf) — Indian government example of IEP fields.
-- [NCERT: Including Children with Autism in Primary Classrooms — Teacher’s Handbook (PDF)](https://ncert.nic.in/pdf/publication/otherpublications/Including_Children_with_Autism_in_Primary_Classrooms.pdf).
-- [Individualized Education Programme or Plan (IEP) — Dr Sunanda S. Roy](https://www.youtube.com/watch?v=FAds6lC4ZeY). General planning explainer; use for planning logic, not as an Indian mandated proforma.
+- [RCI B.Ed Special Education ASD curriculum 2024–25: E3 practical section (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
+- [Directorate of Education, Government of NCT of Delhi: IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf): Indian government example of IEP fields.
+- [NCERT: Including Children with Autism in Primary Classrooms: Teacher’s Handbook (PDF)](https://ncert.nic.in/pdf/publication/otherpublications/Including_Children_with_Autism_in_Primary_Classrooms.pdf).
+- [Individualized Education Programme or Plan (IEP): Dr Sunanda S. Roy](https://www.youtube.com/watch?v=FAds6lC4ZeY). General planning explainer; use for planning logic, not as an Indian mandated proforma.
 
 पूरे RCI ASD E3 assignment को Indian placement में demonstrate करने वाला अलग video इस session में verify नहीं हुआ।

@@ -71,7 +71,7 @@ Host school का approved IEP form इस्तेमाल करें। RC
 
 ## दस individual teaching sessions
 
-हर learner के लिए session index बनाएं—number, objective, TLM, planned/actual date, duration, response evidence, prompt level, supervisor feedback और next step. RCI के अनुसार session लगभग 20–45 minutes हो सकता है; duration learner की attention, regulation और task के अनुसार रखें।
+हर learner के लिए session index बनाएं: number, objective, TLM, planned/actual date, duration, response evidence, prompt level, supervisor feedback और next step. RCI के अनुसार session लगभग 20–45 minutes हो सकता है; duration learner की attention, regulation और task के अनुसार रखें।
 
 Session cycle में objective review, material preparation, modelling/instruction, learner practice, prompt recording, target-based assessment और closure शामिल करें। Ten sessions का मतलब दस बार वही activity बिना progress review के दोहराना नहीं। शुरुआती session में skill introduce हो सकती है, बाद के sessions में guided practice, varied examples और generalisation की opportunity दी जा सकती है।
 
@@ -81,7 +81,7 @@ Session cycle में objective review, material preparation, modelling/instru
 
 Class teacher के साथ lesson topics चुनें जो class curriculum से जुड़े हों। Language/literacy, mathematics, EVS/science, art या अन्य approved area हो सकता है, लेकिन choices school programme और supervisor approval के अनुसार हों। Group lesson में सभी learners के लिए participation opportunities रखें; autistic learner को unrelated worksheet देकर class activity से अलग न करें।
 
-Lesson plan में class, objective, prior knowledge, materials, teacher/learner actions, group arrangement, access adaptations, assessment और reflection शामिल करें। Response modes speech, writing, pointing, AAC, sorting या demonstration हो सकते हैं—target skill के अनुरूप। Teaching से पहले approval लें और बाद में actual class response तथा mentor feedback दर्ज करें।
+Lesson plan में class, objective, prior knowledge, materials, teacher/learner actions, group arrangement, access adaptations, assessment और reflection शामिल करें। Response modes speech, writing, pointing, AAC, sorting या demonstration हो सकते हैं: target skill के अनुरूप। Teaching से पहले approval लें और बाद में actual class response तथा mentor feedback दर्ज करें।
 
 ## Inclusion-focused event
 
@@ -99,9 +99,9 @@ Six-week/30-working-day minimum, four assessment reports, four linked IEPs, ten 
 
 ## Resources
 
-- [RCI B.Ed Special Education ASD curriculum 2024–25 — F3 Internship in Disability Specialisation (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
-- [Directorate of Education, Government of NCT of Delhi — IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf) — Indian government IEP example; host school format takes precedence.
-- [Individualized Education Programme or Plan (IEP) — Dr Sunanda S. Roy](https://www.youtube.com/watch?v=FAds6lC4ZeY) — general IEP planning logic; not an Indian official template.
-- [Special school visit-file walkthrough for B.Ed. — DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM) — university-specific portfolio example.
+- [RCI B.Ed Special Education ASD curriculum 2024–25: F3 Internship in Disability Specialisation (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/20250709827853685.pdf).
+- [Directorate of Education, Government of NCT of Delhi: IEP proforma and sample (PDF)](https://www.edudel.nic.in/welcome_folder/inclusive_education/5.pdf): Indian government IEP example; host school format takes precedence.
+- [Individualized Education Programme or Plan (IEP): Dr Sunanda S. Roy](https://www.youtube.com/watch?v=FAds6lC4ZeY): general IEP planning logic; not an Indian official template.
+- [Special school visit-file walkthrough for B.Ed.DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM): university-specific portfolio example.
 
 Full RCI ASD F3 six-week placement from assessment through endorsed report का demonstration इस session में verify नहीं हुआ।

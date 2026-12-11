@@ -7,3 +7,7 @@ _backups/
 _staging_quiz/
 _imported_quiz/
 _quiz_index/
+node_modules/
+.wrangler/
+.dev.vars
+_outbox/

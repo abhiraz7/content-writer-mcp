@@ -34,7 +34,7 @@ focus_keyword: "autism leadership self advocacy"
 
 ### Leadership and collaboration
 
-Project idea देना, task शुरू करना, improvement suggest करना, roles बाँटना और progress track करना leadership के examples हैं। Written planning, technical contribution, quiet mentoring, digital project organisation या public presentation—सभी meaningful leadership हो सकते हैं। Written agenda, role cards, AAC, response time और clear responsibilities से participation बढ़ सकती है।
+Project idea देना, task शुरू करना, improvement suggest करना, roles बाँटना और progress track करना leadership के examples हैं। Written planning, technical contribution, quiet mentoring, digital project organisation या public presentation: सभी meaningful leadership हो सकते हैं। Written agenda, role cards, AAC, response time और clear responsibilities से participation बढ़ सकती है।
 
 ### Worked Example
 

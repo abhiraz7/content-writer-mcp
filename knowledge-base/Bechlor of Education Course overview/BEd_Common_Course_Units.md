@@ -1,4 +1,4 @@
-# B.Ed. Special Education — Common Course Units
+# B.Ed. Special Education: Common Course Units
 
 *Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024*
 
@@ -10,7 +10,7 @@ specialization-specific units: the C series (disability-specific core) and
 the E/F series (practicum/internship).
 
 ## A1 - Human Growth & Development
-Course Code: A1   Credits: 02   Hours: 60
+Course Code: A1 Credits: 02 Hours: 60
 #### Unit1: Approaches to Human Development
 - 1.1 Human development as a discipline from infancy to adulthood
 - 1.2 Concepts and Principles of development
@@ -55,7 +55,7 @@ responses, neuro-perceptual development
 - 5.5 Career Choices
 
 ## A2 - Contemporary India and Education
-Course Code: A2   Credits: 02   Hours: 60
+Course Code: A2 Credits: 02 Hours: 60
 #### Unit 1: Philosophical Foundations of Education
 - 1.1. Concept and Nature of Education: Concept of Education (Meaning and definition),
 Aims of Education (Individual, Social and Democratic), Scope of education;
@@ -134,7 +134,7 @@ Teacher as a Researcher, Teacher as a Facilitator
 Education Policy (NEP 2020) on Professional Development of Teachers
 
 ## A3 - Learning, Teaching and Assessment
-Course Code: A3   Credits: 02   Hours: 60
+Course Code: A3 Credits: 02 Hours: 60
 #### Unit 1: Human Learning and Intelligence
 - 1.1 Human learning: meaning, definition and concept formation
 - 1.2 Learning theories:
@@ -179,12 +179,12 @@ accommodations;
 about learning and development; Efforts for exam reforms: Comprehensive and Continuous
 
 ## A4 (a) - Pedagogy of Teaching Science
-Course Code: A 4 (a)   Credits: 02   Hours: 60
+Course Code: A 4 (a) Credits: 02 Hours: 60
 #### Unit 1: Nature and Significance of Science
 - 1.1 Nature, Scope, Importance and Value of Science
 - 1.2 Science As an Integrated Area of Study
 - 1.3 Science and Modern Indian Society: Relationship of Science and Society
-- 1.4 Impact of Science with Special Reference to Issues related                      with
+- 1.4 Impact of Science with Special Reference to Issues related with
 Environment, Industrialization and Disarmament
 - 1.5 Role of Science for Sustainable Development
 #### Unit 2: Planning for Instruction
@@ -199,7 +199,7 @@ Pedagogical Analysis
 #### Unit 3: Approaches and Methods of Teaching Sciences
 - 3.1 Pedagogic principles, Process Approach, Direct Experience Approach, Inductive-
 Deductive Approach
-- 3.2 Lecture,   Demonstration, Discussion, Problem-solving, Concept-mapping,
+- 3.2 Lecture, Demonstration, Discussion, Problem-solving, Concept-mapping,
 Programmed Instruction, Team Teaching, Seminar, Computer Assisted
 Learning (CAL)
 - 3.3 Project Method, Survey, Field-inquiry and Heuristic Method
@@ -210,7 +210,7 @@ Situated/Contextual Learning with reference to Children with Disabilities
 application in Teaching Science
 #### Unit 4: Learning Resources with reference to Children with Disabilities for
 Teaching Science
-- 4.1 Teaching     Learning Aids – Need, Importance, Selection, Use and
+- 4.1 Teaching Learning Aids – Need, Importance, Selection, Use and
 Classification of Aids Based on Type of Experience, Audio Visual Aids,
 Multimedia, Charts, and Models (Tactile and Visual)
 - 4.2 Importance of science learning and enrichment activities- Science Circles,
@@ -236,7 +236,7 @@ card.
 - 5.5 Adaptations of Evaluation Procedure with Reference to Children with Disabilities
 
 ## A4 (b) - Pedagogy of Teaching Mathematics
-Course Code: A4 (b)   Credits: 02   Hours: 60
+Course Code: A4 (b) Credits: 02 Hours: 60
 #### Unit 1: Nature of Mathematics
 - 1.1 Meaning, Nature, Importance and Value of Mathematics
 - 1.2 Axioms, Postulates, Assumptions and Hypothesis in Mathematics
@@ -299,7 +299,7 @@ assessment of holistic development.
 with Disabilities
 
 ## A4 (c) - Pedagogy of Teaching Social Science
-Course Code: A 4 (c)   Credits: 02   Hours: 60
+Course Code: A 4 (c) Credits: 02 Hours: 60
 #### Unit I: Nature of Social Sciences
 - 1.1 Concept, scope and nature of social science
 - 1.2 Difference between social sciences and social studies
@@ -356,7 +356,7 @@ learning of Social science
 - 5.5 Competencies for teaching Social science to children with disabilities
 
 ## A5 (d) - Pedagogy of Teaching Hindi
-पाठ्यक्रम कोड : A5 (भाग- IV)   क्रेडिट : 02   अवधि : 60 घंटे
+पाठ्यक्रम कोड: A5 (भाग- IV) क्रेडिट: 02 अवधि: 60 घंटे
 #### इकाई -१ हिन्दी भाषा की प्रकृति, प्रयोज्यता और संवर्धन
 - हिन्दी भाषा का नामकरण, संस्कृत से हिन्दी के उद्भव की प्रक्रिया।
 - हिन्दी भाषा में उर्दू, अंग्रेजी और संस्कृत से समाविष्ट प्रत्यय।
@@ -379,14 +379,14 @@ learning of Social science
 - व्याकरण शिक्षण की निगमन, आगमन, भाषासंसर्ग और पाठ्य-पुस्तक विधियों का मूल्यांकन।
 #### इकाई ४ - भाषा अधिगम- षिक्षण में सहायक सामग्रियों का प्रयोग
 - क्षण उपकरणों का संदर्भ, महत्व और लाभ।
-- अधिगम-शिक्षण के दृश्य, श्रव्यए स्पर्श  उपकरणों के प्रकार।
+- अधिगम-शिक्षण के दृश्य, श्रव्यए स्पर्श उपकरणों के प्रकार।
 - दृश्य उपकरण – श्यामपट्ट, चार्ट, नक्शा, मानचित्र, प्रतिरूप, कार्यशाल प्रतिरूप और फ्लैश
 - कार्डए सांकेतिक भाषा की वीडियो तथा अनुशीर्षक, अखबार, पत्रिकाओं और पुस्तकों इत्यादि के प्रयोग
 की विधि और अभ्यास।
 - श्रव्य उपकरण - कॉम्पैक्ट डिस्क, श्रव्य पुस्तक, डेजी पुस्तकों, आई-पॉड इत्यादि के प्रयोग की विधि
 और अभ्यास।
-- स्पर्श उपकरण - वास्तविक वस्तुएंए  व्यक्तिए वस्तुए आवागमनए पशु.पक्षीए पेड़.पौधे इत्यादि
-  - के स्पर्शात्मक .प्रतिरूपए स्पर्शात्मक नक्शा, स्पर्शात्मक  मानचित्र, मानव.शरीर का
+- स्पर्श उपकरण - वास्तविक वस्तुएंए व्यक्तिए वस्तुए आवागमनए पशु.पक्षीए पेड़.पौधे इत्यादि
+  - के स्पर्शात्मक .प्रतिरूपए स्पर्शात्मक नक्शा, स्पर्शात्मक मानचित्र, मानव.शरीर का
 स्पर्शात्मक.
   - प्रतिरूपए ब्रेल.लिपी में पाठ्यपुस्तकेण् एवं अन्य स्पर्शात्मक शिक्षण. अधिगम सहायक
 सामग्री
@@ -396,16 +396,16 @@ learning of Social science
 - भाषा अधिगम में भाषा प्रयोगशाला :भौतिक व आभाषीदध के प्रयोग की विधि और समीक्षा।
 #### इकाई ५ - भाषा अधिगम के आंकलन व मूल्यांकन की प्रविधि
 - आंकलन व मूल्यांकन की संकल्पना, उद्देश्य और महत्व, आंकलन प्रक्रिया में लचीलापन।
-- आंकलन के विभिन्न प्रकार तथा उपकरणए  विद्यालय आधारित आंकलन का संदर्भ।
+- आंकलन के विभिन्न प्रकार तथा उपकरणए विद्यालय आधारित आंकलन का संदर्भ।
 - लेखन, पठन, श्रुतलेख, सुलेख, तीव्रलेखन, त्रुटिमुक्त लेखन, आशुभाषण, काव्यपाठ, गीत, अभिनय,
-संवाद, क्रियाकलाप और नेतृत्व के गुणों का प्रविधि द्वारा मूल्यांकन तथा उनके  के भाषा अधिगम का
+संवाद, क्रियाकलाप और नेतृत्व के गुणों का प्रविधि द्वारा मूल्यांकन तथा उनके के भाषा अधिगम का
 संचयीवृत्त बनाना
 - त्रुटियों की पहचान व विश्लेषणए नैदानिक परीक्षण और उपचारात्मक उपाय द्य
 - दिव्यांग विद्यार्थियों के लिए आंकलन प्रक्रिया में अनुकूलन और उनके सर्वागीण विकास का आंकलन
 कर रिपोर्ट तैयार करना।
 
 ## A5 (e) - Pedagogy of Teaching English
-Course Code: A5 (e)   Credits: 02   Hours: 60
+Course Code: A5 (e) Credits: 02 Hours: 60
 #### Unit I: Nature of English Language & Literature
 - 1.1 Principles of Language Teaching
 - 1.2 Language Proficiency: Basic Interpersonal Communication Skills (BICS)
@@ -421,8 +421,8 @@ and Cognitive Academic Language Proficiency (CALP)
 - 2.5 Planning and adapting units and lessons for children with disabilities
 #### Unit III: Approaches and Methods of Teaching English
 - 3.1 Difference between an approach and a method
-- 3.2 Task     based approach,        collaborative learning,      experiential  learning,
-reflective, inquiry-based approach,   language   across curriculum,
+- 3.2 Task based approach, collaborative learning, experiential learning,
+reflective, inquiry-based approach, language across curriculum,
 communicative language teaching, Bilingual, Multilingual, Eclectic and Constructive
 approach
 - 3.3 Method Teaching of Prose, Poetry, Drama, Grammar and Vocabulary- i)
@@ -456,7 +456,7 @@ measures
 of Individualized assessment procedure and holistic development report card.
 
 ## B1 - Introduction to Disabilities
-Course Code: B1   Credits: 02   Hours: 60
+Course Code: B1 Credits: 02 Hours: 60
 #### Unit I: Basics of disability
 - 1.1 Exceptionality: Concept, Types, Strengths and Characteristics
 - 1.2 Diversity, Difficulty, Delay & Disability in learners
@@ -491,7 +491,7 @@ environments as a source of barriers for learners with disabilities
 - 5.5 Eliminate stereotypes
 
 ## B2 - Introduction to Education of Students with Disabilities
-Course Code: B2   Credits: 02   Hours: 60
+Course Code: B2 Credits: 02 Hours: 60
 #### Unit 1: Changing perspectives in the education of children with disabilities
 - 1.1 Paradigm shift in the disability (re)habilitation models & its impact on education of
 children with disabilities
@@ -554,7 +554,7 @@ potential learning roadblocks.
 financial literacy, entrepreneurship skills, collaborations and risk taking abilities
 
 ## B3 - Equitable and Inclusive Education
-Course Code: B 3   Credits: 02   Hours: 60
+Course Code: B 3 Credits: 02 Hours: 60
 #### Unit 1: Introduction to Inclusive Education & Policy Perspectives
 - 1.1 Disability & Diversity; Diversity in Classrooms (Learning Styles, Linguistic & Socio-Cultural
 Multiplicity)
@@ -594,7 +594,7 @@ structure, visual strategies, self-stimulatory behaviours, providing choices and
 - 5.5 Differentiating between shutdowns, meltdowns and tantrums
 
 ## B4 - Life Skills across Life Span
-Course Code: B4   Credits: 02   Hours: 60
+Course Code: B4 Credits: 02 Hours: 60
 #### Unit 1. Foundations of Life Skills Education
 - 1.1 Introduction to life skills
 - 1.2 Theoretical frameworks supporting life skills development
@@ -629,7 +629,7 @@ AACs) and Emotional Regulation (identification, expression and stress management
 - 5.5 Real-life education through life skills: innovations and best practices in special education
 
 ## B5 - Supportive Skills for the Education of Children with Disabilities
-Course Code: B5   Credits: 2   Hours: 60
+Course Code: B5 Credits: 2 Hours: 60
 #### Unit 1: Welcoming and safe school environment
 - 1.1 Creating positive school climate, inclusive school policy, use of auditory, visual and
 tactile signage and icons
@@ -680,7 +680,7 @@ small steps,
 - 5.5 Adaptations of tools and instruments, for safety of students with ID in work stations.
 
 ## B6 (A) - Guidance and Counselling
-Course Code: B 6(A)   Credits: 02   Hours: 60
+Course Code: B 6(A) Credits: 02 Hours: 60
 #### Unit 1: Introduction to Guidance and Counseling
 - 1.1. Guidance and Counseling: Definition and Aims
 - 1.2. Areas of Guidance and Counseling
@@ -716,7 +716,7 @@ vocational guidance
 - 5.5. Record maintenance of guidance and counseling interventions.
 
 ## B6 (B) - Positive Behaviour Supports
-Course Code: B6 (B)   Credits: 02   Hours: 60
+Course Code: B6 (B) Credits: 02 Hours: 60
 #### Unit 1: Understanding Behaviour
 - 1.1 Behaviour – Historic perspective, classical conditioning, operant conditioning and other
 methods used in promoting appropriate behaviour
@@ -753,7 +753,7 @@ Prevention and Intervention, Tier 3 Tertiary Prevention and Intervention
 - 5.5. Understanding sensory processing
 
 ## B6 (C) - Early Childhood Care and Education
-Course Code: B 6 (C)   Credits: 02   Hours: 60
+Course Code: B 6 (C) Credits: 02 Hours: 60
 #### Unit 1: The Early Years: An Overview
 - 1.1 Growth and development – Factors affecting growth and development, Principles of
 development, ages and stages of development
@@ -771,7 +771,7 @@ from individual and family circumstances.
 - 2.4 Cross disability approach for early intervention
 - 2.5 Play as a tool for screening children
 #### Unit 3: Requirements and provisions for Inclusive ECE
-- 3.1 Service Delivery systems for ECCE and EI : ICDS under Ministry of Women &
+- 3.1 Service Delivery systems for ECCE and EI: ICDS under Ministry of Women &
 Child development, DECIC under MoH and CDEIC under DEPwD of MSJ&E
 - 3.2 The ecosystem model for inclusive ECCE: Provisions at individual (child and family
 outcomes) micro system (Peer and teacher interactions), meso system (curriculum
@@ -802,7 +802,7 @@ Numeracy through Activity Based Learning
 - 5.5 Transitioning from inclusive ECCE to inclusive schools
 
 ## B6 (D) - Community-Based Rehabilitation
-Course Code: B6 (D)   Credits: 02   Hours: 60
+Course Code: B6 (D) Credits: 02 Hours: 60
 #### Unit 1: Introduction to Community Based Rehabilitation (CBR)
 - 1.1 Concept and Definition of CBR
 - 1.2 Principles of CBR
@@ -836,7 +836,7 @@ Management Skills
 - 5.5 Participatory approach of CBR
 
 ## B6 (E) - Application of ICT in Education
-Course Code: B6 (E)   Credits: 02   Hours: 60
+Course Code: B6 (E) Credits: 02 Hours: 60
 #### Unit 1: Information Communication Technology (ICT) and Special Education
 - 1.1 Meaning, Definitions and Importance of ICT
 - 1.2 Scope of ICT in Teaching Learning Process, Assessment, Administration and Research
@@ -873,7 +873,7 @@ Sources
 - 5.5 Overview of WCAG (Web Content Access Guidelines)
 
 ## B6 (F) - Disability, SEDGs, and Gender
-Course Code: B 6 (F)   Credits: 02   Hours: 60
+Course Code: B 6 (F) Credits: 02 Hours: 60
 #### Unit 1: Human Rights, human values and disability
 - 1.1 Human rights-based approach: Concept, history and advantages
 - 1.2 Principles of human rights-based approach- Equality and non-discrimination, universality &
@@ -971,7 +971,7 @@ and service provision in crisis situation, inter and intra linkages in community
 the gap between the school and community.
 
 ## D1 - Reading and Reflecting on Texts
-Course code: D1   Credits: 02   Hours: 60
+Course code: D1 Credits: 02 Hours: 60
 #### Unit 1: Reflections on Literacy
 - 1.1 Role of literacy in education, career and social life
 - 1.2 Literacy and self esteem
@@ -1009,7 +1009,7 @@ literary richness and originality and creativity.
 - 5.5 Professional writing in special education and ethics
 
 ## D2 - Drama and Art in Education
-Course Code: D2   Credits: 02   Hours: 60
+Course Code: D2 Credits: 02 Hours: 60
 #### Unit 1: Introduction to Art Education
 - 1.1 Art and art education: Meaning, scope and perspectives
 - 1.2 Breaking the stereotypes: understanding diversity and different perspectives within artistic
@@ -1049,7 +1049,7 @@ settings
 settings
 
 ## D3 - Basic Research and Basic Statistics
-Course code: D3   Credits: 2   Hours: 60
+Course code: D3 Credits: 2 Hours: 60
 #### Unit 1: Introduction to Research
 - 1.1 Research: Concept, Meaning, and importance of research
 - 1.2 Characteristics of Research
@@ -1091,6 +1091,5 @@ Doughnut, Bubble, radar
 - 5.5 Recent trends in research in special education
 
 ## G - Employability Skills
-Course Code: G   Credits: 2   Hours: 60
-*(No units — module resources at www.employabilityskills.net.)*
-
+Course Code: G Credits: 2 Hours: 60
+*(No units: module resources at www.employabilityskills.net.)*

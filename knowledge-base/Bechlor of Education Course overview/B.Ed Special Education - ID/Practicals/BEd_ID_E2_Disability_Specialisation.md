@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # E2 - Disability Specialisation
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 5, Hours: 150.

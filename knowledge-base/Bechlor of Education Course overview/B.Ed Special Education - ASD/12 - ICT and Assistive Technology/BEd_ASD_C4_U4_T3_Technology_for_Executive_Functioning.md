@@ -14,7 +14,7 @@ focus_keyword: "executive functioning technology autism"
 
 # Assistive Technology for Teaching Executive Functioning Skills
 
-## प्रश्न: Executive functioning skills सिखाने में AT की भूमिका समझाइए। Organisers, sticky notes, highlighters, graphic organisers और calendars के उपयोग बताइए। (10 marks — Explain)
+## प्रश्न: Executive functioning skills सिखाने में AT की भूमिका समझाइए। Organisers, sticky notes, highlighters, graphic organisers और calendars के उपयोग बताइए। (10 marks: Explain)
 
 **Intro:** **Executive functioning** में planning, task शुरू करना, instructions याद रखना, materials व्यवस्थित करना, time manage करना, activity बदलना और अपने काम की जाँच करना शामिल है। Assistive Technology (AT) इन चरणों को visible बनाकर working memory की demand कम कर सकती है। Tool का चयन specific barrier और learner के goal से होना चाहिए।
 
@@ -23,7 +23,7 @@ focus_keyword: "executive functioning technology autism"
 1. **Organisers and checklists:** Daily routine, materials और task steps को व्यवस्थित करते हैं। *Eg: science practical checklist learner को materials, safety steps और recording याद दिलाती है।*
 2. **Sticky notes:** अगले action, सवाल या deadline का छोटा reminder दे सकती हैं। बहुत अधिक notes अलग-अलग जगह लगाने से clutter बढ़ सकता है; एक manageable system रखें।
 3. **Highlighter pens:** Question में command word, deadline या relevant evidence पहचानने में मदद कर सकते हैं। Learner को सिखाएँ कि क्या highlight करना है; हर वाक्य mark करने से मुख्य information अलग नहीं दिखती।
-4. **Graphic organisers:** Mind map, timeline, Venn diagram और essay outline ideas तथा उनके संबंध व्यवस्थित करते हैं। Format task से match हो—timeline chronology के लिए और comparison chart similarities/differences के लिए।
+4. **Graphic organisers:** Mind map, timeline, Venn diagram और essay outline ideas तथा उनके संबंध व्यवस्थित करते हैं। Format task से match हो: timeline chronology के लिए और comparison chart similarities/differences के लिए।
 5. **Digital organisers and calendars:** Assignments, appointments, reminders और subtasks दर्ज करते हैं। Learner को entries update करना, reminder manage करना और changed plan देखना भी सिखाना चाहिए।
 
 ### Tool को सिखाने की प्रक्रिया

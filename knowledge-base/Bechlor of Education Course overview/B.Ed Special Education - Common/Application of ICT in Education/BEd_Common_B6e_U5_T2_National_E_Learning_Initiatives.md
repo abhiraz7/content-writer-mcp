@@ -43,7 +43,7 @@ National-level initiatives broadly कई उद्देश्यों को 
 
 ## DIKSHA: Digital Infrastructure for Knowledge Sharing
 
-**DIKSHA** भारत की school education के लिए एक digital platform और infrastructure है। इसमें textbooks से जुड़े digital resources, e-content, teacher professional development, quizzes, question banks और विभिन्न education programmes से संबंधित materials मिल सकते हैं। इसका उपयोग student learning और teacher support, दोनों संदर्भों में किया जाता है। DIKSHA के बारे में वर्तमान विवरण official portal पर उपलब्ध है: https://diksha.gov.in/about-us/ .
+**DIKSHA** भारत की school education के लिए एक digital platform और infrastructure है। इसमें textbooks से जुड़े digital resources, e-content, teacher professional development, quizzes, question banks और विभिन्न education programmes से संबंधित materials मिल सकते हैं। इसका उपयोग student learning और teacher support, दोनों संदर्भों में किया जाता है। DIKSHA के बारे में वर्तमान विवरण official portal पर उपलब्ध है: https://diksha.gov.in/about-us/.
 
 ### Educational Uses
 
@@ -53,7 +53,7 @@ DIKSHA resource को बिना जाँच के इस्तेमाल
 
 ## SWAYAM: Online Courses and Lifelong Learning
 
-**SWAYAM** का पूरा नाम *Study Webs of Active-learning for Young Aspiring Minds* है। यह Ministry of Education, Government of India की online course initiative है। इसका उद्देश्य विभिन्न educational levels पर learners को course materials और structured online learning opportunities उपलब्ध कराना है। Course formats और certification/credit arrangements course तथा संबंधित coordinator के नियमों के अनुसार अलग हो सकते हैं; इसलिए प्रत्येक course page की conditions देखना जरूरी है। Official portal: https://swayam.gov.in/ .
+**SWAYAM** का पूरा नाम *Study Webs of Active-learning for Young Aspiring Minds* है। यह Ministry of Education, Government of India की online course initiative है। इसका उद्देश्य विभिन्न educational levels पर learners को course materials और structured online learning opportunities उपलब्ध कराना है। Course formats और certification/credit arrangements course तथा संबंधित coordinator के नियमों के अनुसार अलग हो सकते हैं; इसलिए प्रत्येक course page की conditions देखना जरूरी है। Official portal: https://swayam.gov.in/.
 
 SWAYAM course में video lectures, readings, assessment activities, discussion या अन्य learning components शामिल हो सकते हैं। School और higher-education learners के अतिरिक्त teachers भी subject enrichment और professional development के लिए courses explore कर सकते हैं। Self-paced resources learner को अपनी गति से दोहराने की सुविधा दे सकते हैं, जबकि scheduled activities नियमित progress और interaction को समर्थन देती हैं।
 
@@ -61,11 +61,11 @@ Online course की उपलब्धता और successful learning अल�
 
 ## PM e-VIDYA: Multi-Mode Access
 
-**PM e-VIDYA** digital, online और on-air education initiatives को एक व्यापक multi-mode approach में जोड़ने के लिए शुरू की गई पहल है। इसके अंतर्गत DIKSHA, SWAYAM, SWAYAM Prabha channels, educational radio/community radio और अन्य modes का उपयोग हो सकता है। Official portal: https://pmevidya.education.gov.in/ .
+**PM e-VIDYA** digital, online और on-air education initiatives को एक व्यापक multi-mode approach में जोड़ने के लिए शुरू की गई पहल है। इसके अंतर्गत DIKSHA, SWAYAM, SWAYAM Prabha channels, educational radio/community radio और अन्य modes का उपयोग हो सकता है। Official portal: https://pmevidya.education.gov.in/.
 
 इस पहल का educational rationale यह है कि सभी learners के पास एक समान technology या connectivity नहीं होती। Internet-enabled household में student online video देख सकता है; कमजोर connectivity वाले क्षेत्र में television या radio content विकल्प बन सकता है; school printed material और guided activities के माध्यम से सीखने को जारी रख सकता है। Multi-mode approach में modes एक-दूसरे के alternatives और complements होते हैं।
 
-लेकिन multiple channels तभी effective होते हैं जब content में sequence, curriculum alignment और feedback व्यवस्था हो। Radio lesson के बाद practice worksheet या teacher discussion हो सकती है। TV programme के साथ accessible transcript, captions या supplementary reading उपलब्ध कराना अधिक learners को जोड़ता है। Students with disabilities के लिए special e-content तभी उपयोगी है जब वह उनकी specific access needs—जैसे captions, sign-language support, screen-reader compatibility, text alternatives या simplified layout—से मेल खाए।
+लेकिन multiple channels तभी effective होते हैं जब content में sequence, curriculum alignment और feedback व्यवस्था हो। Radio lesson के बाद practice worksheet या teacher discussion हो सकती है। TV programme के साथ accessible transcript, captions या supplementary reading उपलब्ध कराना अधिक learners को जोड़ता है। Students with disabilities के लिए special e-content तभी उपयोगी है जब वह उनकी specific access needs, जैसे captions, sign-language support, screen-reader compatibility, text alternatives या simplified layout, से मेल खाए।
 
 ## SWAYAM Prabha and Educational Broadcasting
 
@@ -110,7 +110,7 @@ Privacy and data security भी महत्वपूर्ण हैं। Stu
 
 Teacher national initiatives को curriculum में purposefully integrate करता है। पहले learning objective तय होता है; फिर suitable resource चुना जाता है; उसके बाद learner task, discussion, practice और assessment योजना में शामिल होते हैं। Teacher content की reliability और accessibility जाँचता है, students को resource तक पहुँचने के निर्देश देता है और यह भी देखता है कि access barrier तो learning result को प्रभावित नहीं कर रही।
 
-Technology से मिले evidence—जैसे quiz result या platform activity—को अकेले learner ability का संपूर्ण measure नहीं मानना चाहिए। Low activity weak internet के कारण हो सकती है, और high completion rate deep understanding की guarantee नहीं है। Teacher observations, learner work, discussion और appropriate assessment evidence को साथ देखकर instructional decisions लेता है।
+Technology से मिले evidence, जैसे quiz result या platform activity, को अकेले learner ability का संपूर्ण measure नहीं मानना चाहिए। Low activity weak internet के कारण हो सकती है, और high completion rate deep understanding की guarantee नहीं है। Teacher observations, learner work, discussion और appropriate assessment evidence को साथ देखकर instructional decisions लेता है।
 
 ## Exam Point
 

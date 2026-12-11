@@ -18,7 +18,7 @@ focus_keyword: "gender autism assessment"
 
 **Question (10 marks): Discuss why autism assessment should consider gender-related expectations and masking without using stereotypes.**
 
-**Answer —** Gender-informed assessment देखती है कि social expectations, referral patterns और diagnostic assumptions किसी की autistic characteristics को पहचानने में बाधा तो नहीं बन रहे। Autism किसी एक gender तक सीमित नहीं है। कुछ girls और women की needs कम पहचानी जा सकती हैं, लेकिन यह हर व्यक्ति का समान अनुभव नहीं है और gender किसी diagnosis का shortcut नहीं है।
+**Answer:** Gender-informed assessment देखती है कि social expectations, referral patterns और diagnostic assumptions किसी की autistic characteristics को पहचानने में बाधा तो नहीं बन रहे। Autism किसी एक gender तक सीमित नहीं है। कुछ girls और women की needs कम पहचानी जा सकती हैं, लेकिन यह हर व्यक्ति का समान अनुभव नहीं है और gender किसी diagnosis का shortcut नहीं है।
 
 ### Under-recognition and referral patterns
 
@@ -75,7 +75,7 @@ focus_keyword: "gender autism assessment"
 
 **Question (6–8 marks): Explain practical steps that help make autism assessment gender-informed and respectful.**
 
-**Answer —** Assessment में खुली questions, privacy और अलग contexts से information उपयोगी होती है। Gender assumptions के आधार पर निष्कर्ष न निकालें।
+**Answer:** Assessment में खुली questions, privacy और अलग contexts से information उपयोगी होती है। Gender assumptions के आधार पर निष्कर्ष न निकालें।
 
 ### Practical steps
 

@@ -28,7 +28,7 @@ focus_keyword: "autism differential diagnosis ADHD ID anxiety"
 
 **2. Autism and Intellectual Disability (ID)**
 
-- **ID:** Intellectual functioning और adaptive behaviour—conceptual, social तथा practical skills—दोनों में significant limitations का developmental pattern होता है।
+- **ID:** Intellectual functioning और adaptive behaviour, conceptual, social तथा practical skills, दोनों में significant limitations का developmental pattern होता है।
 - **Distinction:** Autism diagnosis से ID अपने-आप सिद्ध नहीं होता; ID से autism भी स्वतः सिद्ध नहीं होता।
 - **Assessment:** Cognitive tasks को adaptive functioning, communication profile, developmental history और accessible assessment context के साथ समझें।
 - **Communication:** Fluent speech अपने-आप overall intellectual ability का पूरा माप नहीं; कम speech का अर्थ भी कम understanding होना जरूरी नहीं।
@@ -71,7 +71,7 @@ focus_keyword: "autism differential diagnosis ADHD ID anxiety"
 - **Autism and ADHD:** अलग criteria; attention/organisation needs एक साथ हो सकती हैं।
 - **Autism and ID:** Intellectual functioning तथा adaptive behaviour separately assess किए जाते हैं।
 - **Autism and social anxiety:** Communication difference और fear of evaluation अलग, पर साथ हो सकते हैं।
-- **Educator:** Observe, document, support and refer—not diagnose.
+- **Educator:** Observe, document, support and refer: not diagnose.
 
 ## Sources
 

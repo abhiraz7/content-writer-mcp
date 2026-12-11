@@ -18,7 +18,7 @@ focus_keyword: "M-CHAT-R/F autism screening"
 
 **Question (8 marks): Explain the purpose, parts and limitations of M-CHAT-R/F.**
 
-**Answer —** **Modified Checklist for Autism in Toddlers, Revised with Follow-Up (M-CHAT-R/F)** छोटे बच्चों में autism की संभावना को screen करने के लिए बनाया गया two-stage parent-report tool है। **Screening** का अर्थ है यह देखना कि आगे detailed assessment या referral पर विचार करना चाहिए या नहीं। यह tool अपने-आप autism diagnosis नहीं देता।
+**Answer:** **Modified Checklist for Autism in Toddlers, Revised with Follow-Up (M-CHAT-R/F)** छोटे बच्चों में autism की संभावना को screen करने के लिए बनाया गया two-stage parent-report tool है। **Screening** का अर्थ है यह देखना कि आगे detailed assessment या referral पर विचार करना चाहिए या नहीं। यह tool अपने-आप autism diagnosis नहीं देता।
 
 ### Main components
 
@@ -36,7 +36,7 @@ focus_keyword: "M-CHAT-R/F autism screening"
 
 **Question (8 marks): Describe the M-CHAT-R/F scoring pathway and explain how the result should be used.**
 
-**Answer —** Official M-CHAT-R scoring guidance में score categories आगे के कदम चुनने में मदद करती हैं। Current authorised scoring sheet और instructions का ही पालन करें।
+**Answer:** Official M-CHAT-R scoring guidance में score categories आगे के कदम चुनने में मदद करती हैं। Current authorised scoring sheet और instructions का ही पालन करें।
 
 ### Scoring categories
 
@@ -52,7 +52,7 @@ focus_keyword: "M-CHAT-R/F autism screening"
 
 **Question (10 marks): Discuss why cultural and linguistic adaptation matters when using autism screening tools.**
 
-**Answer —** **Cultural adaptation** का अर्थ है tool को किसी भाषा या सांस्कृतिक context में इस तरह तैयार और जाँचना कि सवालों का मूल अर्थ बना रहे। केवल शब्दों का translation पर्याप्त नहीं है।
+**Answer:** **Cultural adaptation** का अर्थ है tool को किसी भाषा या सांस्कृतिक context में इस तरह तैयार और जाँचना कि सवालों का मूल अर्थ बना रहे। केवल शब्दों का translation पर्याप्त नहीं है।
 
 ### Main considerations
 
@@ -79,7 +79,7 @@ focus_keyword: "M-CHAT-R/F autism screening"
 
 **Question (6–8 marks): Explain appropriate referral and ethical use of a screening tool.**
 
-**Answer —** Tool का उपयोग family को सही next step समझाने के लिए होना चाहिए, label लगाने या services से रोकने के लिए नहीं।
+**Answer:** Tool का उपयोग family को सही next step समझाने के लिए होना चाहिए, label लगाने या services से रोकने के लिए नहीं।
 
 ### Ethical steps
 

@@ -23,7 +23,7 @@ focus_keyword: "scope of ICT in education"
 
 ## Four Connected Areas
 
-शिक्षा में ICT का scope केवल classroom में projector चलाने तक सीमित नहीं है। यह teaching-learning, assessment, administration और educational research—चारों क्षेत्रों को जोड़ती है। एक ही school platform lesson material साझा करने, assignments जमा कराने, feedback देने और progress records रखने में सहायता कर सकता है। फिर भी technology का प्रभाव इस बात पर निर्भर करता है कि उसे किस शैक्षिक उद्देश्य के लिए और किस तरह इस्तेमाल किया जा रहा है।
+शिक्षा में ICT का scope केवल classroom में projector चलाने तक सीमित नहीं है। यह teaching-learning, assessment, administration और educational research: चारों क्षेत्रों को जोड़ती है। एक ही school platform lesson material साझा करने, assignments जमा कराने, feedback देने और progress records रखने में सहायता कर सकता है। फिर भी technology का प्रभाव इस बात पर निर्भर करता है कि उसे किस शैक्षिक उद्देश्य के लिए और किस तरह इस्तेमाल किया जा रहा है।
 
 ## ICT in Teaching-Learning
 

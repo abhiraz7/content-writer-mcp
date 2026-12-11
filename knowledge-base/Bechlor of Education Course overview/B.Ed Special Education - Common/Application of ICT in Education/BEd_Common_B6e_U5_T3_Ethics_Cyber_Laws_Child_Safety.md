@@ -55,7 +55,7 @@ India में digital conduct को एक अकेला कानून �
 
 ### Information Technology Act, 2000
 
-**Information Technology Act, 2000** electronic records, electronic communication और digital transactions को legal recognition देने तथा कुछ cyber-related offences और matters को govern करने वाला प्रमुख Indian statute है। India Code पर उपलब्ध official Act text और amended legal material को reference point के रूप में देखना चाहिए: https://www.indiacode.nic.in/indiacode/handle/123456789/1999?locale=en .
+**Information Technology Act, 2000** electronic records, electronic communication और digital transactions को legal recognition देने तथा कुछ cyber-related offences और matters को govern करने वाला प्रमुख Indian statute है। India Code पर उपलब्ध official Act text और amended legal material को reference point के रूप में देखना चाहिए: https://www.indiacode.nic.in/indiacode/handle/123456789/1999?locale=en.
 
 Educational context में इसका महत्व unauthorised access, identity misuse, electronic records और specified unlawful online activity से संबंधित मामलों में हो सकता है। लेकिन यह कहना सही नहीं होगा कि Act हर privacy, data-protection या child-safety concern का अकेला कानून है। Applicability specific facts, relevant provisions और समय-समय पर लागू amendments/rules पर निर्भर करती है।
 
@@ -109,7 +109,7 @@ Ethics का एक और भाग transparency है। Students को ass
 
 Teacher role-model है। वह sources cite करे, licensed content उपयोग करे, password practices follow करे और students के personal information को नियंत्रित रखे। Digital citizenship सीखने का सर्वोत्तम तरीका modelling, explicit instruction और consistent institutional routines का संयोजन है।
 
-School को acceptable-use, data protection, child safeguarding, reporting, recording/photography और online communication पर clear policy रखनी चाहिए। Policies learners और families की language तथा access requirements के अनुसार समझाई जाएँ। केवल “internet का गलत उपयोग न करें” कहना पर्याप्त नहीं; safe action क्या है, risk दिखे तो किससे संपर्क करना है, और institution कैसे respond करेगा—यह सब स्पष्ट होना चाहिए।
+School को acceptable-use, data protection, child safeguarding, reporting, recording/photography और online communication पर clear policy रखनी चाहिए। Policies learners और families की language तथा access requirements के अनुसार समझाई जाएँ। केवल “internet का गलत उपयोग न करें” कहना पर्याप्त नहीं; safe action क्या है, risk दिखे तो किससे संपर्क करना है, और institution कैसे respond करेगा: यह सब स्पष्ट होना चाहिए।
 
 ## Exam Point
 

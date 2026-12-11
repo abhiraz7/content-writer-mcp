@@ -39,7 +39,7 @@ Information security के तीन आधार समझना उपयो�
 
 ### Phishing and Social Engineering
 
-**Phishing** में attacker नकली email, message, website या login page के माध्यम से password, OTP या अन्य confidential information हासिल करने की कोशिश करता है। Message में school principal, exam authority या known service का नाम और logo भी हो सकता है। Urgency—जैसे “account आज बंद हो जाएगा”—user को बिना जाँच link खोलने के लिए प्रेरित कर सकती है।
+**Phishing** में attacker नकली email, message, website या login page के माध्यम से password, OTP या अन्य confidential information हासिल करने की कोशिश करता है। Message में school principal, exam authority या known service का नाम और logo भी हो सकता है। Urgency, जैसे “account आज बंद हो जाएगा”, user को बिना जाँच link खोलने के लिए प्रेरित कर सकती है।
 
 **Social engineering** तकनीकी कमजोरी के बजाय मानवीय विश्वास और जल्दबाजी का फायदा उठाती है। किसी staff member से “urgent student list” भेजने या password बताने की माँग की जा सकती है। संदेश में sender की identity, domain, request का कारण और link destination जाँचना चाहिए। Password, OTP या recovery code किसी को नहीं देना चाहिए; suspicious request को ज्ञात official channel से verify करना चाहिए।
 
@@ -49,7 +49,7 @@ Information security के तीन आधार समझना उपयो�
 
 ### Data Loss, Device Theft and Unsafe Networks
 
-Device खोने, accidental deletion, storage failure या network outage से educational records अनुपलब्ध हो सकते हैं। Public Wi-Fi पर sensitive work करते समय अतिरिक्त सावधानी चाहिए। Devices पर screen lock, encryption और remote-lock/erase जैसी उपलब्ध सुविधाएँ उपयोगी हो सकती हैं। महत्वपूर्ण records के लिए नियमित backup और restore test होना चाहिए—backup तभी उपयोगी है जब जरूरत के समय data बहाल किया जा सके।
+Device खोने, accidental deletion, storage failure या network outage से educational records अनुपलब्ध हो सकते हैं। Public Wi-Fi पर sensitive work करते समय अतिरिक्त सावधानी चाहिए। Devices पर screen lock, encryption और remote-lock/erase जैसी उपलब्ध सुविधाएँ उपयोगी हो सकती हैं। महत्वपूर्ण records के लिए नियमित backup और restore test होना चाहिए: backup तभी उपयोगी है जब जरूरत के समय data बहाल किया जा सके।
 
 ### Cyberbullying, Impersonation and Harmful Content
 
@@ -66,7 +66,7 @@ Cybersecurity layered approach से अधिक प्रभावी हो�
 5. **Secure sharing:** Documents को public link देने के बजाय named accounts या restricted permissions से साझा करें। Link expiry और access review जहाँ संभव हो, उपयोग करें।
 6. **Device management:** Devices पर screen lock, physical security और safe storage रखें। Shared devices पर session के बाद sign out करें और downloads या temporary files का ध्यान रखें।
 7. **Incident reporting:** Suspicious link पर click, lost device या wrong-recipient email की घटना को छिपाने के बजाय तुरंत designated administrator को report करें। शीघ्र reporting से नुकसान सीमित करने में मदद मिलती है।
-8. **Staff and student awareness:** Training वास्तविक school scenarios पर आधारित हो—phishing message पहचानना, permission जाँचना, cyberbullying report करना और private data को सुरक्षित रखना।
+8. **Staff and student awareness:** Training वास्तविक school scenarios पर आधारित हो: phishing message पहचानना, permission जाँचना, cyberbullying report करना और private data को सुरक्षित रखना।
 
 इन measures का उद्देश्य भय पैदा करना नहीं, बल्कि technology का सुरक्षित, नियमित और जिम्मेदार उपयोग बनाना है। Policies सरल भाषा में लिखी जाएँ, responsibilities स्पष्ट हों और learners को practice के माध्यम से सुरक्षित निर्णय लेना सिखाया जाए।
 
@@ -89,7 +89,7 @@ Data handling को lifecycle की तरह देखना चाहिए:
 
 किसी class project में learner की disability, medical history या family circumstances बताना तभी उचित है जब वह स्पष्ट रूप से आवश्यक, authorised और सुरक्षित हो। Diagnosis को class discussion या public social media post में साझा करना learner की privacy को नुकसान पहुँचा सकता है। Student work को online showcase करने से पहले consent, identifying details और platform visibility पर विचार करें।
 
-Digital footprints भी privacy का हिस्सा हैं। Posts, photos, comments और shared files लंबे समय तक copy या recirculate किए जा सकते हैं। Learners को समझना चाहिए कि “private group” में post करना हमेशा पूर्ण गोपनीयता की guarantee नहीं है। Teachers को स्वयं भी professional boundaries बनाए रखनी चाहिए—student से personal account के माध्यम से private communication या sensitive exchange से बचें, जब institutional channel उपलब्ध हो।
+Digital footprints भी privacy का हिस्सा हैं। Posts, photos, comments और shared files लंबे समय तक copy या recirculate किए जा सकते हैं। Learners को समझना चाहिए कि “private group” में post करना हमेशा पूर्ण गोपनीयता की guarantee नहीं है। Teachers को स्वयं भी professional boundaries बनाए रखनी चाहिए: student से personal account के माध्यम से private communication या sensitive exchange से बचें, जब institutional channel उपलब्ध हो।
 
 ## Netiquette: Digital Communication की मर्यादा
 

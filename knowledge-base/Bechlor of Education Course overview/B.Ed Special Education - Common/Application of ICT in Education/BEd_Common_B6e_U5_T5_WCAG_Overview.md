@@ -23,11 +23,11 @@ focus_keyword: "WCAG accessibility guidelines"
 
 ## Meaning and Purpose
 
-**Web Content Accessibility Guidelines (WCAG)** web content को अधिक accessible बनाने के लिए World Wide Web Consortium (W3C) के Web Accessibility Initiative (WAI) द्वारा विकसित guidelines का समूह है। इसका उद्देश्य यह सुनिश्चित करने में मदद करना है कि people with disabilities websites और digital content को perceive, navigate, understand और use कर सकें। WCAG text pages, forms, images, video, interactive controls और अन्य web content पर लागू होने वाले testable success criteria देता है। Official overview: https://www.w3.org/WAI/standards-guidelines/wcag/ .
+**Web Content Accessibility Guidelines (WCAG)** web content को अधिक accessible बनाने के लिए World Wide Web Consortium (W3C) के Web Accessibility Initiative (WAI) द्वारा विकसित guidelines का समूह है। इसका उद्देश्य यह सुनिश्चित करने में मदद करना है कि people with disabilities websites और digital content को perceive, navigate, understand और use कर सकें। WCAG text pages, forms, images, video, interactive controls और अन्य web content पर लागू होने वाले testable success criteria देता है। Official overview: https://www.w3.org/WAI/standards-guidelines/wcag/.
 
 Education में WCAG की relevance व्यापक है। Digital textbook, online quiz, learning management system, school portal, virtual classroom resources और admission form सभी web content के उदाहरण हो सकते हैं। यदि learner keyboard से button activate नहीं कर पाता, screen reader image का अर्थ नहीं पढ़ सकता, captions के बिना lecture समझ नहीं पाता या poor contrast के कारण text नहीं पढ़ सकता, तो technology उपलब्ध होने के बावजूद access अधूरा रहता है।
 
-WCAG को केवल disability-specific tool की तरह नहीं देखना चाहिए। Clear structure, captions, keyboard navigation और predictable interface many users की usability सुधारते हैं—जैसे temporary injury वाले student, noisy environment में पढ़ने वाला learner या mobile device से access करने वाला व्यक्ति। फिर भी universal benefit का अर्थ specific accommodations की आवश्यकता समाप्त होना नहीं है।
+WCAG को केवल disability-specific tool की तरह नहीं देखना चाहिए। Clear structure, captions, keyboard navigation और predictable interface many users की usability सुधारते हैं: जैसे temporary injury वाले student, noisy environment में पढ़ने वाला learner या mobile device से access करने वाला व्यक्ति। फिर भी universal benefit का अर्थ specific accommodations की आवश्यकता समाप्त होना नहीं है।
 
 ## The Four Principles: POUR
 
@@ -59,7 +59,7 @@ Interface और navigation controls का उपयोग विभिन्�
 
 ### Keyboard Accessibility
 
-Keyboard users Tab, Shift+Tab, Enter, Space और arrow keys जैसे supported interactions से focus और controls तक पहुँचते हैं। सभी meaningful controls keyboard से operate हो सकें; focus order logical हो और visible focus indicator से पता चले कि वर्तमान चयन कहाँ है। “Keyboard trap” में focus किसी component में फँस जाए और user उससे बाहर न निकल सके—ऐसी design barrier बनती है।
+Keyboard users Tab, Shift+Tab, Enter, Space और arrow keys जैसे supported interactions से focus और controls तक पहुँचते हैं। सभी meaningful controls keyboard से operate हो सकें; focus order logical हो और visible focus indicator से पता चले कि वर्तमान चयन कहाँ है। “Keyboard trap” में focus किसी component में फँस जाए और user उससे बाहर न निकल सके: ऐसी design barrier बनती है।
 
 Online quiz का example लें: learner screen reader और keyboard से question पढ़ सकता है, radio options select कर सकता है, next question पर जा सकता है और submit कर सकता है। यदि submit button केवल mouse hover पर दिखाई देता है या focus order instruction से सीधे result पर चला जाता है, तो test access बाधित होता है।
 
@@ -93,7 +93,7 @@ Education platforms में robust design का practical test यह है 
 
 ## WCAG Versions and Conformance
 
-WCAG 2.0, 2.1 और 2.2 जैसे versions प्रकाशित हुए हैं। WCAG 2.2 में earlier versions के criteria पर अतिरिक्त criteria जोड़े गए हैं। W3C अपने official guidance में latest WCAG 2 version उपयोग करने की सलाह देता है; specific procurement या legal requirement में applicable version/standard को अलग से देखना चाहिए। WCAG 2.2 overview: https://www.w3.org/WAI/standards-guidelines/wcag/ .
+WCAG 2.0, 2.1 और 2.2 जैसे versions प्रकाशित हुए हैं। WCAG 2.2 में earlier versions के criteria पर अतिरिक्त criteria जोड़े गए हैं। W3C अपने official guidance में latest WCAG 2 version उपयोग करने की सलाह देता है; specific procurement या legal requirement में applicable version/standard को अलग से देखना चाहिए। WCAG 2.2 overview: https://www.w3.org/WAI/standards-guidelines/wcag/.
 
 WCAG success criteria के conformance levels **A, AA and AAA** हैं। ये accessibility requirements को अलग levels में व्यवस्थित करते हैं। किसी website को “accessible” कह देना formal conformance का प्रमाण नहीं है; applicable success criteria के अनुसार evaluation जरूरी है। सामान्य project practice में requirement और risk के अनुरूप target level तय किया जाता है। AAA प्रत्येक page के लिए हमेशा achievable या appropriate target नहीं होता; conformance claim को clearly state करना चाहिए कि कौन-सा version और level evaluate किया गया।
 
@@ -112,7 +112,7 @@ WCAG guidance standards है, पर हर country या education system �
 
 ## Accessibility Evaluation Methods
 
-WCAG evaluation में automated tools कुछ common issues पहचान सकते हैं, जैसे missing accessible name या insufficient colour contrast। लेकिन automated scan हर issue नहीं पकड़ सकता। Alt text meaningful है या नहीं, captions accurate हैं या नहीं, focus order logical है या नहीं और language understandable है या नहीं—इनकी manual review की जरूरत पड़ती है।
+WCAG evaluation में automated tools कुछ common issues पहचान सकते हैं, जैसे missing accessible name या insufficient colour contrast। लेकिन automated scan हर issue नहीं पकड़ सकता। Alt text meaningful है या नहीं, captions accurate हैं या नहीं, focus order logical है या नहीं और language understandable है या नहीं: इनकी manual review की जरूरत पड़ती है।
 
 Keyboard-only testing, screen-reader testing, zoom/reflow review, caption review और users with disabilities से feedback मिलना valuable है। Evaluation को representative tasks पर केंद्रित करें: क्या learner sign in कर सकता है, lesson तक पहुँच सकता है, content पढ़/सुन सकता है, question answer कर सकता है और result या feedback समझ सकता है? इसी तरह के task-based checks वास्तविक usability सामने लाते हैं।
 
@@ -124,7 +124,7 @@ Institution को procurement और quality assurance में accessibility 
 
 ## Exam Point
 
-WCAG web content accessibility के लिए internationally recognised technical guidelines देता है। POUR principles—Perceivable, Operable, Understandable, Robust—content perception, interaction, comprehension और compatibility को व्यवस्थित करते हैं। वास्तविक conformance version-specific success criteria से जाँची जाती है और accessible education के लिए automated checks के साथ manual testing तथा disabled users की feedback भी जरूरी है।
+WCAG web content accessibility के लिए internationally recognised technical guidelines देता है। POUR principles, Perceivable, Operable, Understandable, Robust, content perception, interaction, comprehension और compatibility को व्यवस्थित करते हैं। वास्तविक conformance version-specific success criteria से जाँची जाती है और accessible education के लिए automated checks के साथ manual testing तथा disabled users की feedback भी जरूरी है।
 
 ## Quick Revision
 

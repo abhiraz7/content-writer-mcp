@@ -18,7 +18,7 @@ focus_keyword: "autism screening diagnosis assessment"
 
 **Question (10 marks): Differentiate developmental monitoring, screening, diagnosis, assessment and evaluation in ASD.**
 
-**Answer —** ये पाँचों प्रक्रियाएँ एक-दूसरे से जुड़ी हैं, लेकिन इनका उद्देश्य अलग है। इन्हें मिलाकर समझने से screening को diagnosis मानने या किसी एक test score को learner की पूरी क्षमता समझने जैसी गलतियाँ हो सकती हैं।
+**Answer:** ये पाँचों प्रक्रियाएँ एक-दूसरे से जुड़ी हैं, लेकिन इनका उद्देश्य अलग है। इन्हें मिलाकर समझने से screening को diagnosis मानने या किसी एक test score को learner की पूरी क्षमता समझने जैसी गलतियाँ हो सकती हैं।
 
 ### Developmental monitoring
 
@@ -67,7 +67,7 @@ focus_keyword: "autism screening diagnosis assessment"
 
 **Question (6–8 marks): Explain how an educator should use observations and screening information when a concern arises.**
 
-**Answer —** Educator factual information share करता है, screening result को सही तरह समझाता है और appropriate referral में सहायता करता है। वह अकेले diagnosis नहीं करता।
+**Answer:** Educator factual information share करता है, screening result को सही तरह समझाता है और appropriate referral में सहायता करता है। वह अकेले diagnosis नहीं करता।
 
 ### Practical steps
 

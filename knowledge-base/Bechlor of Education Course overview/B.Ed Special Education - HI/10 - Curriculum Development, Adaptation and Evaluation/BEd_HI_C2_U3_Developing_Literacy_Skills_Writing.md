@@ -44,7 +44,7 @@ Deaf और hard-of-hearing learners के लिए writing development का
 - **Language knowledge:** ideas, vocabulary, sentence structure और narrative को किसी accessible language में विकसित करना।
 - **Print/orthographic awareness:** अक्षरों, शब्दों, spelling conventions और punctuation की पहचान।
 - **Visual-motor coordination:** जहाँ handwriting लक्ष्य हो, वहाँ visual forms और hand movements का समन्वय।
-- **Fine-motor skills:** pencil/pen का उपयोग, grip और motor control—हालाँकि writing के लिए typing या assistive input भी उपयुक्त हो सकता है।
+- **Fine-motor skills:** pencil/pen का उपयोग, grip और motor control: हालाँकि writing के लिए typing या assistive input भी उपयुक्त हो सकता है।
 - **Planning and sequencing:** ideas को क्रम में रखना तथा message को reader के लिए स्पष्ट बनाना।
 - **Purpose and audience:** यह समझना कि writing किसे और किस उद्देश्य से पढ़नी है।
 
@@ -119,7 +119,7 @@ Learner को अलग-अलग purposes और genres का अभ्या
 
 - Learner को पहले ideas discuss या plan करने का accessible तरीका दें।
 - Longer compositions के लिए paragraph frames या sequence maps उपयोग करें।
-- Feedback को specific रखें—जैसे “इस paragraph में एक example और जोड़ें”—न कि केवल “गलत”।
+- Feedback को specific रखें, जैसे “इस paragraph में एक example और जोड़ें”, न कि केवल “गलत”।
 - Technology जैसे word processor, speech-to-text या spelling support का उपयोग task और objective के अनुसार करें।
 - धीरे-धीरे support adjust करें और learner की voice/meaning को बनाए रखें।
 
@@ -133,7 +133,7 @@ Assessment में यह स्पष्ट करें कि difficulty id
 
 ### प्रश्न: Bilingual strategies writing को कैसे support करती हैं?
 
-**उत्तर:** Bilingual writing instruction learner की accessible/stronger language—जैसे ISL—और written language के बीच ideas और meaning का पुल बनाती है। उदाहरण के लिए, learner पहले ISL में किसी घटना का वर्णन कर सकता है, फिर teacher के साथ ideas को written Hindi/English sentences में रूपांतरित कर सकता है।
+**उत्तर:** Bilingual writing instruction learner की accessible/stronger language, जैसे ISL, और written language के बीच ideas और meaning का पुल बनाती है। उदाहरण के लिए, learner पहले ISL में किसी घटना का वर्णन कर सकता है, फिर teacher के साथ ideas को written Hindi/English sentences में रूपांतरित कर सकता है।
 
 Useful strategies:
 - writing topic पर ISL या preferred language में brainstorming;

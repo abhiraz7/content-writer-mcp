@@ -51,7 +51,7 @@ Findings को meaningful, measurable goals और practical teaching decisions
 - **Select a meaningful goal:** Learner की age, aspirations, essential access और educational objectives के आधार पर priority तय करें।
 - **Separate skill and access barriers:** क्या learner concept नहीं जानता, या instructions/materials तक पहुँच कठिन है?
 - **Choose a practical strategy:** Demonstration, explicit teaching, AAC, written steps या environmental adjustment में से goal के अनुसार चुनें।
-- **Define evidence:** कौन-सा observable change progress दिखाएगा—accuracy, independence, communication या task completion?
+- **Define evidence:** कौन-सा observable change progress दिखाएगा: accuracy, independence, communication या task completion?
 - **Review:** Learner feedback और performance के आधार पर goal या support update करें।
 
 ## Define curriculum-based assessment and stakeholder input (4–5 marks)

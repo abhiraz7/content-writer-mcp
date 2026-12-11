@@ -14,7 +14,7 @@ focus_keyword: "assistive technology hardware software"
 
 # Assistive Technology: Hardware and Software for Developmental Disabilities
 
-## प्रश्न: Developmental disabilities वाले विद्यार्थियों के लिए Assistive Technology के hardware और software का उपयोग समझाइए। (15 marks — Explain)
+## प्रश्न: Developmental disabilities वाले विद्यार्थियों के लिए Assistive Technology के hardware और software का उपयोग समझाइए। (15 marks: Explain)
 
 **Intro:** **Assistive Technology (AT)** ऐसे products, equipment, software और services को शामिल करती है जो व्यक्ति की communication, learning, mobility, access या participation में मदद करते हैं। Tool का चयन learner की diagnosed condition के आधार पर अकेले नहीं, बल्कि functional goal और actual barrier को देखकर किया जाता है।
 
@@ -35,7 +35,7 @@ focus_keyword: "assistive technology hardware software"
 
 ### Selection, Training and Review
 
-**SETT Framework** में Student, Environments, Tasks और Tools को साथ देखकर decision लिया जाता है। शिक्षक पहले learner की strengths और need identify करता है, फिर उस setting तथा task का विश्लेषण करता है जिसमें participation चाहिए; उसके बाद उपयुक्त tools का trial करता है। Device खरीद लेना पर्याप्त नहीं—learner, family और staff को use, troubleshooting और backup method का प्रशिक्षण चाहिए।
+**SETT Framework** में Student, Environments, Tasks और Tools को साथ देखकर decision लिया जाता है। शिक्षक पहले learner की strengths और need identify करता है, फिर उस setting तथा task का विश्लेषण करता है जिसमें participation चाहिए; उसके बाद उपयुक्त tools का trial करता है। Device खरीद लेना पर्याप्त नहीं: learner, family और staff को use, troubleshooting और backup method का प्रशिक्षण चाहिए।
 
 ### Worked Example
 

@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # F1 - Supportive Skill Training (Functional Academic Skills, Assistive Technologies and Other ECC Components)
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 6, Hours: 180.

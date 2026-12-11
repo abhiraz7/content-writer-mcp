@@ -18,7 +18,7 @@ focus_keyword: "autism neurodiversity paradigm"
 
 **Question (8 marks): Explain the neurodiversity paradigm and its implications for education.**
 
-**Answer —** **Neurodiversity** का अर्थ है कि लोगों के brain, information processing और communication styles में प्राकृतिक विविधता होती है। **Neurodiversity paradigm** autism को केवल difficulties की सूची से नहीं देखता; यह learner की strengths, disability-related support needs और environment की भूमिका को साथ में समझता है।
+**Answer:** **Neurodiversity** का अर्थ है कि लोगों के brain, information processing और communication styles में प्राकृतिक विविधता होती है। **Neurodiversity paradigm** autism को केवल difficulties की सूची से नहीं देखता; यह learner की strengths, disability-related support needs और environment की भूमिका को साथ में समझता है।
 
 ### Main principles
 
@@ -26,7 +26,7 @@ focus_keyword: "autism neurodiversity paradigm"
 2. **Strengths-based planning:** किसी learner की visual memory, pattern recognition या गहरी रुचि को सीखने में जोड़ा जा सकता है, लेकिन दूसरी support needs को अनदेखा नहीं करना चाहिए।
 3. **Environmental barriers:** अत्यधिक noise, अस्पष्ट instruction, तेज़ transitions और केवल oral response की अपेक्षा access को कठिन बना सकती है।
 4. **Learner agency:** उम्र और communication needs के अनुसार learner को goals, preferred communication और accommodations पर बोलने का अवसर देना चाहिए।
-5. **Meaningful goals:** Support का उद्देश्य communication, safety, learning, participation और self-determination में सुधार है—सिर्फ conventional behaviour दिखाना नहीं।
+5. **Meaningful goals:** Support का उद्देश्य communication, safety, learning, participation और self-determination में सुधार है: सिर्फ conventional behaviour दिखाना नहीं।
 6. **Disability support:** Neurodiversity का अर्थ वास्तविक distress, daily-living challenges या आवश्यक सहायता से इनकार करना नहीं है।
 
 ### Worked Example
@@ -39,7 +39,7 @@ focus_keyword: "autism neurodiversity paradigm"
 
 **Question (4–5 marks): Differentiate between a deficit-only approach and a neurodiversity-affirming approach.**
 
-**Answer —** Deficit-only approach मुख्यतः व्यक्ति की difficulties पर ध्यान देती है। Neurodiversity-affirming approach strengths, support needs और environmental barriers को साथ देखती है।
+**Answer:** Deficit-only approach मुख्यतः व्यक्ति की difficulties पर ध्यान देती है। Neurodiversity-affirming approach strengths, support needs और environmental barriers को साथ देखती है।
 
 | Basis | Deficit-only approach | Neurodiversity-affirming approach |
 |---|---|---|
@@ -55,7 +55,7 @@ focus_keyword: "autism neurodiversity paradigm"
 
 **Question (6–8 marks): Explain how a special educator can apply strengths-based planning and self-determination.**
 
-**Answer —** **Self-determination** यानी व्यक्ति का अपने goals और decisions में भाग लेना। Strengths-based planning learner की रुचियों और उपयोगी skills से शुरुआत करती है, फिर आवश्यक support तय करती है।
+**Answer:** **Self-determination** यानी व्यक्ति का अपने goals और decisions में भाग लेना। Strengths-based planning learner की रुचियों और उपयोगी skills से शुरुआत करती है, फिर आवश्यक support तय करती है।
 
 ### Classroom actions
 

@@ -14,7 +14,7 @@ focus_keyword: "assistive technology and devices"
 
 # Assistive Technology: Concept, Definition and Assistive Devices
 
-## प्रश्न: Assistive Technology और Assistive Devices की परिभाषा दीजिए। इनके उपयोग और चयन में ध्यान देने योग्य बातें समझाइए। (10 marks — Explain)
+## प्रश्न: Assistive Technology और Assistive Devices की परिभाषा दीजिए। इनके उपयोग और चयन में ध्यान देने योग्य बातें समझाइए। (10 marks: Explain)
 
 **Intro:** **Assistive Technology (AT)** उन products, equipment, software और संबंधित services को कहा जाता है जो किसी व्यक्ति की functioning, independence और participation को बनाए रखने या बेहतर करने में मदद करते हैं। **Assistive Device (AD)** वह specific tool या product है जिसका उपयोग किसी कार्यात्मक जरूरत को पूरा करने के लिए किया जाता है। उदाहरण के लिए, communication board, adapted pencil grip, screen reader और speech-generating device अलग-अलग needs को support करते हैं।
 

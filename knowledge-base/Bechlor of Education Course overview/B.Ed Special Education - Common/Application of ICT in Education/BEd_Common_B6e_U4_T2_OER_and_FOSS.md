@@ -23,7 +23,7 @@ focus_keyword: "OER FOSS education"
 
 ## Open Educational Resources: Meaning
 
-**Open Educational Resources (OER)** learning, teaching and research materials हैं जो public domain में उपलब्ध हों या open licence के अंतर्गत जारी किए गए हों, ताकि अनुमति की शर्तों के अनुसार उन्हें बिना लागत access, reuse, adapt और redistribute किया जा सके। UNESCO की Recommendation on OER इस परिभाषा में material के format और medium दोनों को शामिल करती है। OER textbook, lesson plan, video, image, question bank, simulation, audio resource या full course हो सकता है। **हर free-to-view file OER नहीं है**—reuse या adaptation की अनुमति licence से तय होती है।
+**Open Educational Resources (OER)** learning, teaching and research materials हैं जो public domain में उपलब्ध हों या open licence के अंतर्गत जारी किए गए हों, ताकि अनुमति की शर्तों के अनुसार उन्हें बिना लागत access, reuse, adapt और redistribute किया जा सके। UNESCO की Recommendation on OER इस परिभाषा में material के format और medium दोनों को शामिल करती है। OER textbook, lesson plan, video, image, question bank, simulation, audio resource या full course हो सकता है। **हर free-to-view file OER नहीं है**: reuse या adaptation की अनुमति licence से तय होती है।
 
 OER का उद्देश्य केवल पैसे बचाना नहीं है। Open licensing teachers और institutions को resource contextualise करने, local language translation बनाने, accessible alternative तैयार करने और improved version साझा करने का अवसर देती है। Special education में यह उपयोगी है क्योंकि materials को Braille-ready text, captions, simplified layout, local examples या AAC-compatible content में बदलने की आवश्यकता पड़ सकती है।
 
@@ -53,7 +53,7 @@ Accessibility के लिए captions की correctness, transcript, alternat
 
 **Free and Open Source Software** ऐसे software को संदर्भित करता है जिसका source code licence के अनुसार उपलब्ध होता है और जिसे use, inspect, modify या redistribute करने की permissions दी जाती हैं। “Free” यहाँ अक्सर freedom/permission की ओर संकेत करता है; कई FOSS tools cost-free भी होते हैं, लेकिन free of charge और open source अलग अवधारणाएँ हैं। Proprietary software free download पर उपलब्ध हो सकता है, फिर भी उसका source code और modification rights खुले नहीं होते।
 
-FOSS के संभावित लाभ में licensing cost कम होना, customisation की संभावना, community support, open file formats और vendor lock-in का कम होना शामिल हैं। लेकिन FOSS हमेशा zero-cost नहीं होता—installation, configuration, training, security updates, hosting और support के लिए resources चाहिए होते हैं। Community-maintained project में support availability product के अनुसार अलग हो सकती है।
+FOSS के संभावित लाभ में licensing cost कम होना, customisation की संभावना, community support, open file formats और vendor lock-in का कम होना शामिल हैं। लेकिन FOSS हमेशा zero-cost नहीं होता: installation, configuration, training, security updates, hosting और support के लिए resources चाहिए होते हैं। Community-maintained project में support availability product के अनुसार अलग हो सकती है।
 
 Educational uses में office suites, learning platforms, audio/video tools, screen readers या accessibility utilities, image editors, programming tools और content management systems शामिल हो सकते हैं। School को licence compatibility, maintenance, security, usability, local language support और assistive technology compatibility जाँचना चाहिए। Technical team न हो तो managed service या supported product अधिक व्यावहारिक हो सकता है।
 

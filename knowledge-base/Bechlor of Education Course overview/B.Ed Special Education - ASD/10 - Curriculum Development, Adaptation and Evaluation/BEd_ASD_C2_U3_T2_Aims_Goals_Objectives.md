@@ -74,7 +74,7 @@ Necessary accommodation हटाना अपने-आप independence का 
 
 **Individualised Education Plan (IEP)** learner की current performance, goals, teaching strategies और required supports को एक written plan में जोड़ता है। IEP objective learner की actual profile और curriculum expectations के बीच संबंध बनाता है।
 
-यदि class objective scientific understanding है, तो learner typed response, diagram, AAC या oral explanation से concept दिखा सकता है—जहाँ response mode intended learning को सही ढंग से दर्शाता हो। यदि objective handwriting है, तो typing उस skill का पूरा assessment नहीं करेगी।
+यदि class objective scientific understanding है, तो learner typed response, diagram, AAC या oral explanation से concept दिखा सकता है: जहाँ response mode intended learning को सही ढंग से दर्शाता हो। यदि objective handwriting है, तो typing उस skill का पूरा assessment नहीं करेगी।
 
 Objectives छोटे और measurable हों, लेकिन इतने narrow भी न हों कि वे wider learning purpose से कट जाएँ। यदि learner एक context में skill हासिल करता है, तो जहाँ relevant हो उसे नए examples, people या settings में उपयोग करने के अवसर भी plan करें।
 
@@ -104,4 +104,4 @@ Reviewing objectives also involves checking access. If a learner misses the firs
 
 - CAST. [Universal Design for Learning Guidelines: Set Meaningful Goals](https://udlguidelines.cast.org/action-expression/strategy-development/goals/).
 - CAST. [UDL Tips for Developing Learning Goals](https://www.cast.org/resources/tips-articles/udl-tips-developing-learning-goals/).
-- U.S. Department of Education, IDEA. [Sec. 300.320 — Definition of individualized education program](https://sites.ed.gov/idea/regs/b/d/300.320).
+- U.S. Department of Education, IDEA. [Sec. 300.320: Definition of individualized education program](https://sites.ed.gov/idea/regs/b/d/300.320).

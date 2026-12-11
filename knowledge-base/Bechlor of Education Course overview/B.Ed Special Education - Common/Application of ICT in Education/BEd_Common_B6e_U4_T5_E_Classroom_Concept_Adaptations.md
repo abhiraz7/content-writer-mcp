@@ -29,7 +29,7 @@ E-classroom में teacher slides, digital text, video, simulation, quiz, sha
 
 ## Core Principles of an Inclusive E-Classroom
 
-पहला principle है **multiple means of representation**—information को learner की access needs के अनुसार text, audio, captions, diagram, tactile representation या demonstration में उपलब्ध कराना। दूसरा है **multiple means of action and expression**—learner अपनी understanding को writing, speech, symbol selection, accessible digital artefact या alternate input के माध्यम से व्यक्त कर सके। तीसरा है engagement में लचीलापन—clear purpose, choice, feedback, predictable routines और meaningful participation।
+पहला principle है **multiple means of representation**: information को learner की access needs के अनुसार text, audio, captions, diagram, tactile representation या demonstration में उपलब्ध कराना। दूसरा है **multiple means of action and expression**: learner अपनी understanding को writing, speech, symbol selection, accessible digital artefact या alternate input के माध्यम से व्यक्त कर सके। तीसरा है engagement में लचीलापन: clear purpose, choice, feedback, predictable routines और meaningful participation।
 
 ये principles सभी format देने की बाध्यता नहीं बनाते। हर option learning goal से संबंधित होना चाहिए। यदि objective data interpretation है, तो written paragraph और recorded explanation दोनों विकल्प हो सकते हैं, बशर्ते rubric में evidence-based reasoning का standard समान हो।
 
@@ -45,7 +45,7 @@ Platform navigation keyboard से संभव हो, buttons labelled हो
 
 Blind learner screen reader, refreshable Braille display, OCR, accessible e-book, keyboard shortcuts और audio description का उपयोग कर सकता है। Low-vision learner magnification, contrast adjustment, large print या repositionable display पसंद कर सकता है। Teacher shared screen पर केवल “यहाँ देखिए” कहने के बजाय object, chart axis, symbol या cursor action का वर्णन करे।
 
-Slides में reading order और headings accessible हों। Images, diagrams और graphs की description conceptually useful होनी चाहिए—सिर्फ “एक diagram है” नहीं, बल्कि कौन-से relationships या data values महत्वपूर्ण हैं। Mathematical notation और tables के लिए accessible format की अलग जाँच करनी पड़ सकती है। Learner को answer submit करने के लिए keyboard navigation या alternate input का मौका दें।
+Slides में reading order और headings accessible हों। Images, diagrams और graphs की description conceptually useful होनी चाहिए: सिर्फ “एक diagram है” नहीं, बल्कि कौन-से relationships या data values महत्वपूर्ण हैं। Mathematical notation और tables के लिए accessible format की अलग जाँच करनी पड़ सकती है। Learner को answer submit करने के लिए keyboard navigation या alternate input का मौका दें।
 
 ## Adaptations for Hearing Impairment
 
@@ -75,7 +75,7 @@ Multiple disabilities में access methods combine करने की आ�
 
 E-classroom में teacher को participation के multiple modes देने चाहिए: speaking, typing, chat, poll, AAC, drawing या project submission. Students को peers के विचारों पर प्रतिक्रिया देने का अवसर मिले। Participation का मूल्यांकन camera presence या typing speed से नहीं, बल्कि relevant learning evidence से करें।
 
-Assessment platform accessible हो और accommodation learning construct के अनुरूप हो। Learner को instructions समझने, navigation सीखने और practice attempt देने का समय मिलना चाहिए। Data analytics को context के साथ देखें—low score inaccessible question या network problem का परिणाम भी हो सकता है।
+Assessment platform accessible हो और accommodation learning construct के अनुरूप हो। Learner को instructions समझने, navigation सीखने और practice attempt देने का समय मिलना चाहिए। Data analytics को context के साथ देखें: low score inaccessible question या network problem का परिणाम भी हो सकता है।
 
 ## Infrastructure, Safety and Privacy
 

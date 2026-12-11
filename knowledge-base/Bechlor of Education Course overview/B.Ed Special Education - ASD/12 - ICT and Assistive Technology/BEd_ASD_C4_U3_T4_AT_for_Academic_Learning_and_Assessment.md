@@ -14,7 +14,7 @@ focus_keyword: "assistive technology academic learning"
 
 # Assistive Technology for Academic Learning and Evaluation: Reading, Writing and Mathematics
 
-## प्रश्न: Reading, writing और mathematics में Assistive Technology की भूमिका समझाइए। Academic assessment में इनके उचित उपयोग पर चर्चा कीजिए। (15 marks — Discuss)
+## प्रश्न: Reading, writing और mathematics में Assistive Technology की भूमिका समझाइए। Academic assessment में इनके उचित उपयोग पर चर्चा कीजिए। (15 marks: Discuss)
 
 **Intro:** Academic learning में Assistive Technology (AT) उन बाधाओं को कम करती है जो learner को text पढ़ने, विचार लिखने, गणितीय संबंध समझने या अपनी knowledge दिखाने से रोकती हैं। Tool को specific task से match करना चाहिए। **Access to learning** और **evidence of learning** में अंतर स्पष्ट रखना जरूरी है।
 
@@ -53,7 +53,7 @@ Digital quiz का गलत उत्तर concept difficulty, inaccessible c
 
 ### Worked Example: Science Assessment
 
-विद्यार्थी को plant growth के stages समझाने हैं। वह accessible diagram पर labels लगाता है और digital text से stages की explanation लिखता है। Teacher sequence, relevant vocabulary और cause-effect explanation जाँचता है—handwriting speed नहीं। अगर sentence structure भी target है, तो writing skill को अलग objective के रूप में सिखाया और assess किया जाता है।
+विद्यार्थी को plant growth के stages समझाने हैं। वह accessible diagram पर labels लगाता है और digital text से stages की explanation लिखता है। Teacher sequence, relevant vocabulary और cause-effect explanation जाँचता है: handwriting speed नहीं। अगर sentence structure भी target है, तो writing skill को अलग objective के रूप में सिखाया और assess किया जाता है।
 
 **Conclusion:** Academic AT learner को knowledge तक पहुँचने और उसे व्यक्त करने में मदद करती है। उचित selection learner profile, task और assessment objective से होता है; success accuracy, understanding और fair access से जाँची जाती है।
 

@@ -14,16 +14,16 @@ focus_keyword: "PEERS social skills autism"
 
 # Social Skills Training and PEERS
 
-## प्रश्न: Social skills training और PEERS programme को समझाइए। इनके methods, उपयोग तथा ethical considerations का वर्णन कीजिए। (10 marks — Explain)
+## प्रश्न: Social skills training और PEERS programme को समझाइए। इनके methods, उपयोग तथा ethical considerations का वर्णन कीजिए। (10 marks: Explain)
 
-**Intro:** **Social skills training** में specific interaction skills को clear explanation, modelling, rehearsal और supported practice से सिखाया जाता है। Goal learner की अपनी priority से जुड़ा होना चाहिए—जैसे group activity join करना, clarification माँगना, disagreement handle करना या boundary communicate करना। उद्देश्य हर autistic person को conventional social style में ढालना नहीं, बल्कि reciprocal communication और meaningful participation support करना है।
+**Intro:** **Social skills training** में specific interaction skills को clear explanation, modelling, rehearsal और supported practice से सिखाया जाता है। Goal learner की अपनी priority से जुड़ा होना चाहिए: जैसे group activity join करना, clarification माँगना, disagreement handle करना या boundary communicate करना। उद्देश्य हर autistic person को conventional social style में ढालना नहीं, बल्कि reciprocal communication और meaningful participation support करना है।
 
 ### Social Skills Training की Methods
 
 1. **Explicit instruction:** Hidden expectations को clear language में समझाएँ। Conversation turn, invitation या disagreement का अर्थ context के अनुसार बदल सकता है; conventions को universal rule न बनाएं।
 2. **Modelling and video examples:** Interaction का example दिखाकर words, timing और possible responses पर चर्चा करें। Privacy का ध्यान रखें और scripted response को हर परिस्थिति में अनिवार्य न करें।
 3. **Role-play:** Group project में role पूछना, misunderstanding clarify करना या unwanted invitation refuse करना practice किया जा सकता है। Errors humiliation या punishment का कारण न बनें।
-4. **Feedback and reflection:** Specific, respectful feedback दें—जैसे clear question पूछना या help request करना। Learner का comfort और दूसरे participant का response भी review करें।
+4. **Feedback and reflection:** Specific, respectful feedback दें: जैसे clear question पूछना या help request करना। Learner का comfort और दूसरे participant का response भी review करें।
 5. **Generalisation:** Natural settings में authentic practice दें। Role-play में success अपने-आप friendship या inclusion की guarantee नहीं।
 
 ### PEERS Programme
@@ -41,7 +41,7 @@ Social learning में eye contact force करना, harmless stimming र�
 
 ### Worked Example: Joining a Shared-Interest Group
 
-एक young adult board-game group join करना चाहता है, पर game के बीच में शामिल होने का तरीका unsure है। Teacher कई options role-play करता है—organiser को advance message, seat उपलब्ध है या नहीं पूछना, या पहले एक round observe करना। Learner अपनी पसंद का तरीका चुनता है। Visit के बाद team learner के अनुभव और group के response को review करती है। यदि group welcoming नहीं है, तो समाधान learner को और training देना ही नहीं; दूसरा group या inclusion action भी विकल्प हैं।
+एक young adult board-game group join करना चाहता है, पर game के बीच में शामिल होने का तरीका unsure है। Teacher कई options role-play करता है: organiser को advance message, seat उपलब्ध है या नहीं पूछना, या पहले एक round observe करना। Learner अपनी पसंद का तरीका चुनता है। Visit के बाद team learner के अनुभव और group के response को review करती है। यदि group welcoming नहीं है, तो समाधान learner को और training देना ही नहीं; दूसरा group या inclusion action भी विकल्प हैं।
 
 **Conclusion:** Social skills training और PEERS specific social learning goals के लिए उपयोगी हो सकते हैं जब वे respectful, goal-based और evidence-informed हों। Success superficial conformity से नहीं, meaningful participation, self-advocacy, reciprocal interaction और learner experience से evaluate करनी चाहिए।
 

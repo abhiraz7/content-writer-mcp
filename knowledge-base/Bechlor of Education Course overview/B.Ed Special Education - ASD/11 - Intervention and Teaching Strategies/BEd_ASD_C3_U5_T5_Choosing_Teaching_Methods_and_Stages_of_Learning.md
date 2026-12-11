@@ -14,7 +14,7 @@ focus_keyword: "choosing teaching methods autism"
 
 # Considerations for Learning and Teaching Methods in ASD
 
-## प्रश्न: Autistic learners के लिए teaching method चुनते समय किन बातों पर विचार करना चाहिए? Stages of learning और individual/group teaching की भूमिका स्पष्ट कीजिए। (15 marks — Discuss)
+## प्रश्न: Autistic learners के लिए teaching method चुनते समय किन बातों पर विचार करना चाहिए? Stages of learning और individual/group teaching की भूमिका स्पष्ट कीजिए। (15 marks: Discuss)
 
 **Intro:** हर autistic learner, subject और context के लिए एक ही method suitable नहीं होता। Teaching method का चयन **learning objective, current performance, communication/sensory access, setting और progress evidence** से होना चाहिए। Educator explicit instruction, visual supports, task analysis, naturalistic learning और group work को goal के अनुसार combine कर सकता है।
 

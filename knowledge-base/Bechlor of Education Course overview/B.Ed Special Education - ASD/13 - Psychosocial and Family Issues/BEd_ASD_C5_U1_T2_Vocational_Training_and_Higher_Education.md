@@ -16,7 +16,7 @@ focus_keyword: "autism vocational training"
 
 **Question (8 marks): Compare vocational training and higher education as pathways to adulthood for autistic learners.**
 
-**Intro:** Vocational training practical और occupation-specific skills पर अधिक केंद्रित होती है; higher education किसी academic या professional qualification की ओर ले जाती है। दोनों रास्ते उपयोगी हो सकते हैं—choice learner के interests, strengths और goals से तय होनी चाहिए।
+**Intro:** Vocational training practical और occupation-specific skills पर अधिक केंद्रित होती है; higher education किसी academic या professional qualification की ओर ले जाती है। दोनों रास्ते उपयोगी हो सकते हैं: choice learner के interests, strengths और goals से तय होनी चाहिए।
 
 | आधार | Vocational training | Higher education |
 |---|---|---|

@@ -18,7 +18,7 @@ focus_keyword: "ASD definition and causes"
 
 **Question (6–8 marks): Define Autism Spectrum Disorder (ASD) and describe its main features.**
 
-**Answer —** **Autism Spectrum Disorder (ASD)** एक neurodevelopmental condition है। इसका मतलब है कि मस्तिष्क के विकास और उससे जुड़े काम करने के तरीकों में शुरुआती जीवन से अंतर दिखाई देता है। ASD में social communication और social interaction के तरीके तथा restricted or repetitive behaviour, interests या activities के patterns प्रमुख होते हैं। व्यक्ति की पहचान developmental history और clinical assessment से की जाती है।
+**Answer:** **Autism Spectrum Disorder (ASD)** एक neurodevelopmental condition है। इसका मतलब है कि मस्तिष्क के विकास और उससे जुड़े काम करने के तरीकों में शुरुआती जीवन से अंतर दिखाई देता है। ASD में social communication और social interaction के तरीके तथा restricted or repetitive behaviour, interests या activities के patterns प्रमुख होते हैं। व्यक्ति की पहचान developmental history और clinical assessment से की जाती है।
 
 ### Main features
 
@@ -35,7 +35,7 @@ focus_keyword: "ASD definition and causes"
 
 **Question (10 marks): Explain the aetiology of ASD and distinguish risk factors from a single cause.**
 
-**Answer —** **Aetiology** का अर्थ किसी condition के कारणों या उसके विकसित होने से जुड़े factors का अध्ययन है। ASD की aetiology जटिल है। Research genetic और early developmental influences की भूमिका दिखाती है; अधिकतर autistic व्यक्तियों के लिए एक ही, स्पष्ट कारण बताना सम्भव नहीं होता।
+**Answer:** **Aetiology** का अर्थ किसी condition के कारणों या उसके विकसित होने से जुड़े factors का अध्ययन है। ASD की aetiology जटिल है। Research genetic और early developmental influences की भूमिका दिखाती है; अधिकतर autistic व्यक्तियों के लिए एक ही, स्पष्ट कारण बताना सम्भव नहीं होता।
 
 ### Contributing factors
 
@@ -55,7 +55,7 @@ focus_keyword: "ASD definition and causes"
 
 **Question (4–5 marks): Differentiate between prevalence and incidence in autism research.**
 
-**Answer —** Epidemiology का अर्थ population में health conditions के distribution और patterns का अध्ययन है। **Prevalence** बताती है कि किसी निश्चित समय या अवधि में population में कुल कितने लोग condition के साथ रह रहे हैं। **Incidence** तय अवधि में सामने आए नए cases पर ध्यान देती है।
+**Answer:** Epidemiology का अर्थ population में health conditions के distribution और patterns का अध्ययन है। **Prevalence** बताती है कि किसी निश्चित समय या अवधि में population में कुल कितने लोग condition के साथ रह रहे हैं। **Incidence** तय अवधि में सामने आए नए cases पर ध्यान देती है।
 
 | Basis | Prevalence | Incidence |
 |---|---|---|
@@ -70,7 +70,7 @@ focus_keyword: "ASD definition and causes"
 
 **Question (6–8 marks): Discuss why ASD prevalence estimates differ between populations and studies.**
 
-**Answer —** **Prevalence estimate** किसी population में ASD के अनुमानित प्रचलन को दर्शाता है। WHO की 2025 fact sheet के अनुसार, 2021 के global estimate में लगभग **1 in 127 people** autistic थे। अलग-अलग studies के reported estimates अलग हो सकते हैं क्योंकि assessment access, population, age group और methods समान नहीं होते।
+**Answer:** **Prevalence estimate** किसी population में ASD के अनुमानित प्रचलन को दर्शाता है। WHO की 2025 fact sheet के अनुसार, 2021 के global estimate में लगभग **1 in 127 people** autistic थे। अलग-अलग studies के reported estimates अलग हो सकते हैं क्योंकि assessment access, population, age group और methods समान नहीं होते।
 
 ### Why estimates vary
 
@@ -89,7 +89,7 @@ focus_keyword: "ASD definition and causes"
 - **Observe function:** learner किस task में सफल होता है और किस setting में मदद चाहिए, इसे specific रूप में दर्ज करें।
 - **Make instructions accessible:** multi-step oral instructions को छोटे steps, written cues या visual checklist में बदलें।
 - **Prepare for transitions:** timetable या activity बदलने से पहले सूचना दें।
-- **Respect communication:** gestures, pictures, writing या **Augmentative and Alternative Communication (AAC)**—यानी बोलने के अलावा communication के सहायक या वैकल्पिक तरीके—का उपयोग करने का अवसर दें।
+- **Respect communication:** gestures, pictures, writing या **Augmentative and Alternative Communication (AAC)**, यानी बोलने के अलावा communication के सहायक या वैकल्पिक तरीके, का उपयोग करने का अवसर दें।
 - **Individualise support:** diagnosis के आधार पर एक ही strategy सब पर लागू न करें; वास्तविक participation और learning पर उसका असर देखें।
 
 ## Quick Revision

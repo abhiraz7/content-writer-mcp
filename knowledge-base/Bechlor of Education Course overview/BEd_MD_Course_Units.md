@@ -1,6 +1,6 @@
-# B.Ed. Special Education (MD) — Course Units
+# B.Ed. Special Education (MD): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Multiple Disabilities (MD)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Multiple Disabilities (MD)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the MD specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Identification of Disability & Assessment of Needs
-Course code:   C1 (MD)   Credits: 02   Hours: 60
+Course code: C1 (MD) Credits: 02 Hours: 60
 #### Unit 1: Introduction to Multiple Disabilities
 - 1.1 Basic Anatomy- Skeletal, Muscular, Nervous System
 - 1.2 Concept of Impairment, Disability and Handicap, ICF
@@ -73,7 +73,7 @@ functional communication in classroom and home activities to enhance
 communicative skills of children with Multiple Disabilities)
 
 ## C2 - Curriculum Development, Adaptation and Evaluation
-Course code: C2 (MD)   Credits: 02   Hours: 60
+Course code: C2 (MD) Credits: 02 Hours: 60
 #### Unit 1: Curriculum and Its’ Designing
 - 1.1. Curriculum-Concept, Types and Models
 - 1.2. Approaches and Steps for Curriculum designing
@@ -110,7 +110,7 @@ Resources)
 - 5.5. Challenges in Curricular Evaluation
 
 ## C3 - Intervention and Teaching Strategies
-Course code:   C3 (MD)   Credits: 02   Hours: 60
+Course code: C3 (MD) Credits: 02 Hours: 60
 #### Unit 1: Early Intervention
 - 1.1 Concepts, principles of early intervention and importance of brain plasticity
 - 1.2 Teaching self help skills, feeding and oro-motor skills
@@ -149,7 +149,7 @@ Techniques
 - 5.5 O&M
 
 ## C4 - ICT & Assistive Technology
-Course code: C4 (MD)   Credits: 02   Hours: 60
+Course code: C4 (MD) Credits: 02 Hours: 60
 #### Unit 1: Introduction to Assistive Technology (AT)
 - 1.1 Concept, Definition and the Importance of AT
 - 1.2 History of Assistive Technology
@@ -177,7 +177,7 @@ Personalization with AT, AT Solutions for Multiple Disabilities within UDL
 - 4.1 Concept, Meaning and Definitions of Social Communication, Orientation and
 Mobility
 - 4.2 Prerequisites, Importance, Functions, Types and/or Modes of Communications
-- 4.3 Assistive Listening Devices, Assistive Mobility Devises, Use of Social Media , Use
+- 4.3 Assistive Listening Devices, Assistive Mobility Devises, Use of Social Media, Use
 of Browser
 - 4.4 Technology in Sports, Dance, Drama and Music
 - 4.5 AAC, O&M (maintenance of Listening aids, Visual aids, Mobility cane, use of
@@ -187,7 +187,7 @@ Cars and Other mobility equipment)
 - 5.1 Orientation to Computers, parts of computers, programmes in computer,
 Orientation to use of tablets and mobile phones.
 - 5.2 Development and dissemination of Audio materials and resources, Application of
-computer in teaching (digital instructions, CAI) , Introduction to AI
+computer in teaching (digital instructions, CAI), Introduction to AI
 - 5.3 Application of technology in the classroom (smart board, Portable reading devices,
 Magnifiers, CCTV voice output devices)
 - 5.4 Alternate input devises (Sensors, Joy sticks, Switches, Mouse, Key board, Head
@@ -197,7 +197,7 @@ Digital Accessible Information Systems (DAISY)
 display, Braille embosser, Mobile screen reader tools)
 
 ## C5 - Psychosocial and Family Issues
-Course code: C5 (MD)   Credits: 02   Hours: 60
+Course code: C5 (MD) Credits: 02 Hours: 60
 #### Unit 1: Attitudes and Stress
 - 1.1 Attitudes of self (PWD), family & Community, Child Protection Policy, POCSO Act
 - 1.2 Attitude change and basic theories (cognitive dissonance theory)
@@ -231,35 +231,33 @@ Self Help Group/ Political participation
 - 5.5 Information and Communication - Website/ Open source
 
 ## E1 - Disability & Inclusion
-Course Code E 1 (MD)   Credits: 02   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code E 1 (MD) Credits: 02 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Disability Specialisation
-Course Code: E 2 (MD)   Credits: 05   Hours: 150
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E 2 (MD) Credits: 05 Hours: 150
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Lesson Planning, Development of TLM and Teaching
-E3 (MD) Group Teaching   Credits: 3   Hours: 90
-*(Practical course — no units in the RCI syllabus.)*
+E3 (MD) Group Teaching Credits: 3 Hours: 90
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Subject Teaching in Regular Schools
-Course Code E4 (MD))   Credits 6   Hours 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code E4 (MD)) Credits 6 Hours 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Supportive Skill Training- Assistive Technology, Other Accessibility Measures
-Course Code: F1 (MD)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (MD) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Internship in Disability Specialisation
-Course Code: F2 (MD)   Credits: 10   Hours: 300
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (MD) Credits: 10 Hours: 300
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship at Inclusive School
-Course code: F3 (MD)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course code: F3 (MD) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship in Other Disability Special School
-Course code: F4 (MD)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
-
-
+Course code: F4 (MD) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*

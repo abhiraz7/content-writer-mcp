@@ -18,7 +18,7 @@ focus_keyword: "autism gastrointestinal health"
 
 **Question (10 marks): Discuss gastrointestinal and autoimmune health concerns in autistic learners and explain the educator’s role.**
 
-**Answer —** Autistic learners को भी बाकी बच्चों की तरह समय पर physical healthcare की जरूरत होती है। कुछ को gut-related symptoms, feeding difficulties या दूसरी health conditions हो सकती हैं, लेकिन ऐसी condition का autism के साथ होना यह साबित नहीं करता कि autism ने उसे पैदा किया है।
+**Answer:** Autistic learners को भी बाकी बच्चों की तरह समय पर physical healthcare की जरूरत होती है। कुछ को gut-related symptoms, feeding difficulties या दूसरी health conditions हो सकती हैं, लेकिन ऐसी condition का autism के साथ होना यह साबित नहीं करता कि autism ने उसे पैदा किया है।
 
 ### Gastrointestinal (GI) symptoms
 
@@ -28,7 +28,7 @@ focus_keyword: "autism gastrointestinal health"
 
 - **Common symptoms:** Constipation, diarrhoea, reflux, abdominal pain, nausea, bloating या bowel routine में बदलाव।
 - **Possible effects:** Discomfort के कारण food intake, sleep, attendance, concentration या classroom participation प्रभावित हो सकते हैं।
-- **Observation:** कब symptom दिखा, कितनी देर रहा, किस activity/meal के आसपास हुआ और learner ने क्या बताया—ये facts दर्ज करें।
+- **Observation:** कब symptom दिखा, कितनी देर रहा, किस activity/meal के आसपास हुआ और learner ने क्या बताया: ये facts दर्ज करें।
 - **Support:** आवश्यक toilet access, privacy, break option और family communication उपलब्ध कराएँ। Persistent symptoms की clinical assessment educator की जिम्मेदारी नहीं, पर referral में सहयोग किया जा सकता है।
 
 ### Feeding differences and nutrition
@@ -40,7 +40,7 @@ focus_keyword: "autism gastrointestinal health"
 
 ### Autoimmune conditions
 
-**Autoimmune condition** वह health condition है जिसमें immune system—शरीर की infection से रक्षा करने वाली प्रणाली—अपने ही tissues पर प्रतिक्रिया करता है।
+**Autoimmune condition** वह health condition है जिसमें immune system, शरीर की infection से रक्षा करने वाली प्रणाली, अपने ही tissues पर प्रतिक्रिया करता है।
 
 - **Meaning:** Autoimmune conditions में immune system शरीर के अपने tissues पर प्रतिक्रिया करता है। Type 1 diabetes, coeliac disease और autoimmune thyroid disease जैसे उदाहरणों की clinical assessment तथा management अलग-अलग होते हैं।
 - **Co-occurrence:** Autism और autoimmune/physical health conditions एक ही व्यक्ति में साथ हो सकती हैं; इससे causation सिद्ध नहीं होता।
@@ -63,7 +63,7 @@ focus_keyword: "autism gastrointestinal health"
 
 **Question (4–5 marks): Explain how an educator should document a possible physical-health concern.**
 
-**Answer —** Record में अनुमान के बजाय यह लिखें कि क्या देखा गया, किस समय और setting में हुआ, learner ने क्या बताया और उसका activity पर क्या असर पड़ा।
+**Answer:** Record में अनुमान के बजाय यह लिखें कि क्या देखा गया, किस समय और setting में हुआ, learner ने क्या बताया और उसका activity पर क्या असर पड़ा।
 
 1. **Observed change:** क्या नया या अलग हुआ?
 2. **Timing and context:** कब, कहाँ और भोजन, physical activity या किसी अन्य event के आसपास हुआ?
@@ -95,7 +95,7 @@ focus_keyword: "autism gastrointestinal health"
 
 ## Sources
 
-- NICE. [Autism spectrum disorder in under 19s: recognition, referral and diagnosis](https://www.nice.org.uk/guidance/cg128/chapter/Recommendations) — medical history and coexisting conditions.
-- NICE. [Autism spectrum disorder in under 19s: support and management](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations) — physical disorders, gastrointestinal symptoms, feeding and nutrition.
-- NICE. [Assessment and diagnosis quality statement](https://www.nice.org.uk/guidance/qs51/chapter/quality-statement-2-assessment-and-diagnosis) — coexisting physical and mental health conditions.
+- NICE. [Autism spectrum disorder in under 19s: recognition, referral and diagnosis](https://www.nice.org.uk/guidance/cg128/chapter/Recommendations): medical history and coexisting conditions.
+- NICE. [Autism spectrum disorder in under 19s: support and management](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations): physical disorders, gastrointestinal symptoms, feeding and nutrition.
+- NICE. [Assessment and diagnosis quality statement](https://www.nice.org.uk/guidance/qs51/chapter/quality-statement-2-assessment-and-diagnosis): coexisting physical and mental health conditions.
 - World Health Organization. [Autism](https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders).

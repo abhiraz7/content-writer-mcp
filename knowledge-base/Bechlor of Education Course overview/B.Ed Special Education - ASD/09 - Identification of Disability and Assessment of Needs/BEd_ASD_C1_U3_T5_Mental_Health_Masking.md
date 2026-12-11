@@ -18,7 +18,7 @@ focus_keyword: "autism mental health masking"
 
 **Question (10 marks): Discuss depression, anxiety, OCD, masking and camouflaging in autistic learners and explain appropriate school support.**
 
-**Answer —** Autistic व्यक्तियों को depression, anxiety या Obsessive-Compulsive Disorder (OCD) जैसी mental-health conditions हो सकती हैं, लेकिन ये autism के समान नहीं हैं और हर autistic learner में मौजूद नहीं होतीं। **Masking/camouflaging** का अर्थ है सामाजिक अपेक्षाओं के अनुसार अपने natural communication, movement या support needs को छिपाने या बदलने की कोशिश। यह अपने-आप psychiatric diagnosis नहीं है।
+**Answer:** Autistic व्यक्तियों को depression, anxiety या Obsessive-Compulsive Disorder (OCD) जैसी mental-health conditions हो सकती हैं, लेकिन ये autism के समान नहीं हैं और हर autistic learner में मौजूद नहीं होतीं। **Masking/camouflaging** का अर्थ है सामाजिक अपेक्षाओं के अनुसार अपने natural communication, movement या support needs को छिपाने या बदलने की कोशिश। यह अपने-आप psychiatric diagnosis नहीं है।
 
 ### Depression
 
@@ -73,7 +73,7 @@ focus_keyword: "autism mental health masking"
 
 **Question (8 marks): Explain how educators should respond to mental-health concerns while respecting privacy and professional boundaries.**
 
-**Answer —** Educator diagnosis नहीं करता, लेकिन noticeable changes को गंभीरता से ले सकता है, learner की बात सुन सकता है, school barriers की समीक्षा कर सकता है और जरूरत पर appropriate referral में सहयोग दे सकता है।
+**Answer:** Educator diagnosis नहीं करता, लेकिन noticeable changes को गंभीरता से ले सकता है, learner की बात सुन सकता है, school barriers की समीक्षा कर सकता है और जरूरत पर appropriate referral में सहयोग दे सकता है।
 
 ### Practical steps
 
@@ -84,7 +84,7 @@ focus_keyword: "autism mental health masking"
 5. **Refer appropriately:** Persistent symptoms, substantial functional impact या learner की help request पर qualified mental-health assessment में सहयोग करें।
 6. **Respond to immediate risk:** Self-harm, suicide या immediate safety concern की बात को गंभीरता से लें। School safeguarding/crisis procedure follow करें, responsible adult/emergency support से संपर्क करें और सुरक्षित handover सुनिश्चित करें।
 
-School accommodations—जैसे predictable schedule, accessible communication, achievable catch-up plan और trusted adult तक पहुँच—clinical treatment का विकल्प नहीं हैं। OCD के लिए CBT/Exposure and Response Prevention (ERP) जैसे interventions trained professionals द्वारा दिए जाते हैं; teacher को treatment की नकल नहीं करनी चाहिए।
+School accommodations, जैसे predictable schedule, accessible communication, achievable catch-up plan और trusted adult तक पहुँच, clinical treatment का विकल्प नहीं हैं। OCD के लिए CBT/Exposure and Response Prevention (ERP) जैसे interventions trained professionals द्वारा दिए जाते हैं; teacher को treatment की नकल नहीं करनी चाहिए।
 
 ## Quick Revision
 
@@ -92,12 +92,12 @@ School accommodations—जैसे predictable schedule, accessible communicat
 - **Anxiety:** Context और uncertainty distress बढ़ा सकते हैं; access और predictability मदद कर सकते हैं।
 - **OCD:** Obsessions/compulsions; routine preference या stimming के समान नहीं।
 - **Masking/camouflaging:** अनुभव व्यक्ति-विशिष्ट; visible compliance wellbeing की गारंटी नहीं।
-- **Educator’s role:** Observe, listen, support access, protect privacy and refer—diagnose नहीं।
+- **Educator’s role:** Observe, listen, support access, protect privacy and refer: diagnose नहीं।
 
 ## Sources
 
-- NICE. [Autism spectrum disorder in under 19s: support and management](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations) — coexisting anxiety/depression and adapted support.
-- NICE. [Obsessive-compulsive disorder and body dysmorphic disorder: treatment](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations) — OCD assessment and evidence-based treatment.
+- NICE. [Autism spectrum disorder in under 19s: support and management](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations): coexisting anxiety/depression and adapted support.
+- NICE. [Obsessive-compulsive disorder and body dysmorphic disorder: treatment](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations): OCD assessment and evidence-based treatment.
 - National Institute of Mental Health. [Depression](https://www.nimh.nih.gov/health/topics/depression).
 - National Institute of Mental Health. [Anxiety Disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders).
 - Cage, E. & Troxell-Whitman, Z. (2019). [Understanding the Reasons, Contexts and Costs of Camouflaging for Autistic Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC6457667/).

@@ -94,8 +94,8 @@ Hashu Advani College of Special Education का B.Ed (HI) classroom-observation
 
 ## Resources
 
-- [RCI B.Ed Special Education curriculum, 2024–25 — ASD E1 (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/202507101475915263.pdf) — official curriculum.
-- [Classroom Teaching Observation template — Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf) — Indian institutional observation record; not an ASD-specific mandated form.
-- [Special school visit file for B.Ed. in Hindi — DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM) — university-specific visit-file illustration.
+- [RCI B.Ed Special Education curriculum, 2024–25: ASD E1 (PDF)](https://cdnbbsr.s3waas.gov.in/s34f4eeef3a8c90dfceaddd5c6d64e4ebb/uploads/2025/07/202507101475915263.pdf): official curriculum.
+- [Classroom Teaching Observation template: Hashu Advani College of Special Education, B.Ed (HI), PDF](https://www.hashuadvanismarak.org/hacse/pdf/templates/e-1-task-3-class-observation-sem-i.pdf): Indian institutional observation record; not an ASD-specific mandated form.
+- [Special school visit file for B.Ed. in Hindi: DN ONLINE ACADEMY](https://www.youtube.com/watch?v=_9pY_V84oXM): university-specific visit-file illustration.
 
 पूरे RCI ASD E1 के चारों strands दिखाने वाला अलग YouTube demonstration इस session में verify नहीं हुआ।

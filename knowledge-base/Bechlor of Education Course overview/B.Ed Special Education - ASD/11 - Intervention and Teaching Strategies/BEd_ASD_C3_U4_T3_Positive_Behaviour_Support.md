@@ -14,14 +14,14 @@ focus_keyword: "positive behaviour support autism"
 
 # Positive Behaviour Support
 
-## प्रश्न: Positive Behaviour Support (PBS) का अर्थ समझाइए। Functional Behaviour Assessment और proactive support की भूमिका स्पष्ट कीजिए। (15 marks — Explain)
+## प्रश्न: Positive Behaviour Support (PBS) का अर्थ समझाइए। Functional Behaviour Assessment और proactive support की भूमिका स्पष्ट कीजिए। (15 marks: Explain)
 
 **Intro:** **Positive Behaviour Support (PBS)** एक individualised, evidence-informed approach है जिसका उद्देश्य quality of life, communication, participation और autonomy बढ़ाना है। यह केवल challenging behaviour रोकने की तकनीक नहीं है। PBS व्यक्ति की needs और environment को समझता है, preventable barriers को कम करता है और meaningful alternative skills सिखाता है।
 
 ### Behaviour को Context में समझना
 
 1. **Behaviour as communication:** Task से हटना, materials दूर करना या distress दिखाना confusion, pain, sensory overload, fatigue या break की जरूरत से जुड़ा हो सकता है। Surface behaviour से intention का अनुमान नहीं लगाना चाहिए।
-2. **Observable record:** क्या हुआ, कब हुआ, task क्या था, कौन-सी directions दी गईं और बाद में क्या response मिला—इसे factual तरीके से दर्ज करें।
+2. **Observable record:** क्या हुआ, कब हुआ, task क्या था, कौन-सी directions दी गईं और बाद में क्या response मिला: इसे factual तरीके से दर्ज करें।
 3. **Learner voice:** Speech, gesture, picture, writing या AAC से learner की preference, discomfort और help/break requests समझें।
 4. **Environmental factors:** Noise, unclear directions, excessive copying, sudden transitions या difficult task को review करें। समस्या हमेशा learner के skill में नहीं होती।
 
@@ -68,7 +68,7 @@ Support plan में target concern का observable description, assessment-
 - **ABC:** antecedent, observable behaviour, consequence।
 - **Proactive support:** clear instruction, accessible environment, choice और communication।
 - **Replacement skill:** उसी need के लिए effective alternative।
-- **Evaluation:** safety, wellbeing, communication और participation—सिर्फ behaviour frequency नहीं।
+- **Evaluation:** safety, wellbeing, communication और participation: सिर्फ behaviour frequency नहीं।
 
 ## References
 

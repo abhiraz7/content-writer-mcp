@@ -16,6 +16,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # F1 - Supportive Skill Training - Assistive Technology, Other Accessibility Measures
 
-Practical course — no units in the RCI syllabus.
+Practical course: no units in the RCI syllabus.
 
 Credits: 4, Hours: 120.

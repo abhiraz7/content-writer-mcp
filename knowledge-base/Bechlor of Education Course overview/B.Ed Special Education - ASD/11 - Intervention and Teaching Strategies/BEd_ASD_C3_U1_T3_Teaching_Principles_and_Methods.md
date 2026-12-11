@@ -14,7 +14,7 @@ focus_keyword: "teaching methods autism"
 
 # Principles of Teaching and Teaching Methods
 
-## प्रश्न: Discuss the principles of teaching and explain major methods used with autistic learners. (10 marks — Discuss)
+## प्रश्न: Discuss the principles of teaching and explain major methods used with autistic learners. (10 marks: Discuss)
 
 **Intro:** **Effective teaching** में clear objective, accessible explanation, planned practice और learning की जाँच शामिल है। शिक्षक पहले यह देखता है कि learner क्या जानता है, उसे किस प्रकार की information समझ आती है और task में कौन-सी बाधाएँ हैं। **Concrete, iconic, representational और symbolic** रूपों से एक concept को अलग-अलग तरीकों से प्रस्तुत किया जा सकता है। ये उपयोगी विकल्प हैं, कोई ऐसा fixed sequence नहीं जिसे हर learner को एक ही तरह पूरा करना हो।
 
@@ -28,7 +28,7 @@ focus_keyword: "teaching methods autism"
 
 ### Multisensory method
 
-**Multisensory teaching:** relevant senses और response modes का उद्देश्यपूर्ण उपयोग होता है—देखना, सुनना, बोलना, touch, movement या materials की manipulation। सभी senses को एक साथ stimulate करना लक्ष्य नहीं। यदि बहुत सारे sounds, colours और objects distraction बढ़ाते हैं तो उन्हें कम करें। *Eg: fraction सीखने के लिए roti का model, picture और 1/2 symbol इस्तेमाल करना।*
+**Multisensory teaching:** relevant senses और response modes का उद्देश्यपूर्ण उपयोग होता है: देखना, सुनना, बोलना, touch, movement या materials की manipulation। सभी senses को एक साथ stimulate करना लक्ष्य नहीं। यदि बहुत सारे sounds, colours और objects distraction बढ़ाते हैं तो उन्हें कम करें। *Eg: fraction सीखने के लिए roti का model, picture और 1/2 symbol इस्तेमाल करना।*
 
 ### Playway method
 

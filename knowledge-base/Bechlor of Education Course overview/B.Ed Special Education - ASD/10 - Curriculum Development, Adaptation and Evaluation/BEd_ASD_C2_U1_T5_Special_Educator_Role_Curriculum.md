@@ -28,7 +28,7 @@ Goals curriculum requirements और learner की actual needs के बी�
 
 ### Curriculum adaptation and accessibility
 
-**Accommodation** में learning goal वही रखते हुए access या response का तरीका बदला जाता है—जैसे written instructions, extra processing time, AAC या typed response। **Modification** में expected content या learning goal में substantive change किया जाता है, जब assessment evidence और educational plan इसकी जरूरत दिखाएँ। Teacher demonstration, visual support, assistive technology और task breakdown को objective तथा learner profile के अनुसार चुनता है।
+**Accommodation** में learning goal वही रखते हुए access या response का तरीका बदला जाता है: जैसे written instructions, extra processing time, AAC या typed response। **Modification** में expected content या learning goal में substantive change किया जाता है, जब assessment evidence और educational plan इसकी जरूरत दिखाएँ। Teacher demonstration, visual support, assistive technology और task breakdown को objective तथा learner profile के अनुसार चुनता है।
 
 ### IEP and team collaboration
 

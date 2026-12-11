@@ -1,6 +1,6 @@
-# B.Ed. Special Education (ID) — Course Units
+# B.Ed. Special Education (ID): Course Units
 
-*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024 — Intellectual Disability (ID)*
+*Source: RCI B.Ed.Spl.Ed. Curriculum Framework 2024: Intellectual Disability (ID)*
 
 Common course units (A1-A5 Foundation/Pedagogy, B1-B6 Core & Elective, D1-D3
 Enrichment, G Employability Skills) are shared across all specializations and
@@ -9,7 +9,7 @@ covers only the units specific to the ID specialization: the C series
 (disability-specific core) and the E/F series (practicum/internship).
 
 ## C1 - Identification of Disability and Assessment of Needs
-Course code: C1 (ID)   Credits: 02   Hours: 60
+Course code: C1 (ID) Credits: 02 Hours: 60
 #### Unit 1: Intellectual Disability - Nature and Needs
 - 1.1 Historic Perspective of Intellectual Disability (ID)
 - 1.2 Definitions of Intellectual Disability, National and International –e.g. ICD-10,
@@ -70,7 +70,7 @@ of family.
 programming with the multidisciplinary team.
 
 ## C2 - Curriculum Designing, Adaptation and Evaluation
-Course code: C2 (ID)   Credits: 02   Hours 60
+Course code: C2 (ID) Credits: 02 Hours 60
 #### Unit 1: Curriculum Designing
 - 1.1 Meaning, Definition, Concept and Principles of Curriculum
 - 1.2 Types and Approaches of Curriculum Designing
@@ -114,7 +114,7 @@ disability (SwID)
 SwID.
 
 ## C3 - Intervention and Teaching Strategies
-Course Code: C3 (ID)   Credits: 2   Hours: 60
+Course Code: C3 (ID) Credits: 2 Hours: 60
 #### Unit 1: Early Intervention
 - 1.1 Concept, Significance, Rationale, Scope, Advantages of Early Intervention
 - 1.2 Types of Early Intervention
@@ -132,7 +132,7 @@ associated conditions
 - 3.1 Stages of Learning
 - 3.2 Principles of Teaching
 - 3.3 Multi-sensory Approaches –e.g. Montessori Method, Fernald
-VAKT Method , Orton - Gillingham Method
+VAKT Method, Orton - Gillingham Method
 - 3.4. Teaching Strategies & methods– Task Analysis, Chaining, Shaping,
 Modelling,
 Prompting, Fading and Reinforcement, Role Play, Play Way
@@ -159,8 +159,8 @@ Language andHearing Disorders and Intervention
 Craft, Music, Drama, Dance and movement, Sports.)
 
 ## C4 - Information & Communication Technology (ICT) and Assistive Technology
-Course code: C4 (ID)   Credits:02   Hours: 60
-#### Unit 1 : Educational Technology
+Course code: C4 (ID) Credits:02 Hours: 60
+#### Unit 1: Educational Technology
 - 1.1. Educational technology – definition, meaning, scope and current trends.
 - 1.2. Use of technology and multi media in teaching learning environment
 - 1.3. Assistive technology -hardware and software in supporting students with
@@ -203,8 +203,8 @@ writing and Evaluation
 - 5.5 Implications for inclusion
 
 ## C5 - Psycho-social and Family Aspects
-Course code: C5 (ID)   Credits:02   Hours: 60
-#### Unit 1 : Psychological aspects
+Course code: C5 (ID) Credits:02 Hours: 60
+#### Unit 1: Psychological aspects
 - 1.1. Psychological aspects – definition, meaning and concept.
 - 1.2. Myths and misconception related to intellectual disability.
 - 1.3. Role of special educator in ensuring psychological wellbeing and promoting self-
@@ -243,35 +243,33 @@ interventions
 mobilization.
 
 ## E1 - Disability and Inclusion
-Course Code E1 (ID)   Credits: 02   Hours: 60
-*(Practical course — no units in the RCI syllabus.)*
+Course Code E1 (ID) Credits: 02 Hours: 60
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E2 - Disability Specialisation
-Course Code: E 2   Credits: 05   Hours: 150
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: E 2 Credits: 05 Hours: 150
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E3 - Lesson Planning, Development of TLM and Teaching
-E3 (ID) Group Teaching   Credits: 3   Hours: 90
-*(Practical course — no units in the RCI syllabus.)*
+E3 (ID) Group Teaching Credits: 3 Hours: 90
+*(Practical course: no units in the RCI syllabus.)*
 
 ## E4 - Subject Teaching in Regular Schools
-Course Code E4 (ID)   Credits 6   Hours 180
-*(Practical course — no units in the RCI syllabus.)*
+Course Code E4 (ID) Credits 6 Hours 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F1 - Supportive Skill Training - Assistive Technology, Other Accessibility Measures
-Course Code: F1 (ID)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F1 (ID) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F2 - Internship in Disability Specialisation
-Course Code: F2 (ID)   Credits: 10   Hours: 300
-*(Practical course — no units in the RCI syllabus.)*
+Course Code: F2 (ID) Credits: 10 Hours: 300
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F3 - Internship at Inclusive School
-Course code: F3 (ID)   Credits: 6   Hours: 180
-*(Practical course — no units in the RCI syllabus.)*
+Course code: F3 (ID) Credits: 6 Hours: 180
+*(Practical course: no units in the RCI syllabus.)*
 
 ## F4 - Internship in Other Disability Special School
-Course Code: F4 (ID)   Credits: 4   Hours: 120
-*(Practical course — no units in the RCI syllabus.)*
-
-
+Course Code: F4 (ID) Credits: 4 Hours: 120
+*(Practical course: no units in the RCI syllabus.)*

@@ -14,7 +14,7 @@ focus_keyword: "blended learning autism"
 
 # Blended Learning to Meet the Learner’s Needs
 
-## प्रश्न: Blended learning क्या है? Learner needs के अनुसार इसके models, लाभ और planning considerations समझाइए। (10 marks — Explain)
+## प्रश्न: Blended learning क्या है? Learner needs के अनुसार इसके models, लाभ और planning considerations समझाइए। (10 marks: Explain)
 
 **Intro:** **Blended learning** में face-to-face teaching और planned digital activities को एक shared learning objective के लिए जोड़ा जाता है। यह केवल classroom में device चलाना या homework के लिए link भेजना नहीं है। Online और in-person हिस्सों की roles अलग हो सकती हैं, पर वे एक ही learning sequence का हिस्सा होने चाहिए।
 
@@ -49,6 +49,6 @@ Learner class से पहले accessible explanation और worked example �
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education — A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
 - CAST. (2024). *Universal Design for Learning Guidelines, Version 3.0*. https://udlguidelines.cast.org/
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/

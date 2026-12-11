@@ -14,14 +14,14 @@ focus_keyword: "AAC autism speech language therapy"
 
 # Speech-Language Therapy and Augmentative and Alternative Communication
 
-## प्रश्न: Speech-language therapy और Augmentative and Alternative Communication (AAC) की भूमिका समझाइए। AAC के प्रकार, assessment और classroom use बताइए। (15 marks — Explain)
+## प्रश्न: Speech-language therapy और Augmentative and Alternative Communication (AAC) की भूमिका समझाइए। AAC के प्रकार, assessment और classroom use बताइए। (15 marks: Explain)
 
 **Intro:** Communication का अर्थ केवल बोलना नहीं है। व्यक्ति requests, refusals, questions, information, feelings और choices speech, gestures, writing, signs, pictures या communication device से व्यक्त कर सकता है। **Speech-language therapy** communication, language और relevant होने पर speech goals पर काम करती है। **AAC** speech को supplement कर सकता है या जरूरत के अनुसार alternative communication route दे सकता है।
 
 ### Speech, Language और Social Communication
 
 - **Speech:** spoken sounds और words का production।
-- **Language:** meaning को समझना और व्यक्त करना—vocabulary, grammar तथा sentence structure सहित।
+- **Language:** meaning को समझना और व्यक्त करना: vocabulary, grammar तथा sentence structure सहित।
 - **Social communication:** interaction के दौरान information exchange, clarification, turn management और misunderstanding repair करना।
 
 ये domains जुड़े हैं लेकिन समान नहीं। Fluent speech वाला learner भी implied language या rapid topic change समझने में कठिनाई अनुभव कर सकता है; दूसरे learner को concept समझ आता है लेकिन spoken response बनाना कठिन होता है। Assessment में receptive language, expressive communication और functional participation की strengths तथा needs देखें।

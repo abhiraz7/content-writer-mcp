@@ -20,11 +20,11 @@ Vocational curriculum learner को career explore करने, job-related sk
 
 ### Vocational assessment
 
-**Task analysis** job को observable steps में बाँटना है—जैसे labels पढ़ना, items sort करना, stock count करना और completion check करना। Learner की interests और existing skills समझें, varied job samples दें, और noise, instructions, shift timing, supervisor communication, transport तथा safety demands का असर देखें। Learner की career preferences और acceptable support options को planning में शामिल करें।
+**Task analysis** job को observable steps में बाँटना है: जैसे labels पढ़ना, items sort करना, stock count करना और completion check करना। Learner की interests और existing skills समझें, varied job samples दें, और noise, instructions, shift timing, supervisor communication, transport तथा safety demands का असर देखें। Learner की career preferences और acceptable support options को planning में शामिल करें।
 
 ### Technical and work skills
 
-Technical skills में occupation-specific procedures और quality standards शामिल हैं, जैसे data entry, cooking, horticulture, inventory, craft या digital design। Work routines में schedule पढ़ना, task शुरू करना, materials तैयार करना, काम पूरा करना और error report करना शामिल हो सकता है। Communication skills—clarification, help request और feedback समझना—तथा safety procedures भी सिखाएँ।
+Technical skills में occupation-specific procedures और quality standards शामिल हैं, जैसे data entry, cooking, horticulture, inventory, craft या digital design। Work routines में schedule पढ़ना, task शुरू करना, materials तैयार करना, काम पूरा करना और error report करना शामिल हो सकता है। Communication skills, clarification, help request और feedback समझना, तथा safety procedures भी सिखाएँ।
 
 ### Teaching methods
 
@@ -35,7 +35,7 @@ Demonstration और guided practice से सही procedure दिखाए�
 - **Competitive integrated employment:** सामान्य workplace में competitively paid job।
 - **Supported employment:** Job matching, training, job coaching या ongoing support के साथ employment।
 - **Customized employment:** Learner की strengths/support needs और employer की real business needs के बीच role match करना।
-- **Other routes:** Apprenticeship, internship, vocational course, higher education या self-employment—learner goals और opportunities के अनुसार।
+- **Other routes:** Apprenticeship, internship, vocational course, higher education या self-employment: learner goals और opportunities के अनुसार।
 
 ### Workplace accommodations and retention
 

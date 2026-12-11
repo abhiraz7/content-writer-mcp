@@ -14,7 +14,7 @@ focus_keyword: "self regulation technology autism"
 
 # Enabling Optimum Support Through Technology, Including Self-Regulation
 
-## प्रश्न: Technology self-regulation में किस प्रकार सहायता कर सकती है? प्रमुख tools, उदाहरण और सावधानियाँ समझाइए। (10 marks — Explain)
+## प्रश्न: Technology self-regulation में किस प्रकार सहायता कर सकती है? प्रमुख tools, उदाहरण और सावधानियाँ समझाइए। (10 marks: Explain)
 
 **Intro:** **Self-regulation** में व्यक्ति अपनी जरूरतों को पहचानता है, attention और effort को व्यवस्थित करता है, sensory या emotional demand का सामना करता है और लक्ष्य के अनुसार काम की योजना बनाता है। इसका अर्थ केवल शांत बैठना या adult की हर बात मानना नहीं है। Technology routine, communication, time management और environment को अधिक manageable बना सकती है।
 
@@ -33,7 +33,7 @@ focus_keyword: "self regulation technology autism"
 
 ### Responsible Use
 
-Technology का उद्देश्य autonomy और meaningful participation बढ़ाना है, लगातार surveillance या external compliance नहीं। Mood, location या behaviour data तभी collect करें जब स्पष्ट जरूरत हो; privacy सुरक्षित रखें। School को unnecessary noise और inaccessible routines जैसे environmental barriers भी बदलने चाहिए—सारी जिम्मेदारी learner पर न डालें।
+Technology का उद्देश्य autonomy और meaningful participation बढ़ाना है, लगातार surveillance या external compliance नहीं। Mood, location या behaviour data तभी collect करें जब स्पष्ट जरूरत हो; privacy सुरक्षित रखें। School को unnecessary noise और inaccessible routines जैसे environmental barriers भी बदलने चाहिए: सारी जिम्मेदारी learner पर न डालें।
 
 **Conclusion:** Self-regulation support में technology के साथ communication, predictable routines और environmental adjustments जुड़ने चाहिए। सफल tool वह है जो learner के वास्तविक goal को support करे और जिसकी effectiveness learner feedback तथा participation से जाँची जाए।
 

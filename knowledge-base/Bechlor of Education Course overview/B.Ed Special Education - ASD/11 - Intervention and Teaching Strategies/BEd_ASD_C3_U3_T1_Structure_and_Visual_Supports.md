@@ -14,7 +14,7 @@ focus_keyword: "visual supports autism"
 
 # Using Structure and Visual Supports: Principles, Needs and Importance
 
-## प्रश्न: Structured teaching और visual supports का अर्थ समझाइए। इनके principles, need और importance स्पष्ट कीजिए। (10 marks — Explain)
+## प्रश्न: Structured teaching और visual supports का अर्थ समझाइए। इनके principles, need और importance स्पष्ट कीजिए। (10 marks: Explain)
 
 **Intro:** **Structured teaching** में space, time, materials और task expectations को व्यवस्थित किया जाता है ताकि learner समझ सके कि क्या करना है, कहाँ शुरू करना है और काम पूरा होने पर अगला step क्या होगा। Autism education में यह दृष्टिकोण TEACCH approach से जुड़ा है। **Visual supports** photographs, objects, symbols, written words, schedules, maps और checklists के जरिए information को visible बनाते हैं।
 
@@ -36,7 +36,7 @@ focus_keyword: "visual supports autism"
 
 ### Principles for Effective Use
 
-- **Purpose first:** पहले पहचानें कि barrier क्या है—sequence, transition, choice, directions या finished-work routine।
+- **Purpose first:** पहले पहचानें कि barrier क्या है: sequence, transition, choice, directions या finished-work routine।
 - **Comprehensible format:** वही object, photograph, symbol या text चुनें जिसे learner समझता है।
 - **Point of use:** support वहीं रखें जहाँ उसकी जरूरत होगी, जैसे handwashing steps sink के पास।
 - **Simple layout:** essential information प्रमुख रखें और unnecessary decoration से बचें।
@@ -46,7 +46,7 @@ focus_keyword: "visual supports autism"
 
 ### Worked Example: Independent Work System
 
-Learner को vocabulary cards sort करने, picture matching और छोटी written activity के तीन tasks करने हैं। Teacher labelled trays और छोटी checklist देता है। Finished tray बताती है कि पूरा काम कहाँ रखना है। शुरू में model दिया जाता है; फिर देखा जाता है कि learner स्वयं checklist check करता है या नहीं। यदि वह लिखित task पर रुकता है, तो teacher instruction, motor demand और workload जाँचता है—सिर्फ reminder नहीं दोहराता।
+Learner को vocabulary cards sort करने, picture matching और छोटी written activity के तीन tasks करने हैं। Teacher labelled trays और छोटी checklist देता है। Finished tray बताती है कि पूरा काम कहाँ रखना है। शुरू में model दिया जाता है; फिर देखा जाता है कि learner स्वयं checklist check करता है या नहीं। यदि वह लिखित task पर रुकता है, तो teacher instruction, motor demand और workload जाँचता है: सिर्फ reminder नहीं दोहराता।
 
 **Conclusion:** Visual supports का मूल्य उनके दिखाई देने में नहीं, बल्कि समझ, transition, communication और functional participation में उनके असर से तय होता है। जरूरत के अनुसार support को adapt करें और learner को स्वयं उसका उपयोग करना सिखाएँ।
 
@@ -55,7 +55,7 @@ Learner को vocabulary cards sort करने, picture matching और छ�
 - **Structured teaching:** space, time, task और materials व्यवस्थित करना।
 - **Visual supports:** visible information से directions, choices और sequence स्पष्ट करना।
 - **Principles:** purpose, comprehension, point-of-use, clear layout और explicit teaching।
-- **Evaluation:** learner cue पहचानता है, action लेता है या clarification माँगता है—इसे observe करें।
+- **Evaluation:** learner cue पहचानता है, action लेता है या clarification माँगता है: इसे observe करें।
 
 ## References
 

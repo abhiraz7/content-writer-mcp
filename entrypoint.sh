@@ -1,43 +1,30 @@
 #!/usr/bin/env bash
-# Runs once per container start, before the MCP server itself. Pulls the exam-notes
-# knowledge base (question-factory's Automation/knowledge-base subtree) onto the
-# persistent /data volume, and makes the app's own data dirs (_backups/_staging/etc)
-# point into that same volume so they survive redeploys - /app is rebuilt from the
-# image on every deploy, /data isn't.
+# Fetches question-factory (topic bank, prompts, published notes) and starts the server.
+# The checkout is read-only: submissions go through the GitHub API with GIT_KB_TOKEN.
 set -euo pipefail
 
-DATA_DIR="/data"
-QF_DIR="$DATA_DIR/question-factory"
-
-if [ -n "${GIT_KB_TOKEN:-}" ]; then
-  AUTH_URL="https://x-access-token:${GIT_KB_TOKEN}@github.com/bugignore/question-factory.git"
-else
-  AUTH_URL="https://github.com/bugignore/question-factory.git"
-  echo "WARNING: GIT_KB_TOKEN not set - clone will be read-only, apply_updates/delete_note's git-sync will fail to push." >&2
-fi
-
-git config --global user.email "content-writer-mcp@bot.local"
-git config --global user.name "content-writer-mcp bot"
-git config --global --add safe.directory "$QF_DIR"
+export QF_DIR="${QF_DIR:-/data/question-factory}"
+export QF_AUTO_PULL=1
 
 if [ ! -d "$QF_DIR/.git" ]; then
-  echo "Cloning question-factory into $QF_DIR..."
-  git clone "$AUTH_URL" "$QF_DIR"
-else
-  echo "Pulling latest question-factory..."
-  git -C "$QF_DIR" pull --rebase --autostash || echo "WARNING: pull failed, continuing with existing checkout" >&2
+  git clone --depth 1 https://github.com/bugignore/question-factory.git "$QF_DIR"
+fi
+if [ -z "${GIT_KB_TOKEN:-}" ]; then
+  echo "WARNING: GIT_KB_TOKEN not set - submitting notes and questions will fail." >&2
 fi
 
-# Keep the remote URL current (token can be rotated via the host's secret store + redeploy).
-git -C "$QF_DIR" remote set-url origin "$AUTH_URL"
-
-export KB_ROOT="$QF_DIR/Automation/knowledge-base"
-
-for d in _backups _staging _staging_quiz _imported_quiz _quiz_index; do
-  mkdir -p "$DATA_DIR/$d"
-  rm -rf "/app/$d"
-  ln -s "$DATA_DIR/$d" "/app/$d"
-done
+# Course notes live in their own repository, so what the server writes survives a restart.
+if [ -n "${KB_REPO:-}" ]; then
+  # the token is read from the environment on each use, never written to disk
+  git config --global credential.helper '!f() { echo username=x-access-token; echo "password=${KB_TOKEN:-$GIT_KB_TOKEN}"; }; f'
+  git config --global user.name content-writer-mcp
+  git config --global user.email content-writer-mcp@users.noreply.github.com
+  if [ ! -d /data/kb/.git ]; then
+    git clone --depth 1 "https://github.com/$KB_REPO.git" /data/kb
+  fi
+  export KB_ROOT="/data/kb/${KB_SUBDIR:-knowledge-base}"
+  export KB_GIT_SYNC=1
+fi
 
 cd /app
 exec python server.py

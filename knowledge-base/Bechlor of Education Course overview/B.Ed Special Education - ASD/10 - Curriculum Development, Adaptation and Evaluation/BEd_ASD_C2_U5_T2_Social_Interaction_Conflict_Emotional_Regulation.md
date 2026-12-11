@@ -37,7 +37,7 @@ Social interaction में communication, shared activities, negotiation औ�
 
 ### Worked Example
 
-Group project में materials को लेकर disagreement होता है। Teacher roles और turn rules स्पष्ट करता है, दोनों learners की बात सुनता है और material-use schedule तय करता है। यदि bullying या unsafe behaviour हो, तो उसे केवल “conflict” कहकर दोनों पर समान जिम्मेदारी नहीं डालनी चाहिए। इस तरह safety, fairness और communication—तीनों को साथ रखा जाता है।
+Group project में materials को लेकर disagreement होता है। Teacher roles और turn rules स्पष्ट करता है, दोनों learners की बात सुनता है और material-use schedule तय करता है। यदि bullying या unsafe behaviour हो, तो उसे केवल “conflict” कहकर दोनों पर समान जिम्मेदारी नहीं डालनी चाहिए। इस तरह safety, fairness और communication: तीनों को साथ रखा जाता है।
 
 ## Explain emotional regulation and stress management (10 marks)
 
@@ -58,7 +58,7 @@ Group project में materials को लेकर disagreement होता 
 ### Stress management
 
 - **Prevention:** Predictable routines, clear instructions, advance notice, manageable workload और sensory adjustments।
-- **In-the-moment support:** Break, quiet space, movement, reduced verbal demands या trusted adult—learner की preference के अनुसार।
+- **In-the-moment support:** Break, quiet space, movement, reduced verbal demands या trusted adult: learner की preference के अनुसार।
 - **Co-regulation:** Adult calm, clear communication, personal space और simple options देकर support करता है।
 - **Recovery and review:** Distress के बाद context, triggers और helpful supports की समीक्षा करें, बिना learner को blame किए।
 

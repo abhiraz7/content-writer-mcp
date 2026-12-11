@@ -48,7 +48,7 @@ focus_keyword: "curriculum designing hearing impairment"
 | **Core curriculum** | सभी learners के लिए आवश्यक मुख्य learning areas, जैसे literacy, numeracy और science |
 | **Co-curriculum** | sports, art, music, clubs, assemblies और planned extracurricular learning |
 
-Hearing Impairment (HI) वाले learner के लिए hidden curriculum के नियम—जैसे group discussion में कब बोलना है या activity का अगला step क्या है—स्पष्ट रूप से समझाने पड़ सकते हैं। Null curriculum पर विचार करते समय यह भी देखें कि sign language, Deaf culture, communication access या independent-living skills अनजाने में बाहर तो नहीं रह गए।
+Hearing Impairment (HI) वाले learner के लिए hidden curriculum के नियम, जैसे group discussion में कब बोलना है या activity का अगला step क्या है, स्पष्ट रूप से समझाने पड़ सकते हैं। Null curriculum पर विचार करते समय यह भी देखें कि sign language, Deaf culture, communication access या independent-living skills अनजाने में बाहर तो नहीं रह गए।
 
 ### प्रश्न: Curriculum development के प्रमुख models कौन-से हैं?
 

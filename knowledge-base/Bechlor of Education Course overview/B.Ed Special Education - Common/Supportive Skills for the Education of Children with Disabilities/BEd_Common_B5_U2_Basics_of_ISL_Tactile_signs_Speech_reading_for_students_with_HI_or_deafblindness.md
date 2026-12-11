@@ -30,39 +30,39 @@ source_site: "specialeducationnotes.co.in"
 
 # Unit 2: Basics of ISL, Tactile signs & Speech reading for students with HI or deafblindness or other disabilities
 
-**2.1**           **Finger spelling and signing basic vocabulary of names, numbers, colours, days, months and question forms**
+**2.1** **Finger spelling and signing basic vocabulary of names, numbers, colours, days, months and question forms**
 
-**2.2**           **Signing class essentials such as home work, attendance, transport, family members, school subjects and school activities**
+**2.2** **Signing class essentials such as home work, attendance, transport, family members, school subjects and school activities**
 
-**2.3**           **Signing essential communications for curricular and cross curricular activities**
+**2.3** **Signing essential communications for curricular and cross curricular activities**
 
-**2.4**           **Manual alphabets for tactile signs; hand shapes, positions and movement of hands**
+**2.4** **Manual alphabets for tactile signs; hand shapes, positions and movement of hands**
 
-**2.5**           **Speech/lip reading skills and oral transliteration for educational settings**
+**2.5** **Speech/lip reading skills and oral transliteration for educational settings**
 
-**2.1**           **Finger spelling and signing basic vocabulary of names, numbers, colours, days, months and question forms**
+**2.1** **Finger spelling and signing basic vocabulary of names, numbers, colours, days, months and question forms**
 
 **Indian Sign Language (ISL)** is the primary and natural sign language of the Deaf community in India. It is a full-fledged language with its own unique grammar, syntax, vocabulary, and linguistic structure, completely independent of spoken languages like Hindi or English.
 
 Here are some key characteristics of ISL:
 
-*   **Visual-Manual Language:** Unlike spoken languages which use sound, ISL uses a combination of:
+* **Visual-Manual Language:** Unlike spoken languages which use sound, ISL uses a combination of:
 
-o   **Handshapes:** The specific form of the hand.
+o **Handshapes:** The specific form of the hand.
 
-o   **Movement:** The way the hands move.
+o **Movement:** The way the hands move.
 
-o   **Location:** Where the sign is made in relation to the body (e.g., near the face, chest).
+o **Location:** Where the sign is made in relation to the body (e.g., near the face, chest).
 
-o   **Orientation:** The direction the palm or fingers are facing.
+o **Orientation:** The direction the palm or fingers are facing.
 
-o   **Non-manual features (NMFs):** Crucial elements like facial expressions, head tilts, body posture, and eye gaze, which convey grammatical information, emotion, and nuance.
+o **Non-manual features (NMFs):** Crucial elements like facial expressions, head tilts, body posture, and eye gaze, which convey grammatical information, emotion, and nuance.
 
-*   **Not Universal:** A common misconception is that sign language is universal. This is not true. Just as there are hundreds of spoken languages around the world, there are hundreds of different sign languages (e.g., American Sign Language (ASL), British Sign Language (BSL), Japanese Sign Language (JSL), etc.). Even countries that share a spoken language may have very different sign languages. For example, ISL is distinct from ASL, despite both India and the US using English as a prominent spoken language.
-*   **Distinct Grammar:** ISL has its own grammatical rules that differ from spoken Indian languages. For instance, word order in ISL sentences can be different from English or Hindi.
-*   **Regional Variations/Dialects:** Like any natural language, ISL exhibits regional variations or dialects across different parts of India, although efforts are ongoing to standardize and document the language.
-*   **Importance and Recognition:** ISL is vital for communication, education, and cultural expression within the Deaf community in India. The Indian government and various organizations are working towards its promotion and recognition, including establishing bodies like the Indian Sign Language Research and Training Centre (ISLRTC).
-*   **Role in Inclusivity:** Learning and promoting ISL is crucial for fostering inclusivity, breaking down communication barriers, and ensuring that Deaf individuals have equal access to information, education, and opportunities.
+* **Not Universal:** A common misconception is that sign language is universal. This is not true. Just as there are hundreds of spoken languages around the world, there are hundreds of different sign languages (e.g., American Sign Language (ASL), British Sign Language (BSL), Japanese Sign Language (JSL), etc.). Even countries that share a spoken language may have very different sign languages. For example, ISL is distinct from ASL, despite both India and the US using English as a prominent spoken language.
+* **Distinct Grammar:** ISL has its own grammatical rules that differ from spoken Indian languages. For instance, word order in ISL sentences can be different from English or Hindi.
+* **Regional Variations/Dialects:** Like any natural language, ISL exhibits regional variations or dialects across different parts of India, although efforts are ongoing to standardize and document the language.
+* **Importance and Recognition:** ISL is vital for communication, education, and cultural expression within the Deaf community in India. The Indian government and various organizations are working towards its promotion and recognition, including establishing bodies like the Indian Sign Language Research and Training Centre (ISLRTC).
+* **Role in Inclusivity:** Learning and promoting ISL is crucial for fostering inclusivity, breaking down communication barriers, and ensuring that Deaf individuals have equal access to information, education, and opportunities.
 
 In essence, ISL is the vibrant and rich language that allows Deaf individuals in India to connect, learn, and fully participate in society.
 
@@ -72,18 +72,18 @@ In essence, ISL is the vibrant and rich language that allows Deaf individuals in
 
 Finger spelling is used to spell out names, places, or words for which there isn't a specific sign, or to clarify a sign. ISL primarily uses a **one-handed manual alphabet**.
 
-*   **How to learn:** You'll need to see a visual chart or video to learn the handshapes for each letter (A-Z).
-*   **Key Tips for Finger Spelling:**
+* **How to learn:** You'll need to see a visual chart or video to learn the handshapes for each letter (A-Z).
+* **Key Tips for Finger Spelling:**
 
-o   **Clarity:** Make your handshapes clear and distinct.
+o **Clarity:** Make your handshapes clear and distinct.
 
-o   **Position:** Keep your hand at a comfortable height (around chest/shoulder level) so it's visible.
+o **Position:** Keep your hand at a comfortable height (around chest/shoulder level) so it's visible.
 
-o   **Pace:** Start slowly and gradually increase your speed.
+o **Pace:** Start slowly and gradually increase your speed.
 
-o   **Continuity:** Avoid "bouncing" your hand excessively between letters. The flow should be smooth.
+o **Continuity:** Avoid "bouncing" your hand excessively between letters. The flow should be smooth.
 
-o   **Mouth movements:** While not speaking, some deaf individuals might make subtle mouth movements (mouthing) related to the English word to aid clarity, but this isn't speaking the word aloud.
+o **Mouth movements:** While not speaking, some deaf individuals might make subtle mouth movements (mouthing) related to the English word to aid clarity, but this isn't speaking the word aloud.
 
 **2\. Signing Basic Vocabulary**
 
@@ -93,43 +93,43 @@ This involves learning specific signs for common words.
 
 You typically **finger spell** your first name. If you have a common sign name (a specific sign assigned to you by the Deaf community, often based on a characteristic or a unique movement), you would use that. For learning, focus on finger spelling your name.
 
-*   **Sign for "NAME":** (This is a common sign across many sign languages, though specific movements can vary slightly in ISL.) Typically, both hands are in an 'H' or 'U' shape (two fingers extended). One hand is placed on top of the other, then they tap together twice. (Imagine two people standing side-by-side, representing "name" as an identifier).
-*   **To ask "What is your name?":** You would sign "YOUR NAME WHAT?" The "WHAT" sign often comes at the end of ISL questions.
+* **Sign for "NAME":** (This is a common sign across many sign languages, though specific movements can vary slightly in ISL.) Typically, both hands are in an 'H' or 'U' shape (two fingers extended). One hand is placed on top of the other, then they tap together twice. (Imagine two people standing side-by-side, representing "name" as an identifier).
+* **To ask "What is your name?":** You would sign "YOUR NAME WHAT?" The "WHAT" sign often comes at the end of ISL questions.
 
 **Numbers (1-10 and beyond)**
 
 Numbers often involve specific handshapes and movements.
 
-*   **Numbers 1-5:** Usually represented by extending that many fingers.
-*   **Numbers 6-9:** Often involve specific hand configurations.
-*   **Number 0:** Typically a closed fist or an 'O' shape.
-*   **Tens (10, 20, etc.) and Larger Numbers:** Build upon the basic signs. For example, 10 might involve a specific movement with the hand for '1' and '0'.
+* **Numbers 1-5:** Usually represented by extending that many fingers.
+* **Numbers 6-9:** Often involve specific hand configurations.
+* **Number 0:** Typically a closed fist or an 'O' shape.
+* **Tens (10, 20, etc.) and Larger Numbers:** Build upon the basic signs. For example, 10 might involve a specific movement with the hand for '1' and '0'.
 
 **Colours**
 
 Colours often have distinct signs, sometimes related to an object that is that color.
 
-*   **Common Colors:**
+* **Common Colors:**
 
 | Colour | ISL Sign Description | Visual Cue / Tip |
 | --- | --- | --- |
-| 🔴 Red | Index finger brushes across the lips horizontally | Like applying lipstick |
-| 🔵 Blue | "B" hand shape moves side to side near the shoulder | Think of waving a blue flag |
-| 🟢 Green | Flick fingers outward from the chin like a leaf blowing | Represents freshness or leaves |
-| 🟡 Yellow | "Y" hand shape (thumb + pinky) shakes near shoulder | Mimics sunlight or energy |
-| ⚫ Black | Index finger draws a line across the forehead | Like a strip of black paint or eyeliner |
+| Red | Index finger brushes across the lips horizontally | Like applying lipstick |
+| Blue | "B" hand shape moves side to side near the shoulder | Think of waving a blue flag |
+| Green | Flick fingers outward from the chin like a leaf blowing | Represents freshness or leaves |
+| Yellow | "Y" hand shape (thumb + pinky) shakes near shoulder | Mimics sunlight or energy |
+| Black | Index finger draws a line across the forehead | Like a strip of black paint or eyeliner |
 
 **Days of the Week**
 
 Days of the week usually have specific signs, sometimes incorporating a movement or a letter from the English word.
 
-*   **Common Signs:**
+* **Common Signs:**
 
-o   **DAY:** Often an open hand with thumb extended, palm up, moving from wrist to elbow.
+o **DAY:** Often an open hand with thumb extended, palm up, moving from wrist to elbow.
 
-o   **WEEK:** Often a dominant hand slicing across the palm of the non-dominant hand, indicating a cycle.
+o **WEEK:** Often a dominant hand slicing across the palm of the non-dominant hand, indicating a cycle.
 
-o   **MONDAY, TUESDAY, etc.:** Often involves a specific handshape (e.g., 'M' for Monday) combined with a movement, or a common sign for "day."
+o **MONDAY, TUESDAY, etc.:** Often involves a specific handshape (e.g., 'M' for Monday) combined with a movement, or a common sign for "day."
 
 | Day | ISL Sign Description | Visual Cue / Tip |
 | --- | --- | --- |
@@ -145,11 +145,11 @@ o   **MONDAY, TUESDAY, etc.:** Often involves a specific handshape (e.g., 'M' fo
 
 Similar to days, months also have specific signs. Some might be finger-spelled, while others have distinct signs.
 
-*   **Common Signs:**
+* **Common Signs:**
 
-o   **MONTH:** Often one hand sweeping downward across the palm of the other hand.
+o **MONTH:** Often one hand sweeping downward across the palm of the other hand.
 
-o   Specific signs for each month (January, February, etc.) are learned individually.
+o Specific signs for each month (January, February, etc.) are learned individually.
 
 | Month | ISL Method | Visual Cue / Tip |
 | --- | --- | --- |
@@ -170,14 +170,14 @@ o   Specific signs for each month (January, February, etc.) are learned individu
 
 Questions in ISL often rely on non-manual markers (facial expressions, head movements) in addition to specific signs. The "WH" question words (Who, What, Where, When, Why, How) typically come at the end of the sentence in ISL.
 
-*   **General Question Mark (Non-Manual):** Raised eyebrows, tilting the head slightly forward, and a questioning expression on your face.
-*   **"WHAT?":** Often open hands, palms up, moving from the wrist upwards in a quick, questioning motion.
-*   **"WHO?":** Index finger pointing towards the mouth or a specific circular motion with the index finger around the mouth area.
-*   **"WHERE?":** Open hands, palms up, moving side-to-side, or a specific handshape moving downwards.
-*   **"WHEN?":** Often involves touching the thumb and index finger together, then extending the index finger out, combined with a questioning facial expression.
-*   **"WHY?":** Hand shape of 'Y' or 'W' brought to the shoulder and moved forward, or a specific movement where the hand twists at the side of the head.
-*   **"HOW?":** Fists together, then hands open up as they separate, or a specific motion with 'H' handshape.
-*   **"YES/NO Questions":** For questions that can be answered with "yes" or "no," you often maintain the general question facial expression (raised eyebrows, head tilt) throughout the sentence.
+* **General Question Mark (Non-Manual):** Raised eyebrows, tilting the head slightly forward, and a questioning expression on your face.
+* **"WHAT?":** Often open hands, palms up, moving from the wrist upwards in a quick, questioning motion.
+* **"WHO?":** Index finger pointing towards the mouth or a specific circular motion with the index finger around the mouth area.
+* **"WHERE?":** Open hands, palms up, moving side-to-side, or a specific handshape moving downwards.
+* **"WHEN?":** Often involves touching the thumb and index finger together, then extending the index finger out, combined with a questioning facial expression.
+* **"WHY?":** Hand shape of 'Y' or 'W' brought to the shoulder and moved forward, or a specific movement where the hand twists at the side of the head.
+* **"HOW?":** Fists together, then hands open up as they separate, or a specific motion with 'H' handshape.
+* **"YES/NO Questions":** For questions that can be answered with "yes" or "no," you often maintain the general question facial expression (raised eyebrows, head tilt) throughout the sentence.
 
 **Structure of ISL Questions:** Subject - Object - Verb - Question Word + Questioning Facial Expression. _Example:_ "YOU NAME WHAT?" (What is your name?)
 
@@ -192,7 +192,7 @@ Questions in ISL often rely on non-manual markers (facial expressions, head move
 | Which | Both thumbs up, alternate up and down like choosing between two | Like weighing options |
 | How Many | Palms face up, fingers open and flicked upward | Indicates counting or amount |
 
-**2.2**           **Signing class essentials such as home work, attendance, transport, family members, school subjects and school activities**
+**2.2** **Signing class essentials such as home work, attendance, transport, family members, school subjects and school activities**
 
 It's important to remember that ISL is a full, natural language with its own grammar and syntax, distinct from spoken Indian languages. The signs provided are general representations and can vary slightly by region or individual.
 
@@ -206,19 +206,19 @@ It's important to remember that ISL is a full, natural language with its own gra
 
        **Concepts:**
 
-o   **"To Do":** Both hands flat, palms up, move them slightly up and down in front of you.
+o **"To Do":** Both hands flat, palms up, move them slightly up and down in front of you.
 
-o   **"Write":** Non-dominant hand flat, palm up, dominant hand forms an "L" shape (index finger extended, thumb extended) and moves as if writing on the palm.
+o **"Write":** Non-dominant hand flat, palm up, dominant hand forms an "L" shape (index finger extended, thumb extended) and moves as if writing on the palm.
 
-o   **"Read":** Non-dominant hand flat, palm up, dominant hand forms a "V" shape (index and middle fingers extended) and moves across the palm, simulating reading lines.
+o **"Read":** Non-dominant hand flat, palm up, dominant hand forms a "V" shape (index and middle fingers extended) and moves across the palm, simulating reading lines.
 
-o   **"Practice":** Both hands form "A" shapes (fist with thumb extended up), rub knuckles together in a circular motion.
+o **"Practice":** Both hands form "A" shapes (fist with thumb extended up), rub knuckles together in a circular motion.
 
-o   **"Deadline":** Point to a specific time or date on a calendar, followed by a firm chopping motion with the dominant hand.
+o **"Deadline":** Point to a specific time or date on a calendar, followed by a firm chopping motion with the dominant hand.
 
-o   **"Difficult":** Both hands in "V" shape, hit knuckles together a few times.
+o **"Difficult":** Both hands in "V" shape, hit knuckles together a few times.
 
-o   **"Easy":** Dominant hand flat, palm down, sweeps across the non-dominant hand's palm.
+o **"Easy":** Dominant hand flat, palm down, sweeps across the non-dominant hand's palm.
 
 **2\. Attendance (****उपस्थिति** **/** **Upasthiti)**
 
@@ -230,15 +230,15 @@ o   **"Easy":** Dominant hand flat, palm down, sweeps across the non-dominant ha
 
        **Concepts:**
 
-o   **"Roll Call":** Similar to "ATTENDANCE" but with more emphasis on individual names.
+o **"Roll Call":** Similar to "ATTENDANCE" but with more emphasis on individual names.
 
-o   **"Late":** Dominant hand flat, palm down, moves forward and down in a slow, delayed motion.
+o **"Late":** Dominant hand flat, palm down, moves forward and down in a slow, delayed motion.
 
-o   **"On Time":** Dominant hand flat, palm down, makes a firm, quick downward motion.
+o **"On Time":** Dominant hand flat, palm down, makes a firm, quick downward motion.
 
-o   **"Mark":** Dominant hand forms an "X" with index fingers, then presses firmly on a surface (imaginary register).
+o **"Mark":** Dominant hand forms an "X" with index fingers, then presses firmly on a surface (imaginary register).
 
-o   **"Name":** Both index fingers extended, tap together twice.
+o **"Name":** Both index fingers extended, tap together twice.
 
 **3\. Transport (****परिवहन** **/** **Parivahan)**
 
@@ -246,21 +246,21 @@ o   **"Name":** Both index fingers extended, tap together twice.
 
        **Common Modes of Transport:**
 
-o   **"Bus":** Both hands form "C" shapes, dominant hand moves forward while non-dominant hand remains stationary.
+o **"Bus":** Both hands form "C" shapes, dominant hand moves forward while non-dominant hand remains stationary.
 
-o   **"Car":** Both hands grasp an imaginary steering wheel and turn it.
+o **"Car":** Both hands grasp an imaginary steering wheel and turn it.
 
-o   **"Train":** Both hands form "H" shapes (index and middle fingers extended, thumb tucked in), rub together in a back-and-forth motion, simulating train wheels on tracks.
+o **"Train":** Both hands form "H" shapes (index and middle fingers extended, thumb tucked in), rub together in a back-and-forth motion, simulating train wheels on tracks.
 
-o   **"Auto-rickshaw":** Dominant hand forms a "U" shape (index and middle fingers extended, thumb tucked in), then moves in a circular motion as if pedaling.
+o **"Auto-rickshaw":** Dominant hand forms a "U" shape (index and middle fingers extended, thumb tucked in), then moves in a circular motion as if pedaling.
 
-o   **"Cycle/Bicycle":** Both hands form fists, rotate them forward as if pedaling.
+o **"Cycle/Bicycle":** Both hands form fists, rotate them forward as if pedaling.
 
-o   **"Walk":** Both hands flat, palms down, swing back and forth alternately as if walking.
+o **"Walk":** Both hands flat, palms down, swing back and forth alternately as if walking.
 
-o   **"Come":** Both hands flat, palms up, move towards the body.
+o **"Come":** Both hands flat, palms up, move towards the body.
 
-o   **"Go":** Both hands flat, palms down, move away from the body.
+o **"Go":** Both hands flat, palms down, move away from the body.
 
 **4\. Family Members (****परिवार** **के** **सदस्य** **/** **Parivar ke Sadasya)**
 
@@ -268,27 +268,27 @@ o   **"Go":** Both hands flat, palms down, move away from the body.
 
        **Individual Members:** Most family signs start with a base sign for "person" and then add specific features or locations.
 
-o   **"Father":** Dominant hand touches the forehead (representing a turban or traditional male headwear), then forms a fist and moves downwards.
+o **"Father":** Dominant hand touches the forehead (representing a turban or traditional male headwear), then forms a fist and moves downwards.
 
-o   **"Mother":** Dominant hand touches the chin (representing a bindi or traditional female marking), then forms a fist and moves downwards.
+o **"Mother":** Dominant hand touches the chin (representing a bindi or traditional female marking), then forms a fist and moves downwards.
 
-o   **"Brother":** Combine "MALE" (dominant hand forms an "M" shape, moves from forehead down) and "SAME" (both index fingers extended, touch tips).
+o **"Brother":** Combine "MALE" (dominant hand forms an "M" shape, moves from forehead down) and "SAME" (both index fingers extended, touch tips).
 
-o   **"Sister":** Combine "FEMALE" (dominant hand forms an "F" shape, moves from chin down) and "SAME".
+o **"Sister":** Combine "FEMALE" (dominant hand forms an "F" shape, moves from chin down) and "SAME".
 
-o   **"Grandfather":** "FATHER" sign, then move the hand further down. (Sometimes two "FATHER" signs are used).
+o **"Grandfather":** "FATHER" sign, then move the hand further down. (Sometimes two "FATHER" signs are used).
 
-o   **"Grandmother":** "MOTHER" sign, then move the hand further down. (Sometimes two "MOTHER" signs are used).
+o **"Grandmother":** "MOTHER" sign, then move the hand further down. (Sometimes two "MOTHER" signs are used).
 
-o   **"Son":** "MALE" sign, then bring dominant hand downwards from chest.
+o **"Son":** "MALE" sign, then bring dominant hand downwards from chest.
 
-o   **"Daughter":** "FEMALE" sign, then bring dominant hand downwards from chest.
+o **"Daughter":** "FEMALE" sign, then bring dominant hand downwards from chest.
 
-o   **"Uncle":** Dominant hand forms a "U" shape, moves from the forehead outwards.
+o **"Uncle":** Dominant hand forms a "U" shape, moves from the forehead outwards.
 
-o   **"Aunt":** Dominant hand forms an "A" shape, moves from the chin outwards.
+o **"Aunt":** Dominant hand forms an "A" shape, moves from the chin outwards.
 
-o   **"Cousin":** Combine the signs for "MALE/FEMALE" and "RELATIVE" (dominant hand forms a "R" shape, makes a small circle near the shoulder).
+o **"Cousin":** Combine the signs for "MALE/FEMALE" and "RELATIVE" (dominant hand forms a "R" shape, makes a small circle near the shoulder).
 
 **5\. School Subjects (****विद्यालय** **के** **विषय** **/** **Vidyalaya ke Vishay)**
 
@@ -298,23 +298,23 @@ o   **"Cousin":** Combine the signs for "MALE/FEMALE" and "RELATIVE" (dominant h
 
        **Common Subjects:**
 
-o   **"English":** Dominant hand forms an "E" shape, then moves slightly forward.
+o **"English":** Dominant hand forms an "E" shape, then moves slightly forward.
 
-o   **"Hindi":** Dominant hand forms an "H" shape, then moves slightly forward.
+o **"Hindi":** Dominant hand forms an "H" shape, then moves slightly forward.
 
-o   **"Mathematics/Math":** Dominant hand forms an "M" shape, then moves in a circular motion.
+o **"Mathematics/Math":** Dominant hand forms an "M" shape, then moves in a circular motion.
 
-o   **"Science":** Dominant hand forms an "S" shape, then moves in a circular motion.
+o **"Science":** Dominant hand forms an "S" shape, then moves in a circular motion.
 
-o   **"History":** Dominant hand forms an "H" shape, then moves backwards over the shoulder.
+o **"History":** Dominant hand forms an "H" shape, then moves backwards over the shoulder.
 
-o   **"Geography":** Dominant hand forms a "G" shape, then moves in a circular motion.
+o **"Geography":** Dominant hand forms a "G" shape, then moves in a circular motion.
 
-o   **"Art/Drawing":** Non-dominant hand flat, palm up, dominant hand forms an "I" shape (pinky finger extended) and makes drawing motions.
+o **"Art/Drawing":** Non-dominant hand flat, palm up, dominant hand forms an "I" shape (pinky finger extended) and makes drawing motions.
 
-o   **"Computer":** Dominant hand forms a "C" shape, then taps the side of the head twice.
+o **"Computer":** Dominant hand forms a "C" shape, then taps the side of the head twice.
 
-o   **"Physical Education (PE)":** Sign for "PHYSICAL" (dominant hand forms a "P" shape, then taps the bicep) followed by "EDUCATION" (dominant hand forms an "E" shape, then moves from head downwards).
+o **"Physical Education (PE)":** Sign for "PHYSICAL" (dominant hand forms a "P" shape, then taps the bicep) followed by "EDUCATION" (dominant hand forms an "E" shape, then moves from head downwards).
 
 **6\. School Activities (****विद्यालय** **की** **गतिविधियाँ** **/** **Vidyalaya ki Gatividhiyan)**
 
@@ -322,29 +322,29 @@ o   **"Physical Education (PE)":** Sign for "PHYSICAL" (dominant hand forms a "P
 
        **Common Activities:**
 
-o   **"Play":** Both hands form "Y" shapes (pinky and thumb extended), shake wrists back and forth.
+o **"Play":** Both hands form "Y" shapes (pinky and thumb extended), shake wrists back and forth.
 
-o   **"Sport":** Similar to "PLAY" but with more emphasis on competitive movement.
+o **"Sport":** Similar to "PLAY" but with more emphasis on competitive movement.
 
-o   **"Sing":** Dominant hand forms an "S" shape, then moves up from the throat.
+o **"Sing":** Dominant hand forms an "S" shape, then moves up from the throat.
 
-o   **"Dance":** Dominant hand forms a "V" shape (index and middle fingers extended), moves up and down in a rhythmic motion.
+o **"Dance":** Dominant hand forms a "V" shape (index and middle fingers extended), moves up and down in a rhythmic motion.
 
-o   **"Study":** Non-dominant hand flat, palm up, dominant hand forms an "X" shape (index finger bent) and taps the palm repeatedly.
+o **"Study":** Non-dominant hand flat, palm up, dominant hand forms an "X" shape (index finger bent) and taps the palm repeatedly.
 
-o   **"Learn":** Non-dominant hand flat, palm up, dominant hand forms a "C" shape (curved hand) and scoops something from the palm to the forehead.
+o **"Learn":** Non-dominant hand flat, palm up, dominant hand forms a "C" shape (curved hand) and scoops something from the palm to the forehead.
 
-o   **"Eat":** Dominant hand brings food to the mouth.
+o **"Eat":** Dominant hand brings food to the mouth.
 
-o   **"Drink":** Dominant hand forms a "C" shape, brings it to the mouth as if drinking from a cup.
+o **"Drink":** Dominant hand forms a "C" shape, brings it to the mouth as if drinking from a cup.
 
-o   **"Meeting":** Both hands form "M" shapes, then come together in a circle.
+o **"Meeting":** Both hands form "M" shapes, then come together in a circle.
 
-o   **"Assembly":** Similar to "MEETING" but often with hands coming together more formally.
+o **"Assembly":** Similar to "MEETING" but often with hands coming together more formally.
 
-o   **"Break/Recess":** Both hands form fists, break apart quickly.
+o **"Break/Recess":** Both hands form fists, break apart quickly.
 
-o   **"Friend":** Both index fingers hooked together, then unhook and re-hook.
+o **"Friend":** Both index fingers hooked together, then unhook and re-hook.
 
 **General Class Essentials for ISL:**
 
@@ -387,7 +387,7 @@ o   **"Friend":** Both index fingers hooked together, then unhook and re-hook.
 
 This comprehensive list should provide a strong foundation for understanding and discussing these essential topics in an ISL class. Remember that practice and immersion are key to fluency!
 
-**2.3**           **Signing essential communications for curricular and cross curricular activities**
+**2.3** **Signing essential communications for curricular and cross curricular activities**
 
 **Key Principles for Signing in an Educational Setting:**
 
@@ -595,15 +595,15 @@ These signs are useful for activities that blend multiple subjects or involve ge
 
 While I've provided descriptions, the best way to learn and correctly use ISL is through:
 
-1.     **Visual Resources:** Watch videos of native ISL signers. Reputable sources include the Indian Sign Language Research and Training Centre (ISLRTC) and various Deaf organizations in India.
+1. **Visual Resources:** Watch videos of native ISL signers. Reputable sources include the Indian Sign Language Research and Training Centre (ISLRTC) and various Deaf organizations in India.
 
-2.     **Deaf Teachers/Community:** Learning directly from Deaf individuals is invaluable for understanding the nuances, cultural context, and natural flow of the language.
+2. **Deaf Teachers/Community:** Learning directly from Deaf individuals is invaluable for understanding the nuances, cultural context, and natural flow of the language.
 
-3.     **Practice:** Consistent practice is essential for building fluency and confidence.
+3. **Practice:** Consistent practice is essential for building fluency and confidence.
 
 By incorporating these signs and communication strategies, you can significantly enhance the accessibility and inclusivity of your classroom for Deaf and hard-of-hearing students, fostering a more engaging and effective learning environment for ever
 
-**2.4**           **Manual alphabets for tactile signs; hand shapes, positions and movement of hands**
+**2.4** **Manual alphabets for tactile signs; hand shapes, positions and movement of hands**
 
 **Understanding Tactile Signing in the Context of ISL**
 
@@ -621,17 +621,17 @@ Fingerspelling is a critical component of tactile communication, especially for 
 
 When fingerspelling tactually in ISL:
 
-1.     **Handshapes:** The Deafblind person feels the formation of each letter's handshape as the signer creates it. They will feel the fingers bending, extending, and touching.
+1. **Handshapes:** The Deafblind person feels the formation of each letter's handshape as the signer creates it. They will feel the fingers bending, extending, and touching.
 
-o   **Example (A):** The Deafblind person feels the signer's hand forming a fist with the thumb alongside the fingers.
+o **Example (A):** The Deafblind person feels the signer's hand forming a fist with the thumb alongside the fingers.
 
-o   **Example (B):** They feel the signer's palm open flat, with fingers together and thumb tucked.
+o **Example (B):** They feel the signer's palm open flat, with fingers together and thumb tucked.
 
-o   **Example (C):** They feel the signer's hand curving into a C-shape.
+o **Example (C):** They feel the signer's hand curving into a C-shape.
 
-o   **Example (D):** They feel the index finger extended and the other fingers curled, with the thumb touching the middle finger.
+o **Example (D):** They feel the index finger extended and the other fingers curled, with the thumb touching the middle finger.
 
-o   **Example (E):** They feel the fingers slightly bent and together, with the thumb tucked in.
+o **Example (E):** They feel the fingers slightly bent and together, with the thumb tucked in.
 
 | Handshape | Letters Represented | Notes |
 | --- | --- | --- |
@@ -640,13 +640,13 @@ o   **Example (E):** They feel the fingers slightly bent and together, with the 
 | Extended fingers | F, G, H, I, J, K, L, V, W, Y | Often uses finger pointing or combinations |
 | Curved fingers | U, R, O, Q, Z | Includes hooks and bends |
 
-2.     **Positions:** The relative position of the hands to each other, and the movement from one letter to the next, is felt.
+2. **Positions:** The relative position of the hands to each other, and the movement from one letter to the next, is felt.
 
-o   **Location:** While ISL visually uses space in front of the body, for tactile fingerspelling, the focus is on the contact points and spatial relationship _between the two hands_ (for two-handed signs) or _on the receiver's palm/hand_ (for one-handed systems, if adapted). For two-handed ISL fingerspelling, the Deafblind person's hands will be placed on the signer's hands, allowing them to feel the distinct positions for each letter.
+o **Location:** While ISL visually uses space in front of the body, for tactile fingerspelling, the focus is on the contact points and spatial relationship _between the two hands_ (for two-handed signs) or _on the receiver's palm/hand_ (for one-handed systems, if adapted). For two-handed ISL fingerspelling, the Deafblind person's hands will be placed on the signer's hands, allowing them to feel the distinct positions for each letter.
 
-o   **Example (T):** The Deafblind person feels the dominant index finger touching the palm of the non-dominant hand.
+o **Example (T):** The Deafblind person feels the dominant index finger touching the palm of the non-dominant hand.
 
-o   **Example (H):** They feel the dominant index finger and middle finger touching the non-dominant palm.
+o **Example (H):** They feel the dominant index finger and middle finger touching the non-dominant palm.
 
 | Aspect | Description |
 | --- | --- |
@@ -655,37 +655,37 @@ o   **Example (H):** They feel the dominant index finger and middle finger touch
 | Directionality | Some signs move in specific directions (e.g., left to right for spelling) |
 | Contact | Constant or intermittent hand-to-hand contact is maintained |
 
-3.     **Movement of Hands:**
+3. **Movement of Hands:**
 
-o   **Tracing:** For each letter, the signer might "trace" the form of the letter onto the Deafblind person's palm, or the Deafblind person might explore the signer's hand to feel the shape.
+o **Tracing:** For each letter, the signer might "trace" the form of the letter onto the Deafblind person's palm, or the Deafblind person might explore the signer's hand to feel the shape.
 
-o   **Flow and Rhythm:** The speed and flow of fingerspelling are crucial. A consistent, clear rhythm helps the Deafblind person to understand that individual letters are forming a word. Pauses between words are important.
+o **Flow and Rhythm:** The speed and flow of fingerspelling are crucial. A consistent, clear rhythm helps the Deafblind person to understand that individual letters are forming a word. Pauses between words are important.
 
-o   **Repetition/Doubles:** For double letters, the signer might make a slight "bounce" or repeat the letter form slightly to indicate the repetition, which the Deafblind person would feel as a distinct, repeated touch.
+o **Repetition/Doubles:** For double letters, the signer might make a slight "bounce" or repeat the letter form slightly to indicate the repetition, which the Deafblind person would feel as a distinct, repeated touch.
 
-o   **Movement within signs:** Some ISL alphabet signs involve movement (e.g., 'J' or 'Z'). The Deafblind person feels this movement directly. For 'J', they'd feel the dominant index finger making a J-shape on the non-dominant hand.
+o **Movement within signs:** Some ISL alphabet signs involve movement (e.g., 'J' or 'Z'). The Deafblind person feels this movement directly. For 'J', they'd feel the dominant index finger making a J-shape on the non-dominant hand.
 
 **Essential Components of Tactile Signing (Beyond Fingerspelling)**
 
 Beyond the manual alphabet, the core elements of ISL signs are adapted for tactile reception:
 
-1.     **Handshape:** The specific configuration of the hand (e.g., open palm, fist, specific finger extensions) is felt directly by the Deafblind person.
+1. **Handshape:** The specific configuration of the hand (e.g., open palm, fist, specific finger extensions) is felt directly by the Deafblind person.
 
-2.     **Location (Placement):** While visual signs use space, tactile signs rely on the Deafblind person feeling where the sign is made on the signer's body (e.g., chest, head, arm) or in relation to the signer's other hand.
+2. **Location (Placement):** While visual signs use space, tactile signs rely on the Deafblind person feeling where the sign is made on the signer's body (e.g., chest, head, arm) or in relation to the signer's other hand.
 
-3.     **Movement:** The path, direction, and repetition of the hand's movement are felt (e.g., straight, circular, up, down, repetitive taps).
+3. **Movement:** The path, direction, and repetition of the hand's movement are felt (e.g., straight, circular, up, down, repetitive taps).
 
-4.     **Orientation (Palm Orientation):** The direction the palm faces (up, down, toward or away from the body) is also conveyed through touch. The Deafblind person feels the angle of the signer's palm.
+4. **Orientation (Palm Orientation):** The direction the palm faces (up, down, toward or away from the body) is also conveyed through touch. The Deafblind person feels the angle of the signer's palm.
 
-5.     **Non-Manual Features (NMFs):** This is where tactile signing becomes complex but vital. NMFs like facial expressions, head tilts, and body posture convey grammatical information, tone, and emotion in visual sign languages. In tactile signing, these often need to be conveyed in other ways:
+5. **Non-Manual Features (NMFs):** This is where tactile signing becomes complex but vital. NMFs like facial expressions, head tilts, and body posture convey grammatical information, tone, and emotion in visual sign languages. In tactile signing, these often need to be conveyed in other ways:
 
-o   **Increased/Decreased Pressure:** To indicate emphasis, intensity, or emotion (e.g., signing "angry" might involve firmer, tenser movements).
+o **Increased/Decreased Pressure:** To indicate emphasis, intensity, or emotion (e.g., signing "angry" might involve firmer, tenser movements).
 
-o   **Rhythm and Speed Variation:** Faster or slower signing can convey urgency or deliberation.
+o **Rhythm and Speed Variation:** Faster or slower signing can convey urgency or deliberation.
 
-o   **Adding Contextual Information:** Since facial expressions aren't directly perceived, the signer might need to provide more explicit lexical information to compensate (e.g., "I am feeling angry" rather than just the sign for "angry" with an angry facial expression).
+o **Adding Contextual Information:** Since facial expressions aren't directly perceived, the signer might need to provide more explicit lexical information to compensate (e.g., "I am feeling angry" rather than just the sign for "angry" with an angry facial expression).
 
-o   **Body Contact:** For some Deafblind individuals, slight touches on the arm or shoulder can convey emotional cues or direct attention.
+o **Body Contact:** For some Deafblind individuals, slight touches on the arm or shoulder can convey emotional cues or direct attention.
 
 **Challenges and Best Practices for Tactile ISL**
 
@@ -701,7 +701,7 @@ o   **Body Contact:** For some Deafblind individuals, slight touches on the arm 
 
 Learning to communicate effectively in tactile ISL requires specialized training and extensive practice, often best acquired through direct interaction and mentorship from experienced Deafblind communicators and their interpreters.
 
-**2.5**           **Speech/lip reading skills and oral transliteration for educational settings**
+**2.5** **Speech/lip reading skills and oral transliteration for educational settings**
 
 **1\. Speech/Lip Reading Skills (****वाक्****/****ओष्ठ** **पठन** **कौशल** **/** **Vaak/Oṣṭha Paṭhan Kauśal)**
 
@@ -721,39 +721,39 @@ Learning to communicate effectively in tactile ISL requires specialized training
 
        **Training and Practice:**
 
-o   **Formal Classes:** Students can benefit from dedicated lip reading classes taught by qualified instructors. These classes often teach the visual patterns of sounds (visemes) and strategies for disambiguation (e.g., "pat," "bat," and "mat" look similar on the lips).
+o **Formal Classes:** Students can benefit from dedicated lip reading classes taught by qualified instructors. These classes often teach the visual patterns of sounds (visemes) and strategies for disambiguation (e.g., "pat," "bat," and "mat" look similar on the lips).
 
-o   **Consistent Practice:** Regular practice with different speakers, in various contexts, is crucial. This can include mirror practice, watching TV/movies with no sound, or practicing with family and friends.
+o **Consistent Practice:** Regular practice with different speakers, in various contexts, is crucial. This can include mirror practice, watching TV/movies with no sound, or practicing with family and friends.
 
        **Speaker's Role (for Teachers/Peers):**
 
-o   **Clear and Natural Speech:** Speak clearly, at a moderate pace. **Avoid exaggerating lip movements or shouting**, as this distorts natural speech patterns and makes lip reading harder.
+o **Clear and Natural Speech:** Speak clearly, at a moderate pace. **Avoid exaggerating lip movements or shouting**, as this distorts natural speech patterns and makes lip reading harder.
 
-o   **Face the Student:** Always face the student directly when speaking. Avoid turning your back or speaking while writing on the board.
+o **Face the Student:** Always face the student directly when speaking. Avoid turning your back or speaking while writing on the board.
 
-o   **Good Lighting:** Ensure your face is well-lit, without shadows or backlighting that could obscure your lips.
+o **Good Lighting:** Ensure your face is well-lit, without shadows or backlighting that could obscure your lips.
 
-o   **Avoid Obstructions:** Do not cover your mouth with hands, books, or facial hair (beards/mustaches can make it challenging). Avoid chewing gum or eating while speaking.
+o **Avoid Obstructions:** Do not cover your mouth with hands, books, or facial hair (beards/mustaches can make it challenging). Avoid chewing gum or eating while speaking.
 
-o   **Gain Attention:** Get the student's attention (e.g., a gentle tap on the shoulder, a wave) before you start speaking.
+o **Gain Attention:** Get the student's attention (e.g., a gentle tap on the shoulder, a wave) before you start speaking.
 
-o   **Contextual Clues:** Provide the topic of discussion or new vocabulary upfront. Lip reading is significantly easier when the context is known.
+o **Contextual Clues:** Provide the topic of discussion or new vocabulary upfront. Lip reading is significantly easier when the context is known.
 
-o   **Rephrasing vs. Repeating:** If a student doesn't understand, try rephrasing the sentence rather than just repeating the same words, as some lip patterns are inherently ambiguous.
+o **Rephrasing vs. Repeating:** If a student doesn't understand, try rephrasing the sentence rather than just repeating the same words, as some lip patterns are inherently ambiguous.
 
-o   **Use Visuals and Gestures:** Supplement verbal communication with gestures, facial expressions, and written information (whiteboard, handouts, digital displays).
+o **Use Visuals and Gestures:** Supplement verbal communication with gestures, facial expressions, and written information (whiteboard, handouts, digital displays).
 
        **Student's Role (for effective lip reading):**
 
-o   **Active Listening/Looking:** Maintain eye contact and focus on the speaker's face.
+o **Active Listening/Looking:** Maintain eye contact and focus on the speaker's face.
 
-o   **Utilize Residual Hearing:** Combine visual cues with any auditory information from hearing aids or cochlear implants.
+o **Utilize Residual Hearing:** Combine visual cues with any auditory information from hearing aids or cochlear implants.
 
-o   **Contextual Awareness:** Use knowledge of the topic and situation to anticipate words and fill in gaps.
+o **Contextual Awareness:** Use knowledge of the topic and situation to anticipate words and fill in gaps.
 
-o   **Clarification:** Don't hesitate to ask speakers to repeat, rephrase, or write down information if something is missed.
+o **Clarification:** Don't hesitate to ask speakers to repeat, rephrase, or write down information if something is missed.
 
-o   **Strategic Seating:** Choose a seat where they have a clear, unobstructed view of the speaker and other participants in discussions.
+o **Strategic Seating:** Choose a seat where they have a clear, unobstructed view of the speaker and other participants in discussions.
 
 | Component | Explanation |
 | --- | --- |
@@ -792,27 +792,27 @@ o   **Strategic Seating:** Choose a seat where they have a clear, unobstructed v
 
        **Qualified Oral Transliterators:**
 
-o   **Speech Readability:** Must have exceptional clarity in lip movements, with natural articulation and no exaggerated facial mannerisms.
+o **Speech Readability:** Must have exceptional clarity in lip movements, with natural articulation and no exaggerated facial mannerisms.
 
-o   **Concentration:** Ability to maintain focus for long periods, processing spoken information and simultaneously re-articulating it silently.
+o **Concentration:** Ability to maintain focus for long periods, processing spoken information and simultaneously re-articulating it silently.
 
-o   **Linguistic Proficiency:** Deep understanding of both the spoken language (e.g., English, Hindi) and the nuances of lip reading. They may need to paraphrase or clarify subtly to aid understanding.
+o **Linguistic Proficiency:** Deep understanding of both the spoken language (e.g., English, Hindi) and the nuances of lip reading. They may need to paraphrase or clarify subtly to aid understanding.
 
-o   **Ethical Conduct:** Adherence to professional ethics, maintaining confidentiality and accuracy.
+o **Ethical Conduct:** Adherence to professional ethics, maintaining confidentiality and accuracy.
 
        **Classroom Setup:**
 
-o   **Optimal Seating:** The oral transliterator should be positioned directly in front of the Deaf student, ensuring a clear line of sight.
+o **Optimal Seating:** The oral transliterator should be positioned directly in front of the Deaf student, ensuring a clear line of sight.
 
-o   **Lighting:** As with direct lip reading, good lighting is essential.
+o **Lighting:** As with direct lip reading, good lighting is essential.
 
-o   **Team Transliteration:** For longer sessions (e.g., full school days, lengthy lectures), a team of transliterators may be needed to prevent fatigue and maintain accuracy.
+o **Team Transliteration:** For longer sessions (e.g., full school days, lengthy lectures), a team of transliterators may be needed to prevent fatigue and maintain accuracy.
 
        **Collaboration:**
 
-o   **Teacher-Transliterators-Student:** Effective communication requires collaboration among the teacher, oral transliterator, and the student. Teachers should provide materials (presentations, notes) in advance to the transliterator.
+o **Teacher-Transliterators-Student:** Effective communication requires collaboration among the teacher, oral transliterator, and the student. Teachers should provide materials (presentations, notes) in advance to the transliterator.
 
-o   **Student Preferences:** The student's preferences for communication (e.g., speed, whether gestures are preferred) should always be prioritized.
+o **Student Preferences:** The student's preferences for communication (e.g., speed, whether gestures are preferred) should always be prioritized.
 
 | Strategy | Application in Education |
 | --- | --- |

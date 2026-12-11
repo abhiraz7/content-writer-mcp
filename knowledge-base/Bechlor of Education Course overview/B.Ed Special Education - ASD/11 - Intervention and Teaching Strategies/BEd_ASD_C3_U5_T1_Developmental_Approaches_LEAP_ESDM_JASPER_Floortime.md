@@ -14,11 +14,11 @@ focus_keyword: "developmental approaches autism"
 
 # Developmental Approaches: LEAP, ESDM, JASPER and Floortime
 
-## प्रश्न: LEAP, ESDM, JASPER और Floortime approaches की तुलना कीजिए। इनके मुख्य लक्ष्य और educational implications स्पष्ट कीजिए। (15 marks — Compare)
+## प्रश्न: LEAP, ESDM, JASPER और Floortime approaches की तुलना कीजिए। इनके मुख्य लक्ष्य और educational implications स्पष्ट कीजिए। (15 marks: Compare)
 
 **Intro:** **Developmental approaches** communication, play, engagement, relationships और adaptive participation जैसी developing capacities को support करते हैं। इनमें child interests और everyday interactions को learning opportunities में बदला जा सकता है। कुछ approaches developmental तथा behavioural teaching principles को एक साथ जोड़ते हैं। LEAP, ESDM, JASPER और Floortime में कुछ common features हैं, लेकिन ये interchangeable programmes नहीं हैं।
 
-### LEAP — Inclusive Preschool Model
+### LEAP: Inclusive Preschool Model
 
 **LEAP (Learning Experiences and Alternative Program for Preschoolers and their Parents)** inclusive preschool classroom पर केंद्रित है। इसकी प्रमुख विशेषताएँ हैं:
 
@@ -29,7 +29,7 @@ focus_keyword: "developmental approaches autism"
 
 LEAP का emphasis peer participation और structured inclusive classroom practice है। इसका evidence trained तथा supported implementation को support करता है, न कि किसी भी unstructured inclusive setting में समान outcomes की guarantee।
 
-### ESDM — Early Start Denver Model
+### ESDM: Early Start Denver Model
 
 **ESDM** young autistic children के लिए developmental principles और behavioural teaching strategies को play तथा everyday interaction में जोड़ता है।
 
@@ -40,11 +40,11 @@ LEAP का emphasis peer participation और structured inclusive classroom pr
 
 *Eg: cars से खेल रहे child के साथ adult turn-taking, request या play variation का अवसर बनाता है।* ESDM के trials कुछ outcomes में improvement का संकेत देते हैं, पर results हर child, setting या goal के लिए समान नहीं माने जा सकते।
 
-### JASPER — Joint Attention, Symbolic Play, Engagement and Regulation
+### JASPER: Joint Attention, Symbolic Play, Engagement and Regulation
 
 **JASPER** early social communication और play पर focused naturalistic developmental behavioural intervention है।
 
-- **Joint attention:** किसी object या event पर दूसरे व्यक्ति के साथ attention share करना—यह eye contact के बराबर नहीं।
+- **Joint attention:** किसी object या event पर दूसरे व्यक्ति के साथ attention share करना: यह eye contact के बराबर नहीं।
 - **Symbolic play:** वस्तु या action से किसी दूसरी चीज़ का pretend representation करना, जैसे block को phone बनाना।
 - **Engagement:** activity और partner के साथ meaningful involvement।
 - **Regulation:** interaction में भाग लेने योग्य conditions और support।

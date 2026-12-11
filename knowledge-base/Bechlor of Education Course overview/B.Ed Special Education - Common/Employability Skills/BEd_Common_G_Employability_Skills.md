@@ -21,6 +21,6 @@ status: "not applicable - practical component (no theory units in RCI syllabus)"
 
 # G - Employability Skills
 
-No units — module resources at www.employabilityskills.net.
+No units: module resources at www.employabilityskills.net.
 
 Credits: 2, Hours: 60.

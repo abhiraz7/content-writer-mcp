@@ -14,13 +14,13 @@ focus_keyword: "family involvement assistive technology"
 
 # Parent and Family Involvement in the Use of Technology
 
-## प्रश्न: Assistive Technology के उपयोग में parents और family की भूमिका समझाइए। School-family collaboration, training और privacy के लिए प्रमुख strategies बताइए। (15 marks — Explain)
+## प्रश्न: Assistive Technology के उपयोग में parents और family की भूमिका समझाइए। School-family collaboration, training और privacy के लिए प्रमुख strategies बताइए। (15 marks: Explain)
 
 **Intro:** Family learner की interests, communication, daily routines और access needs के बारे में महत्त्वपूर्ण जानकारी देती है; teachers तथा specialists educational और technical expertise लाते हैं। दोनों की साझेदारी से technology केवल school demonstration तक सीमित नहीं रहती, बल्कि उन routines में उपयोगी बन सकती है जहाँ learner को उसकी जरूरत है। Family involvement का अर्थ parents को full-time therapist या technician बनाना नहीं है।
 
 ### Shared Goal-Setting and Tool Selection
 
-1. **Everyday priorities:** Family और learner से पूछें कि कौन-सी activity अधिक महत्त्वपूर्ण है—जैसे bag तैयार करना, reading, self-care या communication। Goal observable और realistic हो।
+1. **Everyday priorities:** Family और learner से पूछें कि कौन-सी activity अधिक महत्त्वपूर्ण है: जैसे bag तैयार करना, reading, self-care या communication। Goal observable और realistic हो।
 2. **Learner voice:** Speech, symbols, writing या AAC से व्यक्त preference को selection में शामिल करें। Tool को केवल adult convenience के आधार पर न चुनें।
 3. **Functional fit:** School, home और community में access, language, motor/sensory needs, cost तथा device availability पर विचार करें।
 4. **Reasonable priorities:** शुरुआत एक या दो उपयोगी goals से करें; हर routine में अलग app जोड़ने से workload और confusion बढ़ सकता है।
@@ -28,7 +28,7 @@ focus_keyword: "family involvement assistive technology"
 ### School-Family Communication
 
 - **Two-way update:** School बताए कि कौन-सी strategy काम आई; family बताए कि वही tool home में कितना practical है।
-- **Clear responsibilities:** कौन vocabulary या schedule update करेगा, कौन technical problem solve करेगा और किससे help माँगनी है—यह तय करें।
+- **Clear responsibilities:** कौन vocabulary या schedule update करेगा, कौन technical problem solve करेगा और किससे help माँगनी है: यह तय करें।
 - **Accessible information:** Simple instructions, translated guidance या short demonstration जरूरत के अनुसार दें।
 - **Consistency:** Communication symbols या important cues का अर्थ साझा हो; daily routines समान होना आवश्यक नहीं, क्योंकि setting की demands अलग हैं।
 
@@ -63,4 +63,4 @@ Online safety में passwords, sharing consent, unwanted contact, cyberbully
 
 - World Health Organization & UNICEF. (2022). *Global Report on Assistive Technology*. https://www.who.int/publications/i/item/9789240049451
 - American Speech-Language-Hearing Association. *Augmentative and Alternative Communication (AAC): Practice Portal*. https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology

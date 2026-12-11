@@ -14,7 +14,7 @@ focus_keyword: "home based teaching autism"
 
 # Teaching Process and Procedures in Home-Based Teaching Programmes
 
-## प्रश्न: Home-based teaching programme की प्रक्रिया समझाइए। Family-centred planning तथा progress monitoring की भूमिका स्पष्ट कीजिए। (15 marks — Explain)
+## प्रश्न: Home-based teaching programme की प्रक्रिया समझाइए। Family-centred planning तथा progress monitoring की भूमिका स्पष्ट कीजिए। (15 marks: Explain)
 
 **Intro:** **Home-based teaching programme** में learner के घर और daily routines के भीतर planned learning opportunities बनाई जाती हैं। इसका उद्देश्य communication, self-care, play, functional academics और participation जैसी meaningful skills का विकास करना है। यह school-based education तथा specialist services को complement कर सकता है। घर को लगातार therapy room बनाने की बजाय strategies को family की सामान्य दिनचर्या में व्यावहारिक रूप से जोड़ना चाहिए।
 
@@ -23,7 +23,7 @@ focus_keyword: "home based teaching autism"
 1. **Family priorities:** शुरुआत family और learner की बात सुनकर करें। Meals, dressing, transitions, play, homework या community participation में से वे outcomes चुनें जो रोज़मर्रा के जीवन में महत्वपूर्ण हैं। Family पर full-time therapist बनने का दबाव नहीं डालना चाहिए।
 2. **Learner profile:** strengths, communication method, interests, sensory access, existing skills और support needs को observe करें। Family की language, culture, available time, resources और home layout भी planning को प्रभावित करते हैं।
 3. **Functional goals:** goal observable और meaningful हो। *Eg: “Self-care improve करना” की जगह learner सुबह की routine में visual list से bag और water bottle check करे, यह स्पष्ट target हो सकता है।* Starting criterion baseline और learner priorities से तय करें।
-4. **Baseline:** सामान्य routine को पहले observe करें। कौन-से steps learner स्वतंत्र करता है, कहाँ prompt चाहिए और किन environmental conditions से कठिनाई होती है—इन्हें दर्ज करें। सफल परिस्थितियों को भी note करना चाहिए।
+4. **Baseline:** सामान्य routine को पहले observe करें। कौन-से steps learner स्वतंत्र करता है, कहाँ prompt चाहिए और किन environmental conditions से कठिनाई होती है: इन्हें दर्ज करें। सफल परिस्थितियों को भी note करना चाहिए।
 
 ### Teaching Process and Procedures
 

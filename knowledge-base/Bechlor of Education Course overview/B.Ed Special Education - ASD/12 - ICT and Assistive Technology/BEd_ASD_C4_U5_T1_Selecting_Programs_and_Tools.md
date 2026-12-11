@@ -14,7 +14,7 @@ focus_keyword: "selecting educational technology tools"
 
 # Considerations for Selecting Educational Programmes and Assistive Technology Tools
 
-## प्रश्न: Educational programmes और AT tools चुनते समय किन बातों पर विचार करना चाहिए? उपयुक्त उदाहरण सहित मूल्यांकन कीजिए। (15 marks — Evaluate)
+## प्रश्न: Educational programmes और AT tools चुनते समय किन बातों पर विचार करना चाहिए? उपयुक्त उदाहरण सहित मूल्यांकन कीजिए। (15 marks: Evaluate)
 
 **Intro:** Educational programme या Assistive Technology (AT) tool का चयन किसी स्पष्ट learning, communication, access या participation goal के लिए किया जाना चाहिए। Popularity, attractive interface या AI का उपयोग अपने आप educational value का प्रमाण नहीं। पहले barrier पहचानें, relevant options compare करें, वास्तविक task में trial करें और meaningful outcomes से decision evaluate करें।
 
@@ -23,7 +23,7 @@ focus_keyword: "selecting educational technology tools"
 1. **Goal alignment:** “App इस्तेमाल करना” learning objective नहीं है। “Timetable से departure time पहचानना” या “AAC से help माँगना” observable outcomes हैं जिनकी प्रगति जाँची जा सकती है।
 2. **Evidence and content quality:** Programme की intended skill, target learners, implementation demands और available evidence देखें। Vendor demonstration features दिखाता है, लेकिन effectiveness का independent proof नहीं होता।
 3. **Learner fit:** Language, literacy, motor access, sensory needs, age, interests और preferred communication mode पर विचार करें। Hindi या अन्य भारतीय भाषा की जरूरत हो तो script, vocabulary और speech output जाँचें।
-4. **Accessibility and compatibility:** Captions, readable layout, keyboard navigation, target size और assistive software compatibility trial करें। पूरे system—device, app और learning platform—को साथ जाँचना जरूरी है।
+4. **Accessibility and compatibility:** Captions, readable layout, keyboard navigation, target size और assistive software compatibility trial करें। पूरे system, device, app और learning platform, को साथ जाँचना जरूरी है।
 5. **Usability and training:** Navigation, login steps, feedback clarity, error recovery और learner/staff training की जरूरत देखें। Complex tool तभी चुनें जब उसकी additional features से वास्तविक लाभ हो।
 6. **Environment and reliability:** Tool school, home, work या community में कहाँ इस्तेमाल होगा? Charging, internet, storage, maintenance और essential function के लिए backup की योजना बनाएँ।
 7. **Cost and sustainability:** Purchase के साथ subscription, repair, peripherals, training और ongoing staff time की लागत जोड़ें। Data export और service बंद होने पर alternative भी देखें।
@@ -50,7 +50,7 @@ AI practice questions, summaries, transcription और suggested feedback तै
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
 - World Health Organization & UNICEF. (2022). *Global Report on Assistive Technology*. https://www.who.int/publications/i/item/9789240049451
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 - National Institute of Standards and Technology. *AI Risk Management Framework*. https://www.nist.gov/itl/ai-risk-management-framework

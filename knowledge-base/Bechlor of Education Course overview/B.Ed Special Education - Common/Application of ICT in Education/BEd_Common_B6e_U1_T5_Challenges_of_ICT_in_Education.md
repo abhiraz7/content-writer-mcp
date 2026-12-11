@@ -35,7 +35,7 @@ Lesson plan में backup होना उपयोगी है। Teacher d
 
 ## Cost and Sustainability
 
-ICT का खर्च प्रारंभिक खरीद तक सीमित नहीं है। Software licences, internet, updates, repair, replacement, assistive peripherals और teacher training पर भी नियमित खर्च आता है। इसलिए school को total cost of ownership समझनी चाहिए—device कितने समय तक चलेगा, spare parts मिलेंगे या नहीं और technical support उपलब्ध रहेगा या नहीं।
+ICT का खर्च प्रारंभिक खरीद तक सीमित नहीं है। Software licences, internet, updates, repair, replacement, assistive peripherals और teacher training पर भी नियमित खर्च आता है। इसलिए school को total cost of ownership समझनी चाहिए: device कितने समय तक चलेगा, spare parts मिलेंगे या नहीं और technical support उपलब्ध रहेगा या नहीं।
 
 Shared devices भी उपयोगी हो सकते हैं, बशर्ते हर learner को नियमित access मिले। Open resources खर्च घटा सकते हैं, लेकिन उनकी licence conditions, quality और accessibility जाँचना फिर भी जरूरी है।
 

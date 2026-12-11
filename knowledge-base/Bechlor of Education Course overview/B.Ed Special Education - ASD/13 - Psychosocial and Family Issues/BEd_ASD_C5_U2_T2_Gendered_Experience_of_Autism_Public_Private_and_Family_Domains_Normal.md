@@ -25,7 +25,7 @@ focus_keyword: "gendered experience of autism"
 - **Public domain:** school और workplace में safety, participation, access, anti-bullying action और उचित accommodations महत्त्वपूर्ण हैं।
 - **Private/family domain:** privacy, consent, relationships, family expectations और अपने निर्णय लेने की जगह आवश्यक है।
 - **Normalisation:** लक्ष्य व्यक्ति को केवल बाहरी रूप से non-autistic जैसा बनाना नहीं होना चाहिए। Functional participation, wellbeing और choice को प्राथमिकता दें।
-- **Social Role Valorisation:** व्यक्ति को valued roles—student, worker, friend, neighbour और community member—में भाग लेने के अवसर और सम्मान मिलना चाहिए।
+- **Social Role Valorisation:** व्यक्ति को valued roles, student, worker, friend, neighbour और community member, में भाग लेने के अवसर और सम्मान मिलना चाहिए।
 - **Support implication:** व्यक्ति की gender identity, communication, safety और goals को संवेदनशीलता से समझें; assumptions के आधार पर निर्णय न लें।
 
 **Example:** किसी लड़की की social imitation देखकर school staff उसे support की जरूरत से मुक्त न मानें; privately पूछें कि social situations कितनी थकाने वाली हैं और कौन-से adjustments उपयोगी होंगे।

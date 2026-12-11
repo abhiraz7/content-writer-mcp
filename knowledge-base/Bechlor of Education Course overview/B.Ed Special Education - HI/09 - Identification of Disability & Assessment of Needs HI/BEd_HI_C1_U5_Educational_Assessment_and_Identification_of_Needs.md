@@ -49,7 +49,7 @@ Assessment केवल marks या final exam नहीं है। इसम
 - environmental barriers, classroom acoustics और communication accommodations;
 - learner की strengths, interests और goals।
 
-Assessment के बाद recommendations स्पष्ट और actionable हों—जैसे written key instructions, ISL access, captioned material, suitable seating या targeted literacy support। Accommodations का चयन learner के actual needs और assessment purpose के अनुसार होना चाहिए।
+Assessment के बाद recommendations स्पष्ट और actionable हों: जैसे written key instructions, ISL access, captioned material, suitable seating या targeted literacy support। Accommodations का चयन learner के actual needs और assessment purpose के अनुसार होना चाहिए।
 
 ## 5.2 Factors Affecting Educational Performance: Individual, Family and Environment
 

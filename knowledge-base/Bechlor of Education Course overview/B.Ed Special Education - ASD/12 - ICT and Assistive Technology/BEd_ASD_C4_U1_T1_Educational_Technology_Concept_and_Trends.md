@@ -14,7 +14,7 @@ focus_keyword: "educational technology special education"
 
 # Educational Technology: Definition, Meaning, Scope and Current Trends
 
-## प्रश्न: Educational Technology की परिभाषा, अर्थ और scope समझाइए। वर्तमान trends का वर्णन उदाहरण सहित कीजिए। (15 marks — Explain)
+## प्रश्न: Educational Technology की परिभाषा, अर्थ और scope समझाइए। वर्तमान trends का वर्णन उदाहरण सहित कीजिए। (15 marks: Explain)
 
 **Intro:** **Educational Technology** सीखने और performance को बेहतर बनाने के लिए theory, research, teaching methods, resources तथा evaluation का व्यवस्थित और ethical उपयोग है। इसका अर्थ केवल computer, projector या smart board चलाना नहीं है। इसमें learner की जरूरत पहचानना, objective तय करना, उपयुक्त method चुनना, resource तैयार करना और learning evidence देखकर teaching में सुधार करना शामिल है।
 
@@ -59,4 +59,4 @@ focus_keyword: "educational technology special education"
 
 - Association for Educational Communications and Technology (AECT). *AECT Definition*. https://aect.org/aect/about/aect-definition
 - CAST. (2024). *Universal Design for Learning Guidelines, Version 3.0*. https://udlguidelines.cast.org/
-- UNESCO. (2023). *Global Education Monitoring Report: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology
+- UNESCO. (2023). *Global Education Monitoring Report: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology

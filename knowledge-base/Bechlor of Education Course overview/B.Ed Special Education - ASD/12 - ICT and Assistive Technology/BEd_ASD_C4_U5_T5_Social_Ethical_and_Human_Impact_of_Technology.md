@@ -14,7 +14,7 @@ focus_keyword: "ethical impact educational technology"
 
 # Evaluation of Technology’s Social, Ethical and Human Impact
 
-## प्रश्न: Educational technology के social, ethical और human impact का मूल्यांकन कीजिए। मुख्य लाभ, risks और responsible-use principles समझाइए। (15 marks — Evaluate)
+## प्रश्न: Educational technology के social, ethical और human impact का मूल्यांकन कीजिए। मुख्य लाभ, risks और responsible-use principles समझाइए। (15 marks: Evaluate)
 
 **Intro:** Educational technology information तक पहुँच, communication, assessment और participation बेहतर कर सकती है। साथ ही यह exclusion, privacy loss, bias और excessive monitoring जैसे risks भी पैदा कर सकती है। इसलिए evaluation में learning outcomes के साथ fairness, autonomy, human relationships और learner experience पर भी विचार करना चाहिए।
 
@@ -34,7 +34,7 @@ focus_keyword: "ethical impact educational technology"
 
 ### AI Bias and Fairness
 
-AI और automated systems training data या scoring rules के bias को दोहरा सकते हैं। Speech recognition किसी language या speech pattern पर कम reliable हो सकता है; automated engagement score AAC या slow processing को गलत interpret कर सकता है। इसलिए overall accuracy पर ही निर्भर न रहें—अलग communication methods और learner groups पर performance देखें।
+AI और automated systems training data या scoring rules के bias को दोहरा सकते हैं। Speech recognition किसी language या speech pattern पर कम reliable हो सकता है; automated engagement score AAC या slow processing को गलत interpret कर सकता है। इसलिए overall accuracy पर ही निर्भर न रहें: अलग communication methods और learner groups पर performance देखें।
 
 **NIST AI Risk Management Framework** validity, reliability, safety, security, accountability, transparency, privacy और harmful bias management जैसे dimensions बताता है। Education में AI-generated questions, feedback और recommendations को verify करें। Placement, eligibility या discipline जैसे high-stakes decisions केवल automated output पर न छोड़ें।
 
@@ -67,6 +67,6 @@ UNESCO की Global Education Monitoring Report 2023 technology को relevanc
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/technology
 - National Institute of Standards and Technology. *AI Risk Management Framework*. https://www.nist.gov/itl/ai-risk-management-framework
 - World Health Organization & UNICEF. (2022). *Global Report on Assistive Technology*. https://www.who.int/publications/i/item/9789240049451

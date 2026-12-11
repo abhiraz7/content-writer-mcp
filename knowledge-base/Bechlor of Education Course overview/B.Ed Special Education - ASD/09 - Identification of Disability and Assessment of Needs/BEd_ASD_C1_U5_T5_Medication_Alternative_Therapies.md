@@ -18,13 +18,13 @@ focus_keyword: "autism medication alternative therapies"
 
 **Question (10 marks): Discuss the role of medication, evidence-based supports and alternative therapies in autism.**
 
-**Answer —** Autism Spectrum Disorder (ASD) एक neurodevelopmental condition है; कोई medication autism के core developmental characteristics को समाप्त करने वाला सामान्य उपचार नहीं है। फिर भी autistic व्यक्ति को ADHD, anxiety, depression, epilepsy या sleep problems जैसी **co-occurring conditions**—यानी autism के साथ मौजूद दूसरी health conditions—हो सकती हैं। इनके treatment और autism को “cure” करने के दावे में अंतर करना जरूरी है।
+**Answer:** Autism Spectrum Disorder (ASD) एक neurodevelopmental condition है; कोई medication autism के core developmental characteristics को समाप्त करने वाला सामान्य उपचार नहीं है। फिर भी autistic व्यक्ति को ADHD, anxiety, depression, epilepsy या sleep problems जैसी **co-occurring conditions**, यानी autism के साथ मौजूद दूसरी health conditions, हो सकती हैं। इनके treatment और autism को “cure” करने के दावे में अंतर करना जरूरी है।
 
 ### Medication for specific conditions
 
 ### Medication की भूमिका
 
-- **Specific target:** Medication का उद्देश्य स्पष्ट होना चाहिए—जैसे seizure management, ADHD symptoms, anxiety/depression या किसी गंभीर symptom को manage करना।
+- **Specific target:** Medication का उद्देश्य स्पष्ट होना चाहिए: जैसे seizure management, ADHD symptoms, anxiety/depression या किसी गंभीर symptom को manage करना।
 - **Individual decision:** दवा का चयन age, medical history, other medicines, expected benefits, risks और व्यक्ति की preference के अनुसार prescriber करता है।
 - **Monitoring:** Benefits और side effects की नियमित समीक्षा आवश्यक है। Appetite, sleep, alertness, weight या behaviour में बदलाव दिखे तो factual observation दर्ज कर family/clinician से चर्चा करें।
 - **Limit:** Autism diagnosis alone किसी medication, dose या expected response को निर्धारित नहीं करता।
@@ -34,7 +34,7 @@ focus_keyword: "autism medication alternative therapies"
 - **Communication support:** Speech-language intervention और Augmentative and Alternative Communication (AAC) व्यक्ति को अपनी needs, choices और ideas व्यक्त करने में मदद कर सकते हैं।
 - **Adapted psychological intervention:** Anxiety या depression के लिए professional assessment के बाद suitable psychological treatment चुना जा सकता है। Intervention की language, pacing और communication format को व्यक्ति के अनुसार adapt करना पड़ सकता है।
 - **Functional teaching:** Task analysis, visual supports, predictable instruction और positive behaviour support relevant educational goals के लिए उपयोगी हो सकते हैं।
-- **Person-centred outcome:** Goal meaningful communication, safety, learning, sleep, wellbeing या participation हो—सिर्फ visible autistic behaviours को दबाना नहीं।
+- **Person-centred outcome:** Goal meaningful communication, safety, learning, sleep, wellbeing या participation हो: सिर्फ visible autistic behaviours को दबाना नहीं।
 
 ### Complementary approaches
 
@@ -45,7 +45,7 @@ focus_keyword: "autism medication alternative therapies"
 - **Diet and supplements:** Gluten-free/casein-free diets, probiotics या supplements को routine autism treatment नहीं मानना चाहिए; evidence और nutrition-related risks को qualified clinician/dietitian के साथ देखना आवश्यक है।
 - **Unproven treatments:** Chelation, secretin, hyperbaric oxygen और detoxification जैसे “autism cure” claims के लिए विश्वसनीय benefit evidence नहीं है; कुछ approaches गंभीर नुकसान पहुँचा सकती हैं।
 
-**Example:** यदि learner को sleep problem है, तो school observations—जैसे daytime sleepiness, attendance और task participation—परिवार तथा clinician के साथ साझा की जा सकती हैं। Teacher स्वयं supplement या medication की सलाह नहीं देता; sleep routine, school access और clinical assessment अलग-अलग needs हो सकती हैं।
+**Example:** यदि learner को sleep problem है, तो school observations, जैसे daytime sleepiness, attendance और task participation, परिवार तथा clinician के साथ साझा की जा सकती हैं। Teacher स्वयं supplement या medication की सलाह नहीं देता; sleep routine, school access और clinical assessment अलग-अलग needs हो सकती हैं।
 
 **Conclusion:** Medication और complementary approaches को goal, evidence, safety, learner preference तथा measurable outcomes के आधार पर परखना चाहिए। आवश्यक healthcare, educational support या communication access को किसी unproven therapy से replace नहीं करना चाहिए।
 
@@ -65,11 +65,11 @@ focus_keyword: "autism medication alternative therapies"
 
 **Question (6–8 marks): Explain how families and professionals should review an autism-related therapy.**
 
-**Answer —** किसी भी therapy पर विचार करते समय पहले यह स्पष्ट करें कि किस need को address करना है, उसके benefit के लिए क्या evidence है और safety को कैसे monitor करेंगे।
+**Answer:** किसी भी therapy पर विचार करते समय पहले यह स्पष्ट करें कि किस need को address करना है, उसके benefit के लिए क्या evidence है और safety को कैसे monitor करेंगे।
 
 ### Review steps
 
-1. **Define the goal:** किस specific need को address करना है—sleep, communication, anxiety, safety, daily-living skill या participation?
+1. **Define the goal:** किस specific need को address करना है: sleep, communication, anxiety, safety, daily-living skill या participation?
 2. **Check evidence:** क्या intervention के benefit के लिए reliable evidence उपलब्ध है? क्या दावा autism को “cure” करने का है?
 3. **Review safety:** Side effects, nutritional risks, medication interactions, physical harm और financial burden पर विचार करें।
 4. **Include the learner:** व्यक्ति को accessible language में options समझाएँ और उसकी preference/consent शामिल करें।
@@ -93,7 +93,7 @@ focus_keyword: "autism medication alternative therapies"
 - **Complementary activity:** Enjoyment/wellbeing में adjunct हो सकती है; इससे core autism characteristics का treatment सिद्ध नहीं होता।
 - **Unproven therapy:** Cure claims, chelation और detoxification जैसे approaches पर विशेष सावधानी।
 - **Review:** Goal, evidence, safety, learner choice और measurable outcome।
-- **Educator’s role:** Observe, document, support and coordinate—not prescribe.
+- **Educator’s role:** Observe, document, support and coordinate: not prescribe.
 
 ## Sources
 

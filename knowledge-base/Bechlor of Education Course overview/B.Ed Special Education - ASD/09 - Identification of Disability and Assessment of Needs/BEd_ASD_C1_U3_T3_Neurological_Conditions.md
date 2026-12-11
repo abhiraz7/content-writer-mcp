@@ -18,7 +18,7 @@ focus_keyword: "autism seizures ADHD Tourette syndrome"
 
 **Question (10 marks): Differentiate seizures, ADHD and Tourette’s syndrome, and explain their educational implications.**
 
-**Answer —** कुछ autistic व्यक्तियों में दूसरी neurological या neurodevelopmental conditions भी साथ हो सकती हैं। **Neurological condition** वह स्थिति है जो मस्तिष्क, spinal cord या nervous system के काम को प्रभावित करती है। Seizures, ADHD और Tourette’s syndrome एक-दूसरे से अलग हैं; एक behaviour देखकर diagnosis तय नहीं किया जा सकता।
+**Answer:** कुछ autistic व्यक्तियों में दूसरी neurological या neurodevelopmental conditions भी साथ हो सकती हैं। **Neurological condition** वह स्थिति है जो मस्तिष्क, spinal cord या nervous system के काम को प्रभावित करती है। Seizures, ADHD और Tourette’s syndrome एक-दूसरे से अलग हैं; एक behaviour देखकर diagnosis तय नहीं किया जा सकता।
 
 ### Seizures and epilepsy
 
@@ -65,7 +65,7 @@ focus_keyword: "autism seizures ADHD Tourette syndrome"
 
 **Question (4–5 marks): State the first-aid steps a school staff member should follow during a seizure.**
 
-**Answer —** Seizure के दौरान सबसे पहले व्यक्ति को चोट से बचाना और उसकी breathing तथा safety पर ध्यान देना चाहिए।
+**Answer:** Seizure के दौरान सबसे पहले व्यक्ति को चोट से बचाना और उसकी breathing तथा safety पर ध्यान देना चाहिए।
 
 1. **Protect from injury:** आसपास की कठोर या खतरनाक वस्तुएँ हटाएँ; संभव हो तो सिर के नीचे कुछ नरम रखें।
 2. **Do not restrain:** व्यक्ति के movements को पकड़कर रोकने की कोशिश न करें।
@@ -80,11 +80,11 @@ focus_keyword: "autism seizures ADHD Tourette syndrome"
 
 **Question (6–8 marks): Explain how an educator can support a learner with a neurological condition while maintaining appropriate role boundaries.**
 
-**Answer —** Educator का काम diagnosis करना या medicine बदलना नहीं है। उसका काम factual observations, safety, useful accommodations और appropriate referral में सहयोग देना है।
+**Answer:** Educator का काम diagnosis करना या medicine बदलना नहीं है। उसका काम factual observations, safety, useful accommodations और appropriate referral में सहयोग देना है।
 
 ### Practical steps
 
-1. **Record facts:** क्या देखा गया, कितनी देर, किस context में और बाद में learner कैसा था—यह लिखें; “attention-seeking” जैसे अनुमान न लिखें।
+1. **Record facts:** क्या देखा गया, कितनी देर, किस context में और बाद में learner कैसा था: यह लिखें; “attention-seeking” जैसे अनुमान न लिखें।
 2. **Use the action plan:** Known medical condition होने पर family/health team द्वारा साझा school plan को staff के लिए स्पष्ट रखें।
 3. **Adjust learning access:** ADHD में written steps/reminders और tics से handwriting प्रभावित होने पर alternative response format या extra time पर विचार करें।
 4. **Respect privacy:** Medical details केवल आवश्यक staff के साथ साझा करें और learner की dignity बनाए रखें।

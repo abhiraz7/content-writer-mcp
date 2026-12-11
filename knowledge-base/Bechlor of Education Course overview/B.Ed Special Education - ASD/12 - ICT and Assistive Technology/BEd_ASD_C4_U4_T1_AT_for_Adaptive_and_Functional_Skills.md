@@ -14,9 +14,9 @@ focus_keyword: "AT adaptive functional skills"
 
 # Assistive Technology for Adaptive and Functional Skills
 
-## प्रश्न: Adaptive और functional skills के विकास में Assistive Technology की भूमिका समझाइए। उदाहरण सहित इसके उपयोग बताइए। (15 marks — Explain)
+## प्रश्न: Adaptive और functional skills के विकास में Assistive Technology की भूमिका समझाइए। उदाहरण सहित इसके उपयोग बताइए। (15 marks: Explain)
 
-**Intro:** **Adaptive skills** व्यक्ति को daily demands सँभालने में मदद करती हैं; **functional skills** वे क्षमताएँ हैं जिनसे वह meaningful activities पूरी करता है—जैसे dressing, भोजन तैयार करना, communication, shopping और transport का उपयोग। Assistive Technology (AT) इन activities को अधिक accessible बनाती है और learner को choice, task completion तथा self-advocacy में support देती है।
+**Intro:** **Adaptive skills** व्यक्ति को daily demands सँभालने में मदद करती हैं; **functional skills** वे क्षमताएँ हैं जिनसे वह meaningful activities पूरी करता है: जैसे dressing, भोजन तैयार करना, communication, shopping और transport का उपयोग। Assistive Technology (AT) इन activities को अधिक accessible बनाती है और learner को choice, task completion तथा self-advocacy में support देती है।
 
 ### Self-Care में AT
 
@@ -34,7 +34,7 @@ Tool वही चुनें जिसे learner समझ सके और �
 
 ### Communication और Choice
 
-**AAC**—picture board, communication book, speech-generating device या text-based system—learner को choice, help, refusal, pain report और clarification communicate करने देता है। Vocabulary केवल requests तक सीमित न हो; comments, questions और “रुकिए” जैसे messages भी जरूरी हैं। Communication partners को message का जवाब देना चाहिए, और essential communication के लिए backup तैयार रखें।
+**AAC**, picture board, communication book, speech-generating device या text-based system, learner को choice, help, refusal, pain report और clarification communicate करने देता है। Vocabulary केवल requests तक सीमित न हो; comments, questions और “रुकिए” जैसे messages भी जरूरी हैं। Communication partners को message का जवाब देना चाहिए, और essential communication के लिए backup तैयार रखें।
 
 ### Money और Community Participation
 

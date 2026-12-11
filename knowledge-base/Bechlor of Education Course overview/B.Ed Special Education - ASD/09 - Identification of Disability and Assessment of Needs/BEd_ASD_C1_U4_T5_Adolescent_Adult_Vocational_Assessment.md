@@ -18,22 +18,20 @@ focus_keyword: "autism vocational and independent living assessment"
 
 **Question (10 marks): Discuss assessment needs for autistic adolescents and adults preparing for work and independent living.**
 
-**Answer —** Adolescence से adulthood की ओर बढ़ते समय learner के goals बदल सकते हैं—higher education, vocational training, employment, community participation या daily living में अधिक autonomy। **Transition assessment** का अर्थ है अगली life stage के लिए जरूरी skills, preferences और supports की व्यवस्थित जानकारी लेना। इसका उद्देश्य learner को किसी तय job या housing arrangement में रखना नहीं, बल्कि उसके चुने हुए goals के लिए तैयारी करना है।
+**Answer:** Adolescence से adulthood की ओर बढ़ते समय learner के goals बदल सकते हैं: higher education, vocational training, employment, community participation या daily living में अधिक autonomy। **Transition assessment** का अर्थ है अगली life stage के लिए जरूरी skills, preferences और supports की व्यवस्थित जानकारी लेना। इसका उद्देश्य learner को किसी तय job या housing arrangement में रखना नहीं, बल्कि उसके चुने हुए goals के लिए तैयारी करना है।
 
 ### Transition assessment
 
-
-
 ### Transition assessment
 
-- **Purpose:** अगली life stage में relevant skills और support needs को पहचानना—जैसे task completion, communication, travel, daily routines और help-seeking।
+- **Purpose:** अगली life stage में relevant skills और support needs को पहचानना: जैसे task completion, communication, travel, daily routines और help-seeking।
 - **Learner's voice:** Goals और choices में व्यक्ति को उसकी age और communication needs के अनुरूप शामिल करें। Speech के अलावा writing, AAC, visual choices या supported conversation उपयोगी हो सकते हैं।
 - **Functional profile:** यह दर्ज करें कि learner task स्वतंत्र रूप से करता है, visual cue से, verbal prompt से या direct assistance से।
 - **Review:** Skills, environment, health, practice और support के साथ बदल सकती हैं; transition plan की समीक्षा नियमित रूप से होनी चाहिए।
 
-### TEACCH Transition Assessment Profile—Second Edition (TTAP-2)
+### TEACCH Transition Assessment Profile: Second Edition (TTAP-2)
 
-**TTAP-2** का पूरा नाम **TEACCH Transition Assessment Profile—Second Edition** है। यह transition और vocational planning से जुड़ी skills की structured assessment में उपयोग किया जाता है।
+**TTAP-2** का पूरा नाम **TEACCH Transition Assessment Profile: Second Edition** है। यह transition और vocational planning से जुड़ी skills की structured assessment में उपयोग किया जाता है।
 
 - **Purpose:** TEACCH Transition Assessment Profile vocational और transition-related skills की structured जानकारी इकट्ठा करने में मदद करता है।
 - **Use:** School, home और relevant work/community contexts में task performance और needed supports को समझना vocational planning में उपयोगी हो सकता है।
@@ -82,7 +80,7 @@ focus_keyword: "autism vocational and independent living assessment"
 
 **Question (8 marks): Explain how vocational and independent-living assessment findings should be used in an individual transition plan.**
 
-**Answer —** Results को observable goals, practice steps और needed accommodation में बदलें; tool score को अकेले future success का माप न मानें।
+**Answer:** Results को observable goals, practice steps और needed accommodation में बदलें; tool score को अकेले future success का माप न मानें।
 
 ### Practical steps
 
@@ -107,6 +105,6 @@ focus_keyword: "autism vocational and independent living assessment"
 
 ## Sources
 
-- TEACCH Autism Program. [Assessment Tools — includes TEACCH Transition Assessment Profile (TTAP)](https://teacch.com/resources/assessment-tools).
+- TEACCH Autism Program. [Assessment Tools: includes TEACCH Transition Assessment Profile (TTAP)](https://teacch.com/resources/assessment-tools).
 - NICE. [Autism spectrum disorder in adults: diagnosis and management](https://www.nice.org.uk/guidance/CG142/chapter/Recommendations).
 - Assessment of Functional Living Skills (AFLS). [Official website](https://afls.net/).

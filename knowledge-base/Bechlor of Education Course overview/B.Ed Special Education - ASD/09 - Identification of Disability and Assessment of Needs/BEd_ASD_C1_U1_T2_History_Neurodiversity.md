@@ -18,12 +18,12 @@ focus_keyword: "autism history neurodiversity"
 
 **Question (6–8 marks): Explain major changes in the historical classification of autism.**
 
-**Answer —** Autism की clinical समझ समय के साथ बदली है। पहले researchers ने कुछ बच्चों में social interaction और communication के अलग patterns का वर्णन किया। बाद में diagnostic manuals ने इन्हें अधिक व्यवस्थित criteria में रखा। **Diagnostic manual** वह professional guide है जिसमें किसी condition की पहचान के मानदंड दिए जाते हैं।
+**Answer:** Autism की clinical समझ समय के साथ बदली है। पहले researchers ने कुछ बच्चों में social interaction और communication के अलग patterns का वर्णन किया। बाद में diagnostic manuals ने इन्हें अधिक व्यवस्थित criteria में रखा। **Diagnostic manual** वह professional guide है जिसमें किसी condition की पहचान के मानदंड दिए जाते हैं।
 
 ### Important milestones
 
-1. **1943 — Leo Kanner:** Kanner ने बच्चों के एक समूह में social interaction, communication और repetitive patterns से जुड़ी विशेषताओं का clinical description प्रकाशित किया।
-2. **1944 — Hans Asperger:** Asperger ने सामाजिक interaction और व्यवहार के कुछ अलग developmental profiles का वर्णन किया। बाद में उनके नाम से जुड़ा label diagnostic terminology में उपयोग हुआ।
+1. **1943: Leo Kanner:** Kanner ने बच्चों के एक समूह में social interaction, communication और repetitive patterns से जुड़ी विशेषताओं का clinical description प्रकाशित किया।
+2. **1944: Hans Asperger:** Asperger ने सामाजिक interaction और व्यवहार के कुछ अलग developmental profiles का वर्णन किया। बाद में उनके नाम से जुड़ा label diagnostic terminology में उपयोग हुआ।
 3. **Blame-based explanations:** बीसवीं शताब्दी के मध्य में “refrigerator mother” जैसी धारणाओं ने autism को parental coldness से जोड़ा। इसका विश्वसनीय वैज्ञानिक आधार नहीं था और इसने परिवारों पर अनुचित दोष डाला।
 4. **DSM-III (1980):** Autism को psychiatric diagnostic manual में अलग category के रूप में जगह मिली।
 5. **DSM-IV (1994):** Autistic disorder, Asperger’s disorder और PDD-NOS जैसी अलग categories उपयोग में थीं।
@@ -41,7 +41,7 @@ focus_keyword: "autism history neurodiversity"
 
 **Question (10 marks): Discuss the neurodiversity paradigm and explain its implications for classroom practice.**
 
-**Answer —** **Neurodiversity** का अर्थ है कि लोगों के दिमाग, सीखने और जानकारी समझने के तरीकों में प्राकृतिक विविधता होती है। **Neurodiversity paradigm** autism को केवल कमजोरियों की सूची के रूप में नहीं देखता। यह व्यक्ति की strengths, वास्तविक support needs और उसके environment—तीनों को साथ देखता है।
+**Answer:** **Neurodiversity** का अर्थ है कि लोगों के दिमाग, सीखने और जानकारी समझने के तरीकों में प्राकृतिक विविधता होती है। **Neurodiversity paradigm** autism को केवल कमजोरियों की सूची के रूप में नहीं देखता। यह व्यक्ति की strengths, वास्तविक support needs और उसके environment: तीनों को साथ देखता है।
 
 ### Main principles
 
@@ -49,7 +49,7 @@ focus_keyword: "autism history neurodiversity"
 2. **Strengths and support needs:** किसी learner की visual memory या किसी विषय में गहरी रुचि strength हो सकती है, जबकि transitions या sensory regulation में सहयोग चाहिए हो सकता है।
 3. **Environmental barriers:** अस्पष्ट निर्देश, अत्यधिक शोर, rigid routines या केवल oral response स्वीकार करना participation को कठिन बना सकता है।
 4. **Agency and choice:** Learner को अपनी पसंदीदा communication method, goals और support के बारे में बोलने या accessible विकल्प चुनने का अवसर देना चाहिए।
-5. **Meaningful outcomes:** Support का उद्देश्य communication, safety, access, learning और self-determination को बढ़ाना है—सिर्फ learner को “normal” दिखाना नहीं।
+5. **Meaningful outcomes:** Support का उद्देश्य communication, safety, access, learning और self-determination को बढ़ाना है: सिर्फ learner को “normal” दिखाना नहीं।
 6. **Needs remain real:** Neurodiversity का अर्थ वास्तविक disability, distress या सहायता की जरूरत से इनकार करना नहीं है। Skill teaching और accommodations दोनों जरूरी हो सकते हैं।
 
 **कक्षा में उदाहरण:** एक learner group discussion में आँखों में देखकर बोलने में सहज नहीं है, पर लिखित उत्तर और तय turn-taking cue से विषय पर अच्छा योगदान देता है। Teacher eye contact को attention का एकमात्र प्रमाण न मानकर learner के actual contribution का मूल्यांकन कर सकता है।

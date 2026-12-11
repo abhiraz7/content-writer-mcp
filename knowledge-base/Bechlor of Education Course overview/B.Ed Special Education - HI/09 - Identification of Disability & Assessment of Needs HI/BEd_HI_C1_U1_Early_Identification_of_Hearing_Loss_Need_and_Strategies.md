@@ -83,7 +83,7 @@ Screening में “refer” आने का अर्थ hearing loss क�
 | **Behavioural Observation Audiometry (BOA)** | छोटे infant में sound के बाद startle, activity में बदलाव या अन्य observable response देखा जाता है | Response बहुत subjective हो सकता है; सामान्य hearing की पुष्टि अकेले नहीं करता |
 | **Visual Reinforcement Audiometry (VRA)** | Sound की ओर सही head-turn response पर light/toy जैसे visual reinforcer से feedback | बच्चे को conditioning और head-turn task समझना चाहिए |
 | **Conditioned Play Audiometry (CPA)** | Sound सुनने पर child play action करता है, जैसे block डालना | Instruction समझने और task में भाग लेने की क्षमता आवश्यक |
-| **Conventional pure-tone audiometry** | Tone सुनने पर agreed response—button press या hand raise | Attention, instruction comprehension और test conditions पर निर्भर |
+| **Conventional pure-tone audiometry** | Tone सुनने पर agreed response: button press या hand raise | Attention, instruction comprehension और test conditions पर निर्भर |
 
 इन tests की age range rigid rule नहीं है; चयन developmental level, clinical question और audiologist की judgment के आधार पर होता है।
 
@@ -142,7 +142,7 @@ Multidisciplinary team का उद्देश्य परिवार पर
 
 **उत्तर:** **SIFTER (Screening Instrument For Targeting Educational Risk)** जैसे teacher-completed checklists classroom performance और hearing-related educational risk पर structured observation दर्ज करने में मदद कर सकते हैं। Local screening forms तथा developmental checklists भी उपयोगी हो सकते हैं, यदि वे संबंधित setting और purpose के लिए उपयुक्त हों।
 
-Checklist screening/observation का साधन है, audiological diagnosis नहीं। Record में तारीख, setting, घटना कितनी बार हुई, teacher ने क्या देखा और किस support पर learner ने बेहतर response दिया—यह लिखें। “बच्चा ध्यान नहीं देता” जैसी judgemental टिप्पणी की जगह “तीन अलग occasions पर back-row से दिए oral instructions दोहराने पड़े” जैसा observable description बेहतर है।
+Checklist screening/observation का साधन है, audiological diagnosis नहीं। Record में तारीख, setting, घटना कितनी बार हुई, teacher ने क्या देखा और किस support पर learner ने बेहतर response दिया: यह लिखें। “बच्चा ध्यान नहीं देता” जैसी judgemental टिप्पणी की जगह “तीन अलग occasions पर back-row से दिए oral instructions दोहराने पड़े” जैसा observable description बेहतर है।
 
 ### प्रश्न: Congenital और acquired hearing loss के संकेतों में क्या अंतर दिख सकता है?
 
@@ -169,7 +169,7 @@ Risk indicator होना diagnosis नहीं है; इसका अर�
 
 **उत्तर:** शिक्षक को observable details दर्ज करनी चाहिए, caregiver से संवेदनशील और स्पष्ट बातचीत करनी चाहिए, school/health referral pathway समझाना चाहिए और यह बताना चाहिए कि screening result केवल प्रारंभिक सूचना है। Family को appointment या referral information तक पहुँचने में आवश्यक सहायता दी जा सकती है।
 
-Assessment की प्रतीक्षा में teacher communication access बेहतर कर सकता है—जैसे learner को speaker का चेहरा दिखना, background noise घटाना, written/visual instructions देना, key points दोहराना और understanding की पुष्टि करना। ये accommodations formal audiological assessment का विकल्प नहीं हैं।
+Assessment की प्रतीक्षा में teacher communication access बेहतर कर सकता है: जैसे learner को speaker का चेहरा दिखना, background noise घटाना, written/visual instructions देना, key points दोहराना और understanding की पुष्टि करना। ये accommodations formal audiological assessment का विकल्प नहीं हैं।
 
 ### प्रश्न: कब urgent medical review की आवश्यकता हो सकती है?
 

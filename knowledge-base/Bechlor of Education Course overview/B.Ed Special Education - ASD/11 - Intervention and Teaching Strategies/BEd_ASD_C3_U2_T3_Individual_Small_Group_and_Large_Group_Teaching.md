@@ -14,7 +14,7 @@ focus_keyword: "individual and group teaching autism"
 
 # Teaching Strategies for Individual, Small-Group and Large-Group Settings
 
-## प्रश्न: Individual, small-group और large-group teaching की तुलना कीजिए तथा educational और vocational settings में इनके उपयोग समझाइए। (10 marks — Compare)
+## प्रश्न: Individual, small-group और large-group teaching की तुलना कीजिए तथा educational और vocational settings में इनके उपयोग समझाइए। (10 marks: Compare)
 
 **Intro:** Teaching format से तय होता है कि instruction कैसे दिया जाएगा, feedback कितनी जल्दी मिलेगा और learner को किस प्रकार की participation करनी होगी। **Individual teaching, small-group teaching और large-group teaching** के अलग उद्देश्य हैं। चयन learner को label करके नहीं, बल्कि learning objective, access needs और observed performance के आधार पर करना चाहिए।
 

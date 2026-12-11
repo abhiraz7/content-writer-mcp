@@ -12,7 +12,7 @@ focus_keyword: "assistive technology practicum India"
 
 ## RCI F2 practical में क्या करना है
 
-**F2: Supportive Skill Training—Assistive Technology and Other Accessibility Measures** RCI B.Ed. Special Education (ASD) में 4 credits और 120 hours का practical है। इसका उद्देश्य assistive technology (AT) और accessibility measures को वास्तविक teaching/participation needs से जोड़ना है। RCI task में learner की accessibility needs पहचानना, उपयुक्त devices/tools चुनना, ICT needs assess करना, group teaching/blended learning/simulated teaching में technology demonstrate करना और illustrative AT folder तैयार करना शामिल है।
+**F2: Supportive Skill Training: Assistive Technology and Other Accessibility Measures** RCI B.Ed. Special Education (ASD) में 4 credits और 120 hours का practical है। इसका उद्देश्य assistive technology (AT) और accessibility measures को वास्तविक teaching/participation needs से जोड़ना है। RCI task में learner की accessibility needs पहचानना, उपयुक्त devices/tools चुनना, ICT needs assess करना, group teaching/blended learning/simulated teaching में technology demonstrate करना और illustrative AT folder तैयार करना शामिल है।
 
 Folder में autistic persons और अन्य disabilities के लिए AT, personal assistive devices की maintenance, Government of India schemes जैसे ADIP और classroom transaction में इस्तेमाल होने वाले technology-based TLMs का evidence शामिल करें। संबंधित TLM को course coordinator से certify करवाने और final practical के लिए submit करने की requirement भी दी गई है। Exact format college की current task sheet से मिलाएं।
 
@@ -26,7 +26,7 @@ Folder में autistic persons और अन्य disabilities के लि
 
 ## Needs assessment कैसे करें
 
-1. **Activity/goal तय करें:** learner को कौन-सा task करना है—request communicate करना, lesson follow करना, text पढ़ना, worksheet complete करना या vocational routine करना?
+1. **Activity/goal तय करें:** learner को कौन-सा task करना है: request communicate करना, lesson follow करना, text पढ़ना, worksheet complete करना या vocational routine करना?
 2. **Current barrier लिखें:** क्या information inaccessible है, response method उपलब्ध नहीं, steps याद रखना कठिन है, या sensory/motor barrier है?
 3. **Learner और relevant people से input लें:** learner की preference, teacher observations और family input जहाँ appropriate हो, शामिल करें।
 4. **Alternatives compare करें:** paper-based visual, existing device, digital tool और environment/teaching changes देखें।
@@ -62,7 +62,7 @@ Record में objective, access need, selected tool, selection rationale, pre
 
 Lesson से पहले digital resource देखें। Scanned PDF जो screen reader से नहीं पढ़ा जा सकता, image में embedded text, low contrast, tiny font, confusing navigation, missing captions या pause न होने वाला audio barriers बना सकते हैं। Clear headings, readable text, descriptive links और accessible response options रखें।
 
-AAC user के लिए lesson vocabulary में relevant words उपलब्ध होने चाहिए—केवल adult द्वारा चुने गए labels नहीं। Written/visual instruction की जरूरत वाले learner को key steps दोबारा देखने की सुविधा दें। Accessibility lesson preparation का हिस्सा है।
+AAC user के लिए lesson vocabulary में relevant words उपलब्ध होने चाहिए: केवल adult द्वारा चुने गए labels नहीं। Written/visual instruction की जरूरत वाले learner को key steps दोबारा देखने की सुविधा दें। Accessibility lesson preparation का हिस्सा है।
 
 ## Device maintenance और continuity
 
@@ -102,9 +102,9 @@ Needs assessment किसी real activity से जुड़ी हो; low-t
 
 ## Resources
 
-- [RCI B.Ed Special Education ASD curriculum 2024–25 — F2 Assistive Technology (PDF)](https://rehabcouncil.nic.in/sites/default/files/revised-prog/BEdSplEd_rev_040324.pdf).
-- [Government of India ADIP scheme downloads — DEPwD/ARJUN Portal](https://adip.depwd.gov.in/downloads) — current guidelines and official materials.
-- [IIT Delhi AssisTech video gallery](https://assistech.iitd.ac.in/gallery_videos.php) — verified AT demonstrations including SmartCane and tactile-readout devices; useful for observing device trials, though not ASD-specific.
-- [Nayi Disha: Visual schedules as an effective tool for teaching ADLs](https://nayi-disha.org/hi/article/therapies-adls/visual-schedules-an-effective-tool-to-teach-adls/) — video resource about visual schedules and daily-living routines.
+- [RCI B.Ed Special Education ASD curriculum 2024–25: F2 Assistive Technology (PDF)](https://rehabcouncil.nic.in/sites/default/files/revised-prog/BEdSplEd_rev_040324.pdf).
+- [Government of India ADIP scheme downloads: DEPwD/ARJUN Portal](https://adip.depwd.gov.in/downloads): current guidelines and official materials.
+- [IIT Delhi AssisTech video gallery](https://assistech.iitd.ac.in/gallery_videos.php): verified AT demonstrations including SmartCane and tactile-readout devices; useful for observing device trials, though not ASD-specific.
+- [Nayi Disha: Visual schedules as an effective tool for teaching ADLs](https://nayi-disha.org/hi/article/therapies-adls/visual-schedules-an-effective-tool-to-teach-adls/): video resource about visual schedules and daily-living routines.
 
 Complete RCI F2 ASD assignment का dedicated YouTube demonstration इस session में verify नहीं हुआ।

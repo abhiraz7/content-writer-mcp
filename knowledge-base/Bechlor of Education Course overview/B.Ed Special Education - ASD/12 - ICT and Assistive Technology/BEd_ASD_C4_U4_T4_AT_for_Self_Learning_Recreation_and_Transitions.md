@@ -14,7 +14,7 @@ focus_keyword: "assistive technology transitions"
 
 # Assistive Technology for Self-Learning, Recreation and Transitions
 
-## प्रश्न: Self-learning, recreation और transitions में AT की भूमिका समझाइए। उपयुक्त tools और examples दीजिए। (15 marks — Explain)
+## प्रश्न: Self-learning, recreation और transitions में AT की भूमिका समझाइए। उपयुक्त tools और examples दीजिए। (15 marks: Explain)
 
 **Intro:** Assistive Technology (AT) learner को information access करने, अपनी learning organise करने, leisure activities में भाग लेने और बदलती routines की तैयारी करने में मदद कर सकती है। सही support का उद्देश्य access और choice बढ़ाना है, न कि learner से हर activity बिना assistance के करने की अपेक्षा करना।
 

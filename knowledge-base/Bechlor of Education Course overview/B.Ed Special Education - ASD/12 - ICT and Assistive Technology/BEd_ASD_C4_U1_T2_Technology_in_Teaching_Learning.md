@@ -14,7 +14,7 @@ focus_keyword: "technology in teaching learning"
 
 # Use of Technology in the Teaching-Learning Environment
 
-## प्रश्न: Teaching-learning environment में technology की भूमिका समझाइए। Lesson से पहले, दौरान और बाद में इसके उपयोग उदाहरण सहित बताइए। (10 marks — Explain)
+## प्रश्न: Teaching-learning environment में technology की भूमिका समझाइए। Lesson से पहले, दौरान और बाद में इसके उपयोग उदाहरण सहित बताइए। (10 marks: Explain)
 
 **Intro:** Teaching-learning environment में teacher, learner, curriculum, TLM, classroom routine, assessment और physical या digital space शामिल हैं। Technology इन घटकों के बीच सीखने का काम व्यवस्थित कर सकती है; वह शिक्षक की explanation या learner की सक्रिय भागीदारी का स्थान नहीं लेती। उपयोगी tool वही है जो स्पष्ट learning objective को support करे।
 
@@ -57,6 +57,6 @@ Teacher bar graph दिखाकर title, axes और scale समझाता
 
 ## References
 
-- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education—A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology
+- UNESCO. (2023). *Global Education Monitoring Report 2023: Technology in Education: A Tool on Whose Terms?* https://www.unesco.org/gem-report/en/publication/technology
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 - CAST. (2024). *Universal Design for Learning Guidelines, Version 3.0*. https://udlguidelines.cast.org/

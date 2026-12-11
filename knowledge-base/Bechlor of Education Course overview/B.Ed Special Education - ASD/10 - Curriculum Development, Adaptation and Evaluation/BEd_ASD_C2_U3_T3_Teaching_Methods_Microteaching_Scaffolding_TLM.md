@@ -37,7 +37,7 @@ Teaching method का चयन learning objective, learner की current perf
 
 ## Explain microteaching and its value (4–5 marks)
 
-**Microteaching** एक छोटी, focused teaching practice है जिसमें trainee किसी एक teaching skill का अभ्यास करता है, feedback लेता है और फिर lesson को सुधारकर दोबारा पढ़ाता है। इससे trainee एक ही समय पर पूरी lesson complexity के बजाय specific skill—जैसे questioning, demonstration या instructions की clarity—पर ध्यान दे सकता है।
+**Microteaching** एक छोटी, focused teaching practice है जिसमें trainee किसी एक teaching skill का अभ्यास करता है, feedback लेता है और फिर lesson को सुधारकर दोबारा पढ़ाता है। इससे trainee एक ही समय पर पूरी lesson complexity के बजाय specific skill, जैसे questioning, demonstration या instructions की clarity, पर ध्यान दे सकता है।
 
 ### Worked Example
 

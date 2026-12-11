@@ -4,7 +4,7 @@ specialisation: "Autism Spectrum Disorder (ASD)"
 paper_code: "C1"
 unit_number: 4
 syllabus_topics:
-  - "4.4 Areas of Assessments: Developmental (Infant-Toddler Checklist, Child Developmental Screening); Psychological (WISC, MISIC, Binet-Kamath, Raven’s Progressive Matrices, Seguin Form Board); Adaptive and Functional (Vineland Adaptive Behaviour Scales—Second Edition (VABS-2); Verbal Behaviour Milestones Assessment and Placement Program (VB-MAPP); Educational (PEP-R, A-PEP, curricular based assessment, Functional Assessment Checklists for Programming (FACP), ABLLS, BASIC-MR, BASAL-MR)"
+- "4.4 Areas of Assessments: Developmental (Infant-Toddler Checklist, Child Developmental Screening); Psychological (WISC, MISIC, Binet-Kamath, Raven’s Progressive Matrices, Seguin Form Board); Adaptive and Functional (Vineland Adaptive Behaviour Scales: Second Edition (VABS-2); Verbal Behaviour Milestones Assessment and Placement Program (VB-MAPP); Educational (PEP-R, A-PEP, curricular based assessment, Functional Assessment Checklists for Programming (FACP), ABLLS, BASIC-MR, BASAL-MR)"
 syllabus_reference_file: "Bechlor of Education Course overview/BEd_ASD_Course_Units.md"
 status: "notes available"
 seo_title: "ASD Assessment Areas and Tools - B.Ed Notes"
@@ -18,7 +18,7 @@ focus_keyword: "ASD assessment areas tools"
 
 **Question (10 marks): Discuss developmental, psychological, adaptive/functional and educational assessment, with examples of tools.**
 
-**Answer —** Assessment केवल diagnosis की पुष्टि करने के लिए नहीं होता। अलग-अलग areas अलग सवालों के उत्तर देते हैं। **Developmental assessment** विकास के अलग-अलग areas को देखता है; **psychological assessment** selected cognitive skills की profile समझने में मदद करता है; **adaptive/functional assessment** daily living में skills के उपयोग को देखता है; और **educational assessment** curriculum तथा learning goals पर learner की performance समझता है।
+**Answer:** Assessment केवल diagnosis की पुष्टि करने के लिए नहीं होता। अलग-अलग areas अलग सवालों के उत्तर देते हैं। **Developmental assessment** विकास के अलग-अलग areas को देखता है; **psychological assessment** selected cognitive skills की profile समझने में मदद करता है; **adaptive/functional assessment** daily living में skills के उपयोग को देखता है; और **educational assessment** curriculum तथा learning goals पर learner की performance समझता है।
 
 ### Developmental assessment
 
@@ -39,7 +39,7 @@ focus_keyword: "ASD assessment areas tools"
 ### Adaptive and functional assessment
 
 - **Purpose:** व्यक्ति रोज़मर्रा की परिस्थितियों में communication, self-care, socialisation, safety और daily-living skills कितनी स्वतंत्रता से उपयोग करता है, यह समझना।
-- **Vineland Adaptive Behaviour Scales—Second Edition (VABS-2):** Adaptive behaviour के बारे में information जुटाने वाला tool family। Syllabus में VABS-2 है; administration से पहले current authorised edition और manual verify करें।
+- **Vineland Adaptive Behaviour Scales: Second Edition (VABS-2):** Adaptive behaviour के बारे में information जुटाने वाला tool family। Syllabus में VABS-2 है; administration से पहले current authorised edition और manual verify करें।
 - **VB-MAPP:** Verbal behaviour, early learning milestones और skill programming से जुड़ा assessment/curriculum-planning framework। इसे universal diagnostic tool न मानें।
 - **Educational use:** ऐसी goals बनाना जो वास्तविक routines और independence से जुड़ी हों; केवल test-room performance पर निर्भर न रहना।
 
@@ -60,11 +60,11 @@ focus_keyword: "ASD assessment areas tools"
 
 **Question (6–8 marks): Explain the steps for selecting and using an appropriate assessment tool.**
 
-**Answer —** Tool चुनने से पहले यह तय करें कि कौन-सा सवाल जवाब माँग रहा है। फिर learner की age, language, communication और context के अनुसार tool की suitability जाँचें।
+**Answer:** Tool चुनने से पहले यह तय करें कि कौन-सा सवाल जवाब माँग रहा है। फिर learner की age, language, communication और context के अनुसार tool की suitability जाँचें।
 
 ### Selection steps
 
-1. **Clarify the domain:** Developmental concern, cognitive performance, daily-living independence या curriculum skill—किस प्रश्न का उत्तर चाहिए?
+1. **Clarify the domain:** Developmental concern, cognitive performance, daily-living independence या curriculum skill: किस प्रश्न का उत्तर चाहिए?
 2. **Check suitability:** Learner की age, language, communication mode, cultural context और tool की intended purpose पर विचार करें।
 3. **Review administration requirements:** Current manual, edition, norms और required assessor training का पालन करें।
 4. **Record context:** Fatigue, sensory overload, unfamiliar instructions या motor demands performance पर असर डाल सकते हैं।
@@ -86,6 +86,6 @@ focus_keyword: "ASD assessment areas tools"
 ## Sources
 
 - Pearson Clinical Assessment India. [WISC-V](https://www.pearsonclinical.in/products/programs/wechsler-intelligence-scale-for-children-fifth-edition.html).
-- Pearson Clinical Assessment India. [Vineland Adaptive Behavior Scales—Third Edition](https://www.pearsonclinical.in/products/programs/vineland-adaptive-behavior-scales-third-edition.html).
+- Pearson Clinical Assessment India. [Vineland Adaptive Behavior Scales: Third Edition](https://www.pearsonclinical.in/products/programs/vineland-adaptive-behavior-scales-third-edition.html).
 - Autism CRC. [National Guideline for Supporting the Learning, Participation and Wellbeing of Autistic Children and their Families in Australia](https://www.autismcrc.com.au/best-practice).
 - NICE. [Autism spectrum disorder in under 19s: recognition, referral and diagnosis](https://www.nice.org.uk/guidance/cg128/chapter/Recommendations).

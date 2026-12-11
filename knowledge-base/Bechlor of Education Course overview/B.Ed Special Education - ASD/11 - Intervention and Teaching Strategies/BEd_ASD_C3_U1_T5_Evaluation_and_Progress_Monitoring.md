@@ -14,7 +14,7 @@ focus_keyword: "progress monitoring autism education"
 
 # Evaluation, Progress Monitoring and Documentation
 
-## प्रश्न: Discuss continuous and comprehensive evaluation, progress monitoring and documentation in special education. (10 marks — Discuss)
+## प्रश्न: Discuss continuous and comprehensive evaluation, progress monitoring and documentation in special education. (10 marks: Discuss)
 
 **Intro:** **Evaluation** वह प्रक्रिया है जिसमें learner की skill, knowledge, independence और support needs से जुड़ा evidence एकत्र कर teaching decisions लिए जाते हैं। यह केवल final grade देने के लिए नहीं, बल्कि instruction सुधारने के लिए भी है। **Continuous and Comprehensive Evaluation (CCE)** समय के साथ तथा goal से जुड़े विभिन्न क्षेत्रों में learning की तस्वीर देता है। Method वही चुना जाना चाहिए जो intended learning outcome को सही ढंग से मापे।
 
@@ -40,7 +40,7 @@ Goal observable होना चाहिए। “Communication improve कर�
 
 ### Documentation
 
-एक useful entry में date, target, setting, instruction/materials, response, assistance level, relevant environmental factors और next step हो सकते हैं। “काम नहीं किया” की जगह observable detail लिखें—जैसे noisy room में learner ने ears cover किए और quiet-space card की ओर संकेत किया। Interpretation और observed event में अंतर रखें। Records confidential और केवल संबंधित support team के लिए accessible रहें।
+एक useful entry में date, target, setting, instruction/materials, response, assistance level, relevant environmental factors और next step हो सकते हैं। “काम नहीं किया” की जगह observable detail लिखें: जैसे noisy room में learner ने ears cover किए और quiet-space card की ओर संकेत किया। Interpretation और observed event में अंतर रखें। Records confidential और केवल संबंधित support team के लिए accessible रहें।
 
 ### Using data to change teaching
 

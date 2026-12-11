@@ -96,7 +96,7 @@ OAE अकेले हर type की hearing loss का पता नही�
 
 ### प्रश्न: Sound-field audiometry क्या है और BOA/VRA कैसे उपयोग होते हैं?
 
-**उत्तर:** **Sound-field testing** में loudspeaker से sound दिया जाता है; यह विशेष रूप से conditioning, छोटे बच्चे या कुछ functional listening situations में उपयोगी हो सकता है। इसकी limitation यह है कि result ear-specific नहीं होता—response अक्सर बेहतर सुनने वाले कान से प्रभावित हो सकता है।
+**उत्तर:** **Sound-field testing** में loudspeaker से sound दिया जाता है; यह विशेष रूप से conditioning, छोटे बच्चे या कुछ functional listening situations में उपयोगी हो सकता है। इसकी limitation यह है कि result ear-specific नहीं होता: response अक्सर बेहतर सुनने वाले कान से प्रभावित हो सकता है।
 
 - **BOA:** बिना formal conditioning के observable responses दर्ज करना; reliability सीमित होती है।
 - **VRA:** sound पर conditioned head turn के साथ visual reinforcer देना।
@@ -111,7 +111,7 @@ OAE अकेले हर type की hearing loss का पता नही�
 
 **उत्तर:** **Audiogram** frequency के अनुसार hearing thresholds दिखाने वाला graph है। Horizontal axis पर frequency (Hz) और vertical axis पर hearing level (dB HL) होता है। कम dB HL threshold सामान्यतः बेहतर sensitivity दिखाता है; अधिक dB HL threshold का अर्थ अधिक loud sound की जरूरत हो सकती है।
 
-Conventional audiograms में right और left ear को अलग symbols से दर्शाया जाता है—आमतौर पर right air-conduction के लिए O और left के लिए X, लेकिन report की legend ही अंतिम reference है। Bone-conduction symbols तथा masking marks भी report में हो सकते हैं।
+Conventional audiograms में right और left ear को अलग symbols से दर्शाया जाता है: आमतौर पर right air-conduction के लिए O और left के लिए X, लेकिन report की legend ही अंतिम reference है। Bone-conduction symbols तथा masking marks भी report में हो सकते हैं।
 
 ### प्रश्न: Conductive, sensorineural, mixed hearing loss और ANSD क्या हैं?
 
@@ -165,7 +165,7 @@ Device का benefit समझने के लिए graph के साथ sp
 
 ### प्रश्न: Auditory processing और Auditory Processing Disorder (APD) क्या है?
 
-**उत्तर:** Auditory processing में auditory system sound के cues—जैसे timing, pattern, speech और competing noise—को interpret करता है। कुछ learners को background noise में speech समझने, spoken sequences याद रखने या group instructions follow करने में कठिनाई हो सकती है।
+**उत्तर:** Auditory processing में auditory system sound के cues, जैसे timing, pattern, speech और competing noise, को interpret करता है। कुछ learners को background noise में speech समझने, spoken sequences याद रखने या group instructions follow करने में कठिनाई हो सकती है।
 
 **APD/CAPD** की परिभाषा और assessment criteria में professional frameworks के बीच कुछ अंतर है। Normal pure-tone thresholds के बावजूद listening difficulty हो सकती है, लेकिन इसे स्वतः APD नहीं कहना चाहिए। Peripheral hearing, language, attention, learning, cognitive factors और acoustic environment की comprehensive assessment आवश्यक हो सकती है।
 

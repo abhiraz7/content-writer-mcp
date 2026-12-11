@@ -18,7 +18,7 @@ focus_keyword: "autism quality of life"
 
 **Question (10 marks): Discuss quality of life in autism and suggest ways to improve it.**
 
-**Answer —** **Quality of Life (QoL)** का अर्थ है व्यक्ति अपने जीवन को कितना स्वस्थ, सुरक्षित, अर्थपूर्ण और संतोषजनक महसूस करता है। इसे केवल marks, नौकरी, independent living या visible behaviour से नहीं आँका जा सकता। व्यक्ति की अपनी पसंद, relationships, access और support experience भी मायने रखते हैं।
+**Answer:** **Quality of Life (QoL)** का अर्थ है व्यक्ति अपने जीवन को कितना स्वस्थ, सुरक्षित, अर्थपूर्ण और संतोषजनक महसूस करता है। इसे केवल marks, नौकरी, independent living या visible behaviour से नहीं आँका जा सकता। व्यक्ति की अपनी पसंद, relationships, access और support experience भी मायने रखते हैं।
 
 ### Physical and emotional wellbeing
 
@@ -44,14 +44,14 @@ focus_keyword: "autism quality of life"
 
 ### Education, work and community access
 
-- **Learning and employment:** Goals व्यक्ति के interests और strengths के अनुसार हो सकते हैं—higher education, vocational training, employment, volunteering या daily-life skills।
+- **Learning and employment:** Goals व्यक्ति के interests और strengths के अनुसार हो सकते हैं: higher education, vocational training, employment, volunteering या daily-life skills।
 - **Access:** Clear instructions, written workflow, sensory adjustments या assistive communication tools barriers घटा सकते हैं।
 - **Community participation:** Transport, recreation, healthcare और public services तक पहुँच में communication, predictability, affordability और safety सभी का महत्व है।
 
 ### Quality-of-life assessment
 
 - **Self-report:** जहाँ संभव हो, व्यक्ति से उसकी satisfaction, preferences, pain, stress और priorities पूछें।
-- **Proxy report** यानी किसी दूसरे व्यक्ति—जैसे family member या teacher—द्वारा learner के अनुभव के बारे में दी गई जानकारी। यह उपयोगी हो सकती है, लेकिन learner की own report से अलग भी हो सकती है।
+- **Proxy report** यानी किसी दूसरे व्यक्ति, जैसे family member या teacher, द्वारा learner के अनुभव के बारे में दी गई जानकारी। यह उपयोगी हो सकती है, लेकिन learner की own report से अलग भी हो सकती है।
 - **Review:** Support से व्यक्ति के अपने goals, participation, safety और comfort में क्या बदलाव आया, इसकी नियमित समीक्षा करें।
 
 **Example:** 16-वर्षीय learner के marks अच्छे हैं, लेकिन वह बताता है कि group activities में natural movements दबाने से थकान होती है। Written roles, preparation time और clear break request के बाद learner अधिक सहजता से योगदान देता है। केवल marks से QoL पूरी तरह समझ नहीं आती; learner की own report और meaningful participation भी देखनी चाहिए।
@@ -73,7 +73,7 @@ focus_keyword: "autism quality of life"
 
 **Question (6–8 marks): Explain how a teacher or support team can review quality of life.**
 
-**Answer —** Review में व्यक्ति की own priorities, safety, participation और experience को शामिल करना चाहिए।
+**Answer:** Review में व्यक्ति की own priorities, safety, participation और experience को शामिल करना चाहिए।
 
 ### Review steps
 

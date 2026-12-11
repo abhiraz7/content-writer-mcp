@@ -43,7 +43,7 @@ Interaction के तरीके अलग-अलग रखे जा सक�
 
 Accessibility lesson के अंत में जोड़ी जाने वाली अतिरिक्त वस्तु नहीं है। Teacher को पहले से देखना चाहिए कि content vision, hearing, motor access, reading, language और sensory needs के संदर्भ में किस प्रकार उपयोग होगा। Blind learner के लिए image-based prompt का text alternative और description होना चाहिए; hearing-impaired learner के लिए spoken instructions की written version तथा video captions मददगार हो सकते हैं; motor difficulties वाले learner के लिए keyboard access या alternate input आवश्यक हो सकता है।
 
-Autistic learners में predictable sequence और reduced distractions कुछ learners के लिए मददगार हैं; intellectual disability वाले learners को clear directions और task segmentation उपयोगी हो सकती है; SLD वाले learner के लिए text-to-speech या word prediction access बढ़ा सकती है। ये adaptations diagnosis देखकर स्वतः लागू न करें—learner की observed needs और preference से चुनें। Materials को learner के वास्तविक device और access method से test करें।
+Autistic learners में predictable sequence और reduced distractions कुछ learners के लिए मददगार हैं; intellectual disability वाले learners को clear directions और task segmentation उपयोगी हो सकती है; SLD वाले learner के लिए text-to-speech या word prediction access बढ़ा सकती है। ये adaptations diagnosis देखकर स्वतः लागू न करें: learner की observed needs और preference से चुनें। Materials को learner के वास्तविक device और access method से test करें।
 
 ## Selecting Tools: A Practical Framework
 
@@ -51,11 +51,11 @@ Tool चुनने से पहले पाँच बातें दर्�
 
 1. **Learning goal:** कौन-सा concept या skill विकसित करना है?
 2. **Learner and context:** prior knowledge, language, access method और available resources क्या हैं?
-3. **Tool function:** ICT क्या अतिरिक्त मूल्य देगी—visualisation, interaction, feedback, collaboration या access?
+3. **Tool function:** ICT क्या अतिरिक्त मूल्य देगी: visualisation, interaction, feedback, collaboration या access?
 4. **Implementation:** log-in, connection, time, training और backup कैसे संभालेंगे?
 5. **Evidence:** सफलता किस observable learner response से पहचानी जाएगी?
 
-कई बार simplest tool बेहतर होता है। यदि class को ideas compare करने हैं तो shared document पर्याप्त हो सकता है; complicated platform अपनाने से login problems और cognitive load बढ़ सकता है। Free tool भी cost-free नहीं होता—privacy policy, accessibility, data use और support पर विचार करना पड़ता है।
+कई बार simplest tool बेहतर होता है। यदि class को ideas compare करने हैं तो shared document पर्याप्त हो सकता है; complicated platform अपनाने से login problems और cognitive load बढ़ सकता है। Free tool भी cost-free नहीं होता: privacy policy, accessibility, data use और support पर विचार करना पड़ता है।
 
 ## Sequence, Scaffolding and Pacing
 
@@ -67,7 +67,7 @@ Digital materials में pause points और short segments रखें। L
 
 ICT lesson में teacher का काम activity launch करना भर नहीं है। उसे monitor करना, misconceptions पहचानना, peer interaction support करना, technical problems का समाधान करना और learning evidence पर निर्णय लेना होता है। Teacher को पहले से login instructions, device distribution, group roles और troubleshooting plan तय करना चाहिए। Students को tool खोलने में इतना समय लग जाए कि content work न हो, तो sequence में सुधार की आवश्यकता है।
 
-Collaborative activity में roles—researcher, recorder, presenter, checker—स्पष्ट करें और role rotation रखें। Assistive communication users को response के लिए पर्याप्त समय दें; उनकी ओर से उत्तर पूरा कर देना collaboration नहीं है। Teacher यह सुनिश्चित करे कि technical control एक student के पास न रह जाए जिससे बाकी केवल दर्शक बनें।
+Collaborative activity में roles, researcher, recorder, presenter, checker, स्पष्ट करें और role rotation रखें। Assistive communication users को response के लिए पर्याप्त समय दें; उनकी ओर से उत्तर पूरा कर देना collaboration नहीं है। Teacher यह सुनिश्चित करे कि technical control एक student के पास न रह जाए जिससे बाकी केवल दर्शक बनें।
 
 ## Assessment and Reflection
 

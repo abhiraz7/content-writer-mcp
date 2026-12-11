@@ -104,7 +104,7 @@ Approach का selection learner goals और team guidance से होना
 
 ### प्रश्न: Unisensory और multisensory approaches में क्या अंतर है?
 
-**उत्तर:** **Unisensory approach** किसी learning target में एक primary sensory channel—जैसे listening—पर अधिक ध्यान देता है। **Multisensory approach** जरूरत के अनुसार auditory, visual, tactile या kinaesthetic cues जोड़ता है। कौन-सा approach उपयोगी है, यह skill, learner profile और task पर निर्भर करता है। अतिरिक्त sensory input कुछ learners के लिए मददगार तो कुछ के लिए distracting हो सकता है।
+**उत्तर:** **Unisensory approach** किसी learning target में एक primary sensory channel, जैसे listening, पर अधिक ध्यान देता है। **Multisensory approach** जरूरत के अनुसार auditory, visual, tactile या kinaesthetic cues जोड़ता है। कौन-सा approach उपयोगी है, यह skill, learner profile और task पर निर्भर करता है। अतिरिक्त sensory input कुछ learners के लिए मददगार तो कुछ के लिए distracting हो सकता है।
 
 ### प्रश्न: Intervention outcomes कैसे मापे जाते हैं?
 
@@ -124,7 +124,7 @@ Approach का selection learner goals और team guidance से होना
 
 **उत्तर:** Lesson plan में measurable target, learner की baseline, materials, model/prompt, practice activities, feedback, generalisation task और evaluation criteria शामिल हो सकते हैं। Target speech sound या communication goal learner के assessment और SLP guidance पर आधारित होना चाहिए।
 
-उदाहरण के लिए, किसी sound को सिखाने के lesson में target sound को सुनना/पहचानना, SLP द्वारा model देखना, controlled practice और फिर meaningful words/phrases में उपयोग की activities शामिल हो सकती हैं—यदि यह learner का agreed goal है।
+उदाहरण के लिए, किसी sound को सिखाने के lesson में target sound को सुनना/पहचानना, SLP द्वारा model देखना, controlled practice और फिर meaningful words/phrases में उपयोग की activities शामिल हो सकती हैं: यदि यह learner का agreed goal है।
 
 ### प्रश्न: Modelling और shaping क्या हैं?
 

@@ -16,7 +16,7 @@ focus_keyword: "autism curriculum adaptation settings"
 
 ## Explain curriculum adaptation across settings (10 marks)
 
-**Curriculum adaptation** का अर्थ है content तक पहुँचने, practice करने या learning दिखाने का तरीका learner और setting के अनुसार बदलना। पहले learning goal स्पष्ट करें; उसके बाद तय करें कि कौन-सी adaptation उस goal तक पहुँचने में मदद करेगी। Adaptation केवल learner के व्यवहार को बदलने तक सीमित नहीं है—कभी setting, instructions या उपलब्ध resources भी बदलने पड़ते हैं।
+**Curriculum adaptation** का अर्थ है content तक पहुँचने, practice करने या learning दिखाने का तरीका learner और setting के अनुसार बदलना। पहले learning goal स्पष्ट करें; उसके बाद तय करें कि कौन-सी adaptation उस goal तक पहुँचने में मदद करेगी। Adaptation केवल learner के व्यवहार को बदलने तक सीमित नहीं है: कभी setting, instructions या उपलब्ध resources भी बदलने पड़ते हैं।
 
 ### Home-based learning
 

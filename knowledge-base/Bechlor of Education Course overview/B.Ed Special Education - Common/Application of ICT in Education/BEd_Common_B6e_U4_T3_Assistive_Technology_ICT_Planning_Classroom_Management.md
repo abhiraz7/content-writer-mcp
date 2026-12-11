@@ -23,7 +23,7 @@ focus_keyword: "assistive technology classroom management"
 
 ## Concepts: Assistive Technology and Classroom Management
 
-Assistive Technology (AT) वह device, software या related support है जो learner की functional activity—जैसे communication, reading, writing, movement, sensory access या independent participation—को support करता है। Classroom management में ICT का उपयोग lesson preparation, time management, transitions, material distribution, communication, learner engagement और progress documentation के लिए हो सकता है। दोनों का संबंध तब बनता है जब accessible tools classroom routine में रोज़मर्रा के ढंग से शामिल हों।
+Assistive Technology (AT) वह device, software या related support है जो learner की functional activity, जैसे communication, reading, writing, movement, sensory access या independent participation, को support करता है। Classroom management में ICT का उपयोग lesson preparation, time management, transitions, material distribution, communication, learner engagement और progress documentation के लिए हो सकता है। दोनों का संबंध तब बनता है जब accessible tools classroom routine में रोज़मर्रा के ढंग से शामिल हों।
 
 Classroom management का अर्थ केवल discipline control नहीं है। इसमें predictable environment, clear expectations, learning activities की organisation, participation opportunities और barriers को कम करना शामिल है। Digital tool routine को अधिक स्पष्ट बना सकता है, लेकिन खराब design या excessive monitoring learners के लिए नई बाधा पैदा कर सकता है।
 
@@ -51,7 +51,7 @@ Transition support केवल timer दिखाना नहीं है। 
 
 ICT positive behaviour support में antecedents, routines, choice, reinforcement और progress review को organise कर सकती है। Digital token boards, visual first–then schedules और task completion trackers कुछ learners के लिए उपयोगी हो सकते हैं। लेकिन tool behaviour को control करने या public comparison करने के लिए नहीं, बल्कि learner की participation और self-regulation support करने के लिए होना चाहिए।
 
-Behaviour records में observable descriptions दर्ज करें—किस setting में behaviour हुआ, preceding event क्या था, learner को कौन-सा support दिया गया और उसके बाद क्या हुआ। “Bad behaviour” जैसी vague label analysis के लिए कम उपयोगी है। Data का purpose environmental adjustment और support planning हो; learner को shame करना या surveillance करना नहीं।
+Behaviour records में observable descriptions दर्ज करें: किस setting में behaviour हुआ, preceding event क्या था, learner को कौन-सा support दिया गया और उसके बाद क्या हुआ। “Bad behaviour” जैसी vague label analysis के लिए कम उपयोगी है। Data का purpose environmental adjustment और support planning हो; learner को shame करना या surveillance करना नहीं।
 
 Positive reinforcement individualised और meaningful होनी चाहिए। Digital reward system learner की preference, age और dignity के अनुकूल हो। Tokens को बिना explanation या consistent rules के बदलना learner को confuse कर सकता है। Teacher progress का review करता है और learner को अधिक independence की ओर ले जाने के लिए prompts घटाता है।
 
@@ -79,7 +79,7 @@ Class में learners तीन stations पर काम करते है
 
 ## Ethical Limits
 
-Digital trackers को unnecessary personal information collect नहीं करनी चाहिए। Student work images या behaviour video को personal cloud folders में store करने के बजाय approved secure systems और school policy के अनुसार संभालें। Assistive technology को “special privilege” कहकर न दिखाएँ—यह learner की access requirement पूरा करने वाला उपकरण है। Peers को respectful use और communication turn-taking सिखाएँ।
+Digital trackers को unnecessary personal information collect नहीं करनी चाहिए। Student work images या behaviour video को personal cloud folders में store करने के बजाय approved secure systems और school policy के अनुसार संभालें। Assistive technology को “special privilege” कहकर न दिखाएँ: यह learner की access requirement पूरा करने वाला उपकरण है। Peers को respectful use और communication turn-taking सिखाएँ।
 
 ## Quick Revision
 
